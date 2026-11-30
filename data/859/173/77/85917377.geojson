@@ -18,6 +18,12 @@
     "lbl:longitude":-112.447507,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85917377 name=PRC language=eng privateuse=variant: \"IATA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":34.582736,
     "mps:longitude":-112.447507,
     "mz:hierarchy_label":1,
@@ -79,9 +85,6 @@
     ],
     "name:eng_x_preferred":[
         "Prescott"
-    ],
-    "name:eng_x_variant":[
-        "PRC"
     ],
     "name:epo_x_preferred":[
         "Prescott"
@@ -419,7 +422,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116037,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Prescott",
     "wof:parent_id":102081535,

@@ -18,6 +18,24 @@
     "lbl:longitude":-74.404579,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975563 name=Boonton Township language=cym privateuse=preferred: \"Separate New Jersey township municipality beside the borough or city holder, not a name of the holder.\"",
+            "property":"name:cym_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85975563 name=Boonton Township language=eng privateuse=variant: \"Separate New Jersey township municipality beside the borough or city holder, not a name of the holder.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85975563 name=Boonton Township language=tur privateuse=preferred: \"Separate New Jersey township municipality beside the borough or city holder, not a name of the holder.\"",
+            "property":"name:tur_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85975563 name=Boonton Twp language=eng privateuse=variant: \"Separate New Jersey township municipality beside the borough or city holder, not a name of the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.901831,
     "mps:longitude":-74.404579,
     "mz:hierarchy_label":1,
@@ -26,15 +44,8 @@
     "name:cat_x_preferred":[
         "Boonton"
     ],
-    "name:cym_x_preferred":[
-        "Boonton Township"
-    ],
     "name:eng_x_preferred":[
         "Boonton"
-    ],
-    "name:eng_x_variant":[
-        "Boonton Township",
-        "Boonton Twp"
     ],
     "name:fas_x_preferred":[
         "\u0628\u0648\u0646\u062a\u0648\u0646\u060c \u0646\u06cc\u0648\u062c\u0631\u0633\u06cc"
@@ -80,9 +91,6 @@
     ],
     "name:tam_x_preferred":[
         "\u0baa\u0bc2\u0ba3\u0bcd\u0b9f\u0bcb\u0ba9\u0bcd \u0ba8\u0b95\u0bb0\u0bbf\u0baf\u0bae\u0bcd"
-    ],
-    "name:tur_x_preferred":[
-        "Boonton Township"
     ],
     "name:ukr_x_preferred":[
         "\u0411\u0443\u043d\u0442\u043e\u043d \u0422\u0430\u0443\u043d\u0448\u0438\u043f"
@@ -180,7 +188,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boonton",
     "wof:parent_id":404478293,
     "wof:placetype":"locality",

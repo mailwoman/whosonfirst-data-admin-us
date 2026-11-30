@@ -18,6 +18,12 @@
     "lbl:longitude":-156.896998,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85916143 name=NNK language=eng privateuse=variant: \"Three-letter airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":58.790895,
     "mps:longitude":-156.896998,
     "mz:hierarchy_label":1,
@@ -43,9 +49,6 @@
     ],
     "name:eng_x_preferred":[
         "Naknek"
-    ],
-    "name:eng_x_variant":[
-        "NNK"
     ],
     "name:esu_x_preferred":[
         "Nakniq"
@@ -191,7 +194,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naknek",
     "wof:parent_id":102083771,
     "wof:placetype":"locality",

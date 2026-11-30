@@ -18,6 +18,12 @@
     "lbl:longitude":-74.01058,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85979991 name=Clarkstown Station language=und privateuse=variant: \"Nanuet was called Clarkstown after its Erie Railroad station until the 1850s.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":41.093652,
     "mps:longitude":-74.01058,
     "mz:hierarchy_label":1,
@@ -95,7 +101,7 @@
     "name:ukr_x_preferred":[
         "\u041d\u0430\u043d\u044e\u0435\u0442"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Clarkstown Station"
     ],
     "name:vol_x_preferred":[
@@ -187,7 +193,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nanuet",
     "wof:parent_id":404523091,
     "wof:placetype":"locality",

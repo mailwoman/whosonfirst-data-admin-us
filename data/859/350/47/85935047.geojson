@@ -18,6 +18,12 @@
     "lbl:longitude":-87.267364,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85935047 name=Brownsville language=und privateuse=variant: \"Brownsville is a separate neighbourhood community beside West Pensacola with no local record; the listed namesake is in Alabama.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":30.424961,
     "mps:longitude":-87.267364,
     "mz:hierarchy_label":1,
@@ -98,9 +104,6 @@
     "name:ukr_x_preferred":[
         "\u0412\u0435\u0441\u0442-\u041f\u0435\u043d\u0441\u0430\u043a\u043e\u043b\u0430"
     ],
-    "name:und_x_variant":[
-        "Brownsville"
-    ],
     "name:uzb_x_preferred":[
         "West Pensacola"
     ],
@@ -170,7 +173,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115909,
+    "wof:lastmodified":1796066469,
     "wof:name":"West Pensacola",
     "wof:parent_id":102084839,
     "wof:placetype":"locality",

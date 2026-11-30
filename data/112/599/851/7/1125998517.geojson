@@ -18,6 +18,12 @@
     "lbl:longitude":-72.94291,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125998517 name=South Franklin language=und privateuse=variant: \"South Franklin has its own GeoNames-concorded record 6.9 km from Sheldon.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":44.900525,
     "mps:longitude":-72.911553,
     "mz:hierarchy_label":1,
@@ -81,9 +87,6 @@
     "name:ukr_x_preferred":[
         "\u0428\u0435\u043b\u0434\u043e\u043d"
     ],
-    "name:und_x_variant":[
-        "South Franklin"
-    ],
     "name:uzb_x_preferred":[
         "Sheldon"
     ],
@@ -146,7 +149,7 @@
         }
     ],
     "wof:id":1125998517,
-    "wof:lastmodified":1706241058,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheldon",
     "wof:parent_id":404527135,
     "wof:placetype":"locality",

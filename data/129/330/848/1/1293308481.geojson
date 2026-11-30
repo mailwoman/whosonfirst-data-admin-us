@@ -29,6 +29,12 @@
     "lbl:bbox":"-87.31557,39.52282,-87.27557,39.56282",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293308481 name=Grant Station language=und privateuse=variant: \"Burnett was first known as Grant / Grant Station before taking the name Burnett.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -83,9 +89,11 @@
     "name:ukr_x_preferred":[
         "\u0411\u0435\u0440\u043d\u0435\u0442\u0442"
     ],
-    "name:und_x_variant":[
-        "Otterville",
+    "name:und_x_historical":[
         "Grant Station"
+    ],
+    "name:und_x_variant":[
+        "Otterville"
     ],
     "name:urd_x_preferred":[
         "\u0628\u0631\u0646\u06cc\u0679"
@@ -125,7 +133,7 @@
         }
     ],
     "wof:id":1293308481,
-    "wof:lastmodified":1636498334,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burnett",
     "wof:parent_id":404502045,
     "wof:placetype":"locality",

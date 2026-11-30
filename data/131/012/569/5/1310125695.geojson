@@ -29,6 +29,12 @@
     "lbl:bbox":"-80.77175,40.49229,-80.73175,40.53229",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310125695 name=New Somerset language=und privateuse=variant: \"New Somerset 1125788991 is a GeoNames/Wikidata-concorded locality in Knox Township, 3.9 km from the holder in Ross Township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -98,9 +104,6 @@
     "name:ukr_x_preferred":[
         "\u0413\u043e\u043b\u0442"
     ],
-    "name:und_x_variant":[
-        "New Somerset"
-    ],
     "name:vol_x_preferred":[
         "Holt"
     ],
@@ -129,7 +132,7 @@
         }
     ],
     "wof:id":1310125695,
-    "wof:lastmodified":1613720740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Holt",
     "wof:parent_id":404526761,
     "wof:placetype":"locality",

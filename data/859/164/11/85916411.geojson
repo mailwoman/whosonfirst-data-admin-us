@@ -19,6 +19,12 @@
     "lbl:longitude":-145.453161,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85916411 name=GKN language=eng privateuse=variant: \"Three-letter airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":62.208538,
     "mps:longitude":-145.453161,
     "mz:hierarchy_label":1,
@@ -50,9 +56,6 @@
     ],
     "name:eng_x_preferred":[
         "Gulkana"
-    ],
-    "name:eng_x_variant":[
-        "GKN"
     ],
     "name:fas_x_preferred":[
         "\u06af\u0648\u0644\u06a9\u0627\u0646\u0627\u060c \u0622\u0644\u0627\u0633\u06a9\u0627"
@@ -312,7 +315,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1794401801,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gulkana",
     "wof:parent_id":1930466629,
     "wof:placetype":"locality",

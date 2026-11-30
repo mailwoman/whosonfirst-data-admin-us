@@ -28,6 +28,12 @@
     "lbl:bbox":"-121.53368,45.63401,-121.49368,45.67401",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226453563 name=Van Horn language=und privateuse=variant: \"Van Horn has its own locality record 0.5 km away, a Mount Hood Railroad station community beside Pine Grove\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,9 +67,6 @@
     "name:srp_x_preferred":[
         "\u041f\u0430\u0458\u043d \u0413\u0440\u043e\u0443\u0432"
     ],
-    "name:und_x_variant":[
-        "Van Horn"
-    ],
     "name:vol_x_preferred":[
         "Pine Grove"
     ],
@@ -90,7 +93,7 @@
         }
     ],
     "wof:id":1226453563,
-    "wof:lastmodified":1566641936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pine Grove",
     "wof:parent_id":102081239,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-83.559648,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85936749 name=Maysville Station language=und privateuse=variant: \"Holder's name plus Station, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":34.252612,
     "mps:longitude":-83.559648,
     "mz:hierarchy_label":1,
@@ -101,7 +107,7 @@
     "name:ukr_x_preferred":[
         "\u041c\u0435\u0439\u0441\u0432\u0456\u043b\u043b"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Maysville Station"
     ],
     "name:urd_x_preferred":[
@@ -176,7 +182,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maysville",
     "wof:parent_id":102084689,
     "wof:placetype":"locality",

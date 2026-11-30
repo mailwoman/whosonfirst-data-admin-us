@@ -28,6 +28,12 @@
     "lbl:bbox":"-119.2246,38.16853,-119.1846,38.20853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343296361 name=Willow Spring Lodge language=und privateuse=variant: \"A lodge form of the holder's own name, recorded as the earlier name of the Willow Springs site.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,7 @@
     "name:ita_x_preferred":[
         "Willow Springs"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Willow Spring Lodge"
     ],
     "name:zho_x_preferred":[
@@ -70,7 +76,7 @@
         }
     ],
     "wof:id":1343296361,
-    "wof:lastmodified":1566611094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Willow Springs",
     "wof:parent_id":102080857,
     "wof:placetype":"locality",

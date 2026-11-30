@@ -14,6 +14,12 @@
     "lbl:longitude":-82.729283,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85946901 name=Beaver Junction language=und privateuse=variant: \"Nearest is a GeoNames record 0.3 km from Allen, the same settlement under its earlier railroad junction name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":37.611545,
     "mps:longitude":-82.729283,
     "mz:hierarchy_label":1,
@@ -122,7 +128,7 @@
     "name:ukr_x_preferred":[
         "\u0410\u043b\u043b\u0435\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Beaver Junction"
     ],
     "name:urd_x_preferred":[
@@ -198,7 +204,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116155,
+    "wof:lastmodified":1796066469,
     "wof:name":"Allen",
     "wof:parent_id":102084391,
     "wof:placetype":"locality",

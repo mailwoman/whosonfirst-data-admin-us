@@ -18,6 +18,12 @@
     "lbl:longitude":-74.185148,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975279 name=EWR language=eng privateuse=variant: \"IATA code of Newark Liberty International Airport.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.718619,
     "mps:longitude":-74.185148,
     "mz:hierarchy_label":1,
@@ -101,9 +107,6 @@
     ],
     "name:eng_x_preferred":[
         "Newark"
-    ],
-    "name:eng_x_variant":[
-        "EWR"
     ],
     "name:epo_x_preferred":[
         "Newark"
@@ -553,7 +556,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115925,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Newark",
     "wof:parent_id":404478049,

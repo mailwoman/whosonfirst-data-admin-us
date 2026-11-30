@@ -28,14 +28,22 @@
     "lbl:bbox":"-83.86157,35.87342,-83.82157,35.91342",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1326949915 name=Neubert Station language=und privateuse=variant: \"Neubert Station is a railroad or store form of the holder's own name Neubert, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Neubert"
     ],
+    "name:und_x_historical":[
+        "Neubert Station"
+    ],
     "name:und_x_variant":[
-        "Neubert Station",
         "Neuberts"
     ],
     "src:geom":"geonames",
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":1326949915,
-    "wof:lastmodified":1566607519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neubert",
     "wof:parent_id":102086455,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-73.905771,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85978529 name=Sarvent's Landing language=und privateuse=variant: \"A river landing named differently from Upper Nyack.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.110603,
     "mps:longitude":-73.905771,
     "mz:hierarchy_label":1,
@@ -78,9 +84,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0410\u043f\u043f\u0435\u0440-\u041d\u0430\u044f\u043a"
-    ],
-    "name:und_x_variant":[
-        "Sarvent's Landing"
     ],
     "name:vol_x_preferred":[
         "Upper Nyack"
@@ -165,7 +168,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116048,
+    "wof:lastmodified":1796066469,
     "wof:name":"Upper Nyack",
     "wof:parent_id":404523091,
     "wof:placetype":"locality",

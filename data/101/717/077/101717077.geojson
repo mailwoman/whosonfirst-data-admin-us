@@ -16,6 +16,12 @@
     "lbl:longitude":-77.540281,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101717077 name=Westfield Twp language=eng privateuse=variant: \"Names the civil township, localadmin 404487473, a separate Pennsylvania municipality; the holder sits under its own same-named localadmin, not inside the township.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.917478,
     "mps:longitude":-77.540281,
     "mz:hierarchy_label":1,
@@ -32,9 +38,6 @@
     ],
     "name:eng_x_preferred":[
         "Westfield"
-    ],
-    "name:eng_x_variant":[
-        "Westfield Twp"
     ],
     "name:fra_x_preferred":[
         "Westfield"
@@ -173,7 +176,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Westfield",
     "wof:parent_id":404487471,
     "wof:placetype":"locality",

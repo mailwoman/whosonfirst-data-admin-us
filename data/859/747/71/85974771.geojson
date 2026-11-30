@@ -18,6 +18,12 @@
     "lbl:longitude":-114.884945,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85974771 name=Ely Colony language=eng privateuse=variant: \"The Ely Shoshone colony is a distinct reservation community beside Ely.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":39.248263,
     "mps:longitude":-114.884945,
     "mz:hierarchy_label":1,
@@ -67,9 +73,6 @@
     ],
     "name:eng_x_preferred":[
         "Ely"
-    ],
-    "name:eng_x_variant":[
-        "Ely Colony"
     ],
     "name:est_x_preferred":[
         "Ely"
@@ -358,7 +361,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116048,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Ely",
     "wof:parent_id":102081551,

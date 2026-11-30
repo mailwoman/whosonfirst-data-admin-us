@@ -14,6 +14,16 @@
     "lbl:longitude":-83.145377,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85951993 name=Royal Oak Township language=eng privateuse=variant: \"The holder is an incorporated city outside Royal Oak Charter Township, a separate municipality with its own territory and residents, not contiguous with the city; no gazetteer record of it was found.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85951993 name=Royal Oak Twp language=eng privateuse=variant: \"The holder is an incorporated city outside Royal Oak Charter Township, a separate municipality with its own territory and residents, not contiguous with the city; no gazetteer record of it was found.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.505463,
     "mps:longitude":-83.145377,
     "mz:hierarchy_label":1,
@@ -65,8 +75,6 @@
         "Royal Oak"
     ],
     "name:eng_x_variant":[
-        "Royal Oak Township",
-        "Royal Oak Twp",
         "Royaloak"
     ],
     "name:epo_x_preferred":[
@@ -288,7 +296,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116044,
+    "wof:lastmodified":1796066469,
     "wof:name":"Royal Oak",
     "wof:parent_id":404508301,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-74.027733,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975415 name=Neptune Township language=eng privateuse=variant: \"Neptune Township is the separate, larger municipality beside Neptune City borough.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.198134,
     "mps:longitude":-74.027733,
     "mz:hierarchy_label":1,
@@ -54,8 +60,7 @@
         "Neptune City"
     ],
     "name:eng_x_variant":[
-        "Neptune Cty",
-        "Neptune Township"
+        "Neptune Cty"
     ],
     "name:eus_x_preferred":[
         "Neptune City"
@@ -251,7 +256,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115943,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neptune City",
     "wof:parent_id":404478377,
     "wof:placetype":"locality",

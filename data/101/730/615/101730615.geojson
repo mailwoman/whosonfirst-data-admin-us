@@ -16,6 +16,12 @@
     "lbl:longitude":-121.177783,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101730615 name=ESW language=eng privateuse=variant: \"Airport code for Easton State Airport.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":47.246443,
     "mps:longitude":-121.177783,
     "mz:hierarchy_label":1,
@@ -44,9 +50,6 @@
     ],
     "name:eng_x_preferred":[
         "Easton"
-    ],
-    "name:eng_x_variant":[
-        "ESW"
     ],
     "name:eus_x_preferred":[
         "Easton"
@@ -177,7 +180,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Easton",
     "wof:parent_id":102084259,
     "wof:placetype":"locality",

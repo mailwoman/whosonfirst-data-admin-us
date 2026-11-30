@@ -28,6 +28,12 @@
     "lbl:bbox":"-115.83236,46.55435,-115.79236,46.59435",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1243591063 name=Cardiff Spur language=und privateuse=variant: \"Spur form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -346,7 +352,7 @@
     "name:ukr_x_preferred":[
         "\u041a\u0430\u0440\u0434\u0456\u0444\u0444"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Cardiff Spur"
     ],
     "name:urd_x_preferred":[
@@ -399,7 +405,7 @@
         }
     ],
     "wof:id":1243591063,
-    "wof:lastmodified":1566640348,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cardiff",
     "wof:parent_id":102086071,
     "wof:placetype":"locality",

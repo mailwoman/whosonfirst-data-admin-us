@@ -29,13 +29,19 @@
     "lbl:bbox":"-98.01677,46.92609,-97.97677,46.96609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1309830329 name=Valley City Station language=und privateuse=variant: \"Railway-station form of the holder's name; the only namesake is in Ohio, 1430 km away.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "North Valley City"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Valley City Station"
     ],
     "src:geom":"geonames",
@@ -64,7 +70,7 @@
         }
     ],
     "wof:id":1309830329,
-    "wof:lastmodified":1613724190,
+    "wof:lastmodified":1796066469,
     "wof:name":"North Valley City",
     "wof:parent_id":404480113,
     "wof:placetype":"locality",

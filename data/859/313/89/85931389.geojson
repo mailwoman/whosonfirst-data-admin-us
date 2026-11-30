@@ -18,6 +18,17 @@
     "lbl:longitude":-72.8564,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 4839704: \"North Haven\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/4839704"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85931389 name=Bricktown language=und privateuse=variant: \"GNIS-style variant on North Haven with no namesake nearer than New Jersey; a former or nickname of the holder, not a second settlement.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":41.380964,
     "mps:longitude":-72.8564,
     "mz:hierarchy_label":1,
@@ -110,7 +121,7 @@
     "name:ukr_x_preferred":[
         "\u041d\u043e\u0440\u0442-\u0413\u0435\u0439\u0432\u0435\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Bricktown"
     ],
     "name:urd_x_preferred":[
@@ -179,7 +190,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fips:code":"0954940",
-        "gn:id":4973580,
+        "gn:id":4839704,
         "gp:id":2461091,
         "qs_pg:id":156040,
         "uscensus:geoid":"0954940",
@@ -207,7 +218,7 @@
         }
     ],
     "wof:id":85931389,
-    "wof:lastmodified":1722116067,
+    "wof:lastmodified":1796066469,
     "wof:name":"North Haven",
     "wof:parent_id":404495789,
     "wof:placetype":"locality",

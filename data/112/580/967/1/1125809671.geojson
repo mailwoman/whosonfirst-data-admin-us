@@ -18,6 +18,12 @@
     "lbl:longitude":-122.4354,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125809671 name=Chautauqua language=und privateuse=variant: \"Ellisport was named Chautauqua until 1912; the Chautauqua point 0.4 km away is the same Vashon community under its earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -25,7 +31,7 @@
     "name:eng_x_preferred":[
         "Ellisport"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Chautauqua"
     ],
     "qs_pg:aaroncc":"US",
@@ -79,7 +85,7 @@
         }
     ],
     "wof:id":1125809671,
-    "wof:lastmodified":1566636016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elisport",
     "wof:parent_id":102086191,
     "wof:placetype":"locality",

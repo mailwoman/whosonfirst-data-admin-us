@@ -14,6 +14,12 @@
     "lbl:longitude":-76.072333,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101719691 name=Delano Twp language=eng privateuse=variant: \"Township that contains the holder and shares its name; no second settlement, so the township name is the holder's own.\"",
+            "property":"name:eng_x_historical"
+        }
+    ],
     "mps:latitude":40.842731,
     "mps:longitude":-76.072333,
     "mz:hierarchy_label":1,
@@ -40,11 +46,11 @@
     "name:ell_x_preferred":[
         "\u039d\u03c4\u03b5\u03bb\u03ac\u03bd\u03bf"
     ],
+    "name:eng_x_historical":[
+        "Delano Twp"
+    ],
     "name:eng_x_preferred":[
         "Delano"
-    ],
-    "name:eng_x_variant":[
-        "Delano Twp"
     ],
     "name:eus_x_preferred":[
         "Delano"
@@ -203,7 +209,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Delano",
     "wof:parent_id":404487203,
     "wof:placetype":"locality",

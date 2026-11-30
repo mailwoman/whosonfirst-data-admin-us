@@ -16,6 +16,12 @@
     "lbl:longitude":-101.949079,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101724665 name=Chicago language=und privateuse=variant: \"Chicago was a rival Dawson County town that moved to Lamesa in 1905; the namesake record is a Nebraska township record 1071 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":32.731212,
     "mps:longitude":-101.949079,
     "mz:hierarchy_label":1,
@@ -144,9 +150,6 @@
     "name:ukr_x_preferred":[
         "\u041b\u0430\u043c\u0435\u0441\u0430"
     ],
-    "name:und_x_variant":[
-        "Chicago"
-    ],
     "name:urd_x_preferred":[
         "\u0644\u0627\u0645\u06cc\u0633\u0627\u060c \u0679\u06cc\u06a9\u0633\u0627\u0633"
     ],
@@ -231,7 +234,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lamesa",
     "wof:parent_id":102082485,
     "wof:placetype":"locality",

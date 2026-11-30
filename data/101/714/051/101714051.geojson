@@ -31,6 +31,12 @@
     "lbl:longitude":-81.634602,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101714051 name=Lawrence language=und privateuse=variant: \"Short form of North Lawrence; the namesake is the Lawrence Township record containing the holder.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":40.842063,
     "mps:longitude":-81.634602,
     "mz:hierarchy_label":1,
@@ -88,7 +94,7 @@
     "name:ukr_x_preferred":[
         "\u041d\u043e\u0440\u0442-\u041b\u043e\u0440\u0435\u043d\u0441"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Lawrence"
     ],
     "name:vol_x_preferred":[
@@ -185,7 +191,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116401,
+    "wof:lastmodified":1796066469,
     "wof:name":"North Lawrence",
     "wof:parent_id":404524263,
     "wof:placetype":"locality",

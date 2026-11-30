@@ -28,13 +28,19 @@
     "lbl:bbox":"-80.14758,39.34092,-80.10758,39.38092",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276139003 name=McGees Crossing language=und privateuse=variant: \"Possessive of the holder name plus Crossing is the holder's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "McGee"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "McGees Crossing"
     ],
     "src:geom":"geonames",
@@ -61,7 +67,7 @@
         }
     ],
     "wof:id":1276139003,
-    "wof:lastmodified":1566621349,
+    "wof:lastmodified":1796066469,
     "wof:name":"McGee",
     "wof:parent_id":102083351,
     "wof:placetype":"locality",

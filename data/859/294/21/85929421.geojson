@@ -18,6 +18,12 @@
     "lbl:longitude":-107.778993,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85929421 name=RIL language=eng privateuse=variant: \"IATA airport code for the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":39.535793,
     "mps:longitude":-107.778993,
     "mz:hierarchy_label":1,
@@ -58,9 +64,6 @@
     ],
     "name:eng_x_preferred":[
         "Rifle"
-    ],
-    "name:eng_x_variant":[
-        "RIL"
     ],
     "name:eus_x_preferred":[
         "Rifle"
@@ -217,7 +220,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rifle",
     "wof:parent_id":102084085,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-107.734343,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85976655 name=DMN language=eng privateuse=variant: \"IATA airport code for the holder's airport, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.25478,
     "mps:longitude":-107.734343,
     "mz:hierarchy_label":1,
@@ -69,7 +75,6 @@
         "Deming"
     ],
     "name:eng_x_variant":[
-        "DMN",
         "Denning"
     ],
     "name:epo_x_preferred":[
@@ -344,7 +349,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116111,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Deming",
     "wof:parent_id":102081581,

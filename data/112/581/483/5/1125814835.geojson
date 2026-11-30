@@ -18,6 +18,12 @@
     "lbl:longitude":-108.84564,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125814835 name=Dilco language=und privateuse=variant: \"Dilco was the coal camp's original name before the post office took the name Mentmore.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,7 @@
     "name:swe_x_preferred":[
         "Mentmore"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Dilco"
     ],
     "qs_pg:aaroncc":"US",
@@ -101,7 +107,7 @@
         }
     ],
     "wof:id":1125814835,
-    "wof:lastmodified":1566635416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mentmore",
     "wof:parent_id":102081579,
     "wof:placetype":"locality",

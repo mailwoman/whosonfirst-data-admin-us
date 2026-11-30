@@ -28,14 +28,17 @@
     "lbl:bbox":"-82.03622,29.95191,-81.99622,29.99191",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226461731 name=Kingsley language=und privateuse=variant: \"Kingsley is a separate locality in Clay County 2.2 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Kingsley Village"
-    ],
-    "name:und_x_variant":[
-        "Kingsley"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -60,7 +63,7 @@
         }
     ],
     "wof:id":1226461731,
-    "wof:lastmodified":1566642674,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kingsley Village",
     "wof:parent_id":102085797,
     "wof:placetype":"locality",

@@ -28,13 +28,19 @@
     "lbl:bbox":"-97.99032,33.18039,-97.95032,33.22039",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1326549823 name=Vineyard language=und privateuse=variant: \"Wizard Wells was called Vineyard until the railroad town 3.6 km south took the name; the namesake is that later town.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Wizard Wells"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Vineyard"
     ],
     "src:geom":"geonames",
@@ -60,7 +66,7 @@
         }
     ],
     "wof:id":1326549823,
-    "wof:lastmodified":1566608366,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wizard Wells",
     "wof:parent_id":102081443,
     "wof:placetype":"locality",

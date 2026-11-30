@@ -29,6 +29,12 @@
     "lbl:bbox":"-81.16649,40.39729,-81.12649,40.43729",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209930027 name=Mastersville Station language=und privateuse=variant: \"Holder also carries Mastersville and Masterville, so the station name is an earlier name of the community.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,12 +44,14 @@
     "name:rus_x_preferred":[
         "\u041a\u043e\u043d\u043e\u0442\u043e\u043d"
     ],
+    "name:und_x_historical":[
+        "Mastersville Station"
+    ],
     "name:und_x_variant":[
         "Masterville",
         "Connotton",
         "Conoten",
         "Concotton",
-        "Mastersville Station",
         "Connoton",
         "Mastersville"
     ],
@@ -73,7 +81,7 @@
         }
     ],
     "wof:id":1209930027,
-    "wof:lastmodified":1613717442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Conotton",
     "wof:parent_id":404525579,
     "wof:placetype":"locality",

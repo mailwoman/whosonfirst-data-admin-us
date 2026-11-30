@@ -18,6 +18,12 @@
     "lbl:longitude":-75.522539,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85978281 name=OIC language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.533447,
     "mps:longitude":-75.522539,
     "mz:hierarchy_label":1,
@@ -48,8 +54,7 @@
         "Norwich"
     ],
     "name:eng_x_variant":[
-        "Norwich, Town of",
-        "OIC"
+        "Norwich, Town of"
     ],
     "name:epo_x_preferred":[
         "Norwich"
@@ -242,7 +247,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norwich",
     "wof:parent_id":404522141,
     "wof:placetype":"locality",

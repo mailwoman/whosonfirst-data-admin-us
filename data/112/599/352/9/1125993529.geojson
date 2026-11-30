@@ -18,15 +18,18 @@
     "lbl:longitude":-110.97537,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125993529 name=Kitchen Ranch language=und privateuse=variant: \"Pete Kitchen's ranch, a named property rather than the settlement.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "Calabasas"
-    ],
-    "name:und_x_variant":[
-        "Kitchen Ranch"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -79,7 +82,7 @@
         }
     ],
     "wof:id":1125993529,
-    "wof:lastmodified":1566636409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calabasas",
     "wof:parent_id":102086827,
     "wof:placetype":"locality",

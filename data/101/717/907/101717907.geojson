@@ -14,6 +14,16 @@
     "lbl:longitude":-75.368893,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101717907 name=ABE language=eng privateuse=variant: \"Airport code for the airport serving the holder. The nearest namesake is an unrelated distant locality.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101717907 name=Bethlehem Twp language=eng privateuse=variant: \"Name of the same-named civil township adjoining the borough; its only locality record is a no-concordance township centroid.\"",
+            "property":"name:eng_x_historical"
+        }
+    ],
     "mps:latitude":40.626475,
     "mps:longitude":-75.368893,
     "mz:hierarchy_label":1,
@@ -70,12 +80,11 @@
     "name:ell_x_preferred":[
         "\u0392\u03b7\u03b8\u03bb\u03b5\u03ad\u03bc"
     ],
+    "name:eng_x_historical":[
+        "Bethlehem Twp"
+    ],
     "name:eng_x_preferred":[
         "Bethlehem"
-    ],
-    "name:eng_x_variant":[
-        "ABE",
-        "Bethlehem Twp"
     ],
     "name:epo_x_preferred":[
         "Bethlehem"
@@ -346,7 +355,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116344,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bethlehem",
     "wof:parent_id":404485987,
     "wof:placetype":"locality",

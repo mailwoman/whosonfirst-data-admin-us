@@ -29,6 +29,12 @@
     "lbl:bbox":"-82.55905,38.96702,-82.51905,39.00702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293899649 name=Rocky Hill language=und privateuse=variant: \"Rocky Hill 1326849665 is its own GNIS-concorded locality 0.5 km away in the same Bloomfield Township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -212,9 +218,6 @@
     "name:ukr_x_preferred":[
         "\u0412\u0456\u043d\u0447\u0435\u0441\u0442\u0435\u0440"
     ],
-    "name:und_x_variant":[
-        "Rocky Hill"
-    ],
     "name:urd_x_preferred":[
         "\u0648\u0646\u0686\u06cc\u0633\u0679\u0631"
     ],
@@ -258,7 +261,7 @@
         }
     ],
     "wof:id":1293899649,
-    "wof:lastmodified":1636498377,
+    "wof:lastmodified":1796066469,
     "wof:name":"Winchester",
     "wof:parent_id":404526683,
     "wof:placetype":"locality",

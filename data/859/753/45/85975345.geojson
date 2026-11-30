@@ -18,6 +18,12 @@
     "lbl:longitude":-74.942352,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975345 name=Buena Vista language=und privateuse=variant: \"Nearest is the Buena Vista Township record, whose township does not contain the holder; Buena borough was set off from it in 1948 and the township stands as a separate municipality.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":39.52669,
     "mps:longitude":-74.942352,
     "mz:hierarchy_label":1,
@@ -104,9 +110,6 @@
     "name:ukr_x_preferred":[
         "\u0411'\u044e\u043d\u0430"
     ],
-    "name:und_x_variant":[
-        "Buena Vista"
-    ],
     "name:uzb_x_preferred":[
         "Buena"
     ],
@@ -192,7 +195,7 @@
         }
     ],
     "wof:id":85975345,
-    "wof:lastmodified":1722115944,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buena",
     "wof:parent_id":404477605,
     "wof:placetype":"locality",

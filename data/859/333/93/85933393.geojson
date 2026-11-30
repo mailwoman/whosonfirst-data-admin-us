@@ -18,6 +18,12 @@
     "lbl:longitude":-81.503158,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85933393 name=AVO language=eng privateuse=variant: \"IATA or FAA code of the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":27.595174,
     "mps:longitude":-81.503158,
     "mz:hierarchy_label":1,
@@ -60,7 +66,6 @@
         "Avon Park"
     ],
     "name:eng_x_variant":[
-        "AVO",
         "Avon Pk",
         "Avonpark"
     ],
@@ -207,7 +212,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avon Park",
     "wof:parent_id":102085801,
     "wof:placetype":"locality",

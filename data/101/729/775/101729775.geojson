@@ -18,6 +18,12 @@
     "lbl:longitude":-77.203958,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101729775 name=Accotink Station language=und privateuse=variant: \"Newington grew at the railroad stop first called Accotink Station; no separate record holds the name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":38.733654,
     "mps:longitude":-77.203958,
     "mz:hierarchy_label":1,
@@ -107,7 +113,7 @@
     "name:ukr_x_preferred":[
         "\u041d\u044c\u044e\u0457\u043d\u0433\u0442\u043e\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Accotink Station"
     ],
     "name:urd_x_preferred":[
@@ -194,7 +200,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116371,
+    "wof:lastmodified":1796066469,
     "wof:name":"Newington",
     "wof:parent_id":102084863,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-119.95657,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125885793 name=Bitlers Beach Cottages language=und privateuse=variant: \"A resort cottage business at Elk Point, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,9 +48,6 @@
     ],
     "name:swe_x_preferred":[
         "Elk Point"
-    ],
-    "name:und_x_variant":[
-        "Bitlers Beach Cottages"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -97,7 +100,7 @@
         }
     ],
     "wof:id":1125885793,
-    "wof:lastmodified":1566635651,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elk Point",
     "wof:parent_id":102081541,
     "wof:placetype":"locality",

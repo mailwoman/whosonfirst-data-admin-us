@@ -18,6 +18,12 @@
     "lbl:longitude":-81.20761,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125867157 name=Franklin language=und privateuse=variant: \"Tappan was platted as Franklin; the namesake is the Franklin Township record containing it.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -34,7 +40,7 @@
     "name:pol_x_preferred":[
         "Tappan"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Franklin"
     ],
     "qs_pg:aaroncc":"US",
@@ -90,7 +96,7 @@
         }
     ],
     "wof:id":1125867157,
-    "wof:lastmodified":1613727932,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tappan",
     "wof:parent_id":404525571,
     "wof:placetype":"locality",

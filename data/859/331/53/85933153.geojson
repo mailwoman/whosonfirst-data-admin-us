@@ -18,6 +18,12 @@
     "lbl:longitude":-80.246226,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85933153 name=SUA language=eng privateuse=variant: \"IATA or FAA code of the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":27.195843,
     "mps:longitude":-80.246226,
     "mz:hierarchy_label":1,
@@ -58,9 +64,6 @@
     ],
     "name:eng_x_preferred":[
         "Stuart"
-    ],
-    "name:eng_x_variant":[
-        "SUA"
     ],
     "name:eus_x_preferred":[
         "Stuart"
@@ -224,7 +227,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115928,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stuart",
     "wof:parent_id":102085777,
     "wof:placetype":"locality",

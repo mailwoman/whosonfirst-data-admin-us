@@ -14,6 +14,12 @@
     "lbl:longitude":-77.722476,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85949165 name=HGR language=eng privateuse=variant: \"HGR is the Hagerstown airport code.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":39.644106,
     "mps:longitude":-77.722476,
     "mz:hierarchy_label":1,
@@ -69,9 +75,6 @@
     ],
     "name:eng_x_preferred":[
         "Hagerstown"
-    ],
-    "name:eng_x_variant":[
-        "HGR"
     ],
     "name:epo_x_preferred":[
         "Hagerstown"
@@ -392,7 +395,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116029,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Hagerstown",
     "wof:parent_id":102082189,

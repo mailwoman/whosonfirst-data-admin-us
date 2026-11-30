@@ -18,6 +18,12 @@
     "lbl:longitude":-99.897179,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85973657 name=AHF language=eng privateuse=variant: \"IATA airport code, not a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.304966,
     "mps:longitude":-99.897179,
     "mz:hierarchy_label":1,
@@ -49,9 +55,6 @@
     ],
     "name:eng_x_preferred":[
         "Arapahoe"
-    ],
-    "name:eng_x_variant":[
-        "AHF"
     ],
     "name:eus_x_preferred":[
         "Arapahoe"
@@ -218,7 +221,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arapahoe",
     "wof:parent_id":404519063,
     "wof:placetype":"locality",

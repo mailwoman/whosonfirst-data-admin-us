@@ -18,6 +18,48 @@
     "lbl:longitude":-92.71321,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125797389 name=Rock Hill language=ceb privateuse=preferred: \"Rock Hill (85948581) is a census place 18 km away; the wd id shared with The Rock is a mis-concordance.\"",
+            "property":"name:ceb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125797389 name=Rock Hill language=cym privateuse=preferred: \"Rock Hill (85948581) is a census place 18 km away; the wd id shared with The Rock is a mis-concordance.\"",
+            "property":"name:cym_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125797389 name=Rock Hill language=deu privateuse=preferred: \"Rock Hill (85948581) is a census place 18 km away; the wd id shared with The Rock is a mis-concordance.\"",
+            "property":"name:deu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125797389 name=Rock Hill language=eng privateuse=variant: \"Rock Hill (85948581) is a census place 18 km away; the wd id shared with The Rock is a mis-concordance.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125797389 name=Rock Hill language=fra privateuse=preferred: \"Rock Hill (85948581) is a census place 18 km away; the wd id shared with The Rock is a mis-concordance.\"",
+            "property":"name:fra_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125797389 name=Rock Hill language=gle privateuse=preferred: \"Rock Hill (85948581) is a census place 18 km away; the wd id shared with The Rock is a mis-concordance.\"",
+            "property":"name:gle_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125797389 name=Rock Hill language=lld privateuse=preferred: \"Rock Hill (85948581) is a census place 18 km away; the wd id shared with The Rock is a mis-concordance.\"",
+            "property":"name:lld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125797389 name=Rock Hill language=nld privateuse=preferred: \"Rock Hill (85948581) is a census place 18 km away; the wd id shared with The Rock is a mis-concordance.\"",
+            "property":"name:nld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125797389 name=Rock Hill language=pol privateuse=preferred: \"Rock Hill (85948581) is a census place 18 km away; the wd id shared with The Rock is a mis-concordance.\"",
+            "property":"name:pol_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125797389 name=Rock Hill language=spa privateuse=preferred: \"Rock Hill (85948581) is a census place 18 km away; the wd id shared with The Rock is a mis-concordance.\"",
+            "property":"name:spa_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -25,47 +67,17 @@
     "name:azb_x_preferred":[
         "\u0631\u0648\u06a9 \u0647\u06cc\u0644"
     ],
-    "name:ceb_x_preferred":[
-        "Rock Hill"
-    ],
     "name:che_x_preferred":[
         "\u0420\u043e\u043a-\u0413\u0438\u043b\u043b"
     ],
-    "name:cym_x_preferred":[
-        "Rock Hill"
-    ],
-    "name:deu_x_preferred":[
-        "Rock Hill"
-    ],
     "name:eng_x_preferred":[
         "The Rock"
-    ],
-    "name:eng_x_variant":[
-        "Rock Hill"
     ],
     "name:fas_x_preferred":[
         "\u0631\u0627\u06a9 \u0647\u06cc\u0644\u060c \u0644\u0648\u0626\u06cc\u0632\u06cc\u0627\u0646\u0627"
     ],
     "name:fas_x_variant":[
         "\u0631\u0627\u06a9 \u0647\u06cc\u0644"
-    ],
-    "name:fra_x_preferred":[
-        "Rock Hill"
-    ],
-    "name:gle_x_preferred":[
-        "Rock Hill"
-    ],
-    "name:lld_x_preferred":[
-        "Rock Hill"
-    ],
-    "name:nld_x_preferred":[
-        "Rock Hill"
-    ],
-    "name:pol_x_preferred":[
-        "Rock Hill"
-    ],
-    "name:spa_x_preferred":[
-        "Rock Hill"
     ],
     "name:srp_x_preferred":[
         "\u0420\u043e\u043a \u0425\u0438\u043b"
@@ -124,7 +136,7 @@
         }
     ],
     "wof:id":1125797389,
-    "wof:lastmodified":1690892695,
+    "wof:lastmodified":1796066469,
     "wof:name":"The Rock",
     "wof:parent_id":102086681,
     "wof:placetype":"locality",

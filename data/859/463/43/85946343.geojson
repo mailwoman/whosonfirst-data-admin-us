@@ -14,6 +14,12 @@
     "lbl:longitude":-96.667263,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85946343 name=Lazette language=und privateuse=variant: \"Lazette was a separate town north of Cambridge that moved to the railroad townsite in 1880.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":37.317985,
     "mps:longitude":-96.667263,
     "mz:hierarchy_label":1,
@@ -130,9 +136,6 @@
     "name:ukr_x_variant":[
         "\u041a\u0435\u043c\u0431\u0440\u0438\u0434\u0436"
     ],
-    "name:und_x_variant":[
-        "Lazette"
-    ],
     "name:urd_x_preferred":[
         "\u06a9\u06cc\u0645\u0628\u0631\u062c\u060c \u06a9\u0646\u0633\u0627\u0633"
     ],
@@ -241,7 +244,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cambridge",
     "wof:parent_id":404503323,
     "wof:placetype":"locality",

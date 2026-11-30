@@ -17,6 +17,12 @@
     "lbl:longitude":-151.841066,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85916869 name=PGM language=eng privateuse=variant: \"Three-letter airport code for the holder's airstrip, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":59.338427,
     "mps:longitude":-151.841066,
     "mz:hierarchy_label":1,
@@ -47,7 +53,6 @@
         "Port Graham"
     ],
     "name:eng_x_variant":[
-        "PGM",
         "Pt Graham",
         "Pt. Graham"
     ],
@@ -171,7 +176,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115928,
+    "wof:lastmodified":1796066469,
     "wof:name":"Port Graham",
     "wof:parent_id":102081909,
     "wof:placetype":"locality",

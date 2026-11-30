@@ -18,6 +18,12 @@
     "lbl:longitude":-81.347751,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85933123 name=Nela Isle (in part) language=und privateuse=variant: \"Nela Isle is a residential island community in Lake Conway absorbed into Belle Isle; no separate gazetteer record.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":28.47555,
     "mps:longitude":-81.347751,
     "mz:hierarchy_label":1,
@@ -125,9 +131,6 @@
     "name:ukr_x_preferred":[
         "\u0411\u0435\u043b\u044c-\u0410\u0439\u043b"
     ],
-    "name:und_x_variant":[
-        "Nela Isle (in part)"
-    ],
     "name:uzb_x_preferred":[
         "Belle Isle"
     ],
@@ -200,7 +203,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115928,
+    "wof:lastmodified":1796066469,
     "wof:name":"Belle Isle",
     "wof:parent_id":102085847,
     "wof:placetype":"locality",

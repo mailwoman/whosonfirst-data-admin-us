@@ -18,15 +18,18 @@
     "lbl:longitude":-122.88709,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125981487 name=Hartstine Island language=und privateuse=variant: \"A spelling of the island name, a landform and not the community name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "Hartstene"
-    ],
-    "name:und_x_variant":[
-        "Hartstine Island"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -79,7 +82,7 @@
         }
     ],
     "wof:id":1125981487,
-    "wof:lastmodified":1566637272,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hartstene",
     "wof:parent_id":102084215,
     "wof:placetype":"locality",

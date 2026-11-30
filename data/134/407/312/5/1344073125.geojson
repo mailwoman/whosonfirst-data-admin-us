@@ -28,6 +28,12 @@
     "lbl:bbox":"-105.45029,35.31421,-105.41029,35.35421",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1344073125 name=Pueblo language=und privateuse=variant: \"Pueblo is a census-designated place 1.2 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,8 +41,7 @@
         "Upper Pueblo"
     ],
     "name:und_x_variant":[
-        "El Pueblo",
-        "Pueblo"
+        "El Pueblo"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -61,7 +66,7 @@
         }
     ],
     "wof:id":1344073125,
-    "wof:lastmodified":1566610378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Upper Pueblo",
     "wof:parent_id":102081565,
     "wof:placetype":"locality",

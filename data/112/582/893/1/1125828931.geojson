@@ -18,6 +18,12 @@
     "lbl:longitude":-86.51,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125828931 name=Rainstorm Station language=und privateuse=variant: \"Garbled station form of the holder's own name (Rainstown Station).\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -25,7 +31,7 @@
     "name:eng_x_preferred":[
         "Raintown"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Rainstorm Station"
     ],
     "qs_pg:aaroncc":"US",
@@ -77,7 +83,7 @@
         }
     ],
     "wof:id":1125828931,
-    "wof:lastmodified":1613733648,
+    "wof:lastmodified":1796066469,
     "wof:name":"Raintown",
     "wof:parent_id":404500025,
     "wof:placetype":"locality",

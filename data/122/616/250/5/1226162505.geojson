@@ -29,14 +29,17 @@
     "lbl:bbox":"-72.59594,44.19006,-72.55594,44.23006",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226162505 name=Berlin language=und privateuse=variant: \"Berlin has its own GeoNames-concorded locality record 3.1 km west of Berlin Corners.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Berlin Corners"
-    ],
-    "name:und_x_variant":[
-        "Berlin"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +66,7 @@
         }
     ],
     "wof:id":1226162505,
-    "wof:lastmodified":1613743948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Berlin Corners",
     "wof:parent_id":404527069,
     "wof:placetype":"locality",

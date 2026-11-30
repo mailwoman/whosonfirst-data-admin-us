@@ -18,6 +18,12 @@
     "lbl:longitude":-115.689008,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85938027 name=MUO language=eng privateuse=variant: \"IATA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":43.136216,
     "mps:longitude":-115.689008,
     "mz:hierarchy_label":1,
@@ -63,7 +69,6 @@
         "Mountain Home"
     ],
     "name:eng_x_variant":[
-        "MUO",
         "Mt Home",
         "Mtn Home"
     ],
@@ -261,7 +266,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mountain Home",
     "wof:parent_id":102086075,
     "wof:placetype":"locality",

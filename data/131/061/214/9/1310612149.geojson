@@ -28,6 +28,12 @@
     "lbl:bbox":"-82.43376,37.34594,-82.39376,37.38594",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310612149 name=Marrowbone - Regina Post Office language=und privateuse=variant: \"Joint post office named for Marrowbone and the separate community Regina.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,9 +42,6 @@
     ],
     "name:eng_x_preferred":[
         "Marrowbone"
-    ],
-    "name:und_x_variant":[
-        "Marrowbone - Regina Post Office"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +66,7 @@
         }
     ],
     "wof:id":1310612149,
-    "wof:lastmodified":1566624880,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marrowbone",
     "wof:parent_id":102085449,
     "wof:placetype":"locality",

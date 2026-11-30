@@ -29,6 +29,12 @@
     "lbl:bbox":"-82.93018,39.13173,-82.89018,39.17173",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343378311 name=Omega Station language=und privateuse=variant: \"Holder's own name with Station.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -227,8 +233,10 @@
     "name:ukr_x_preferred":[
         "\u041e\u043c\u0435\u0433\u0430"
     ],
+    "name:und_x_historical":[
+        "Omega Station"
+    ],
     "name:und_x_variant":[
-        "Omega Station",
         "Sharonville",
         "Sharon"
     ],
@@ -266,7 +274,7 @@
         }
     ],
     "wof:id":1343378311,
-    "wof:lastmodified":1613705808,
+    "wof:lastmodified":1796066469,
     "wof:name":"Omega",
     "wof:parent_id":404526115,
     "wof:placetype":"locality",

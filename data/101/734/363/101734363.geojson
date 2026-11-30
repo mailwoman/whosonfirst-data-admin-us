@@ -16,6 +16,32 @@
     "lbl:longitude":-108.723055,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101734363 name=Ethete Saint Michael Mission language=eng privateuse=variant: \"Name of St. Michael's Mission at Ethete, a church institution rather than the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734363 name=Ethete Saint Michael Msn language=eng privateuse=variant: \"Name of St. Michael's Mission at Ethete, a church institution rather than the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734363 name=Ethete St Michael Mission language=eng privateuse=variant: \"Name of St. Michael's Mission at Ethete, a church institution rather than the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734363 name=Ethete St Michael Msn language=eng privateuse=variant: \"Name of St. Michael's Mission at Ethete, a church institution rather than the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734363 name=Ethete St. Michael Mission language=eng privateuse=variant: \"Name of St. Michael's Mission at Ethete, a church institution rather than the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734363 name=Ethete St. Michael Msn language=eng privateuse=variant: \"Name of St. Michael's Mission at Ethete, a church institution rather than the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.98921,
     "mps:longitude":-108.723055,
     "mz:hierarchy_label":1,
@@ -44,14 +70,6 @@
     ],
     "name:eng_x_preferred":[
         "Ethete"
-    ],
-    "name:eng_x_variant":[
-        "Ethete Saint Michael Mission",
-        "Ethete Saint Michael Msn",
-        "Ethete St Michael Mission",
-        "Ethete St Michael Msn",
-        "Ethete St. Michael Mission",
-        "Ethete St. Michael Msn"
     ],
     "name:eus_x_preferred":[
         "Ethete"
@@ -179,7 +197,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ethete",
     "wof:parent_id":102081203,
     "wof:placetype":"locality",

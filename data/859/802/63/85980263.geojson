@@ -18,6 +18,20 @@
     "lbl:longitude":-77.651594,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85980263 name=Roanoke Rapids Air Force Sta language=eng privateuse=variant: \"Name of the Air Force station, a military installation.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85980263 name=Ronok Rpd Afs language=eng privateuse=variant: \"Abbreviation of Roanoke Rapids Air Force Station, a military installation.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85980263 name=RZZ language=eng privateuse=variant: \"IATA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":36.453928,
     "mps:longitude":-77.651594,
     "mz:hierarchy_label":1,
@@ -60,12 +74,9 @@
         "Roanoke Rapids"
     ],
     "name:eng_x_variant":[
-        "RZZ",
         "Roanoke Rapid",
-        "Roanoke Rapids Air Force Sta",
         "Roanoke Rpd",
-        "Roanoke Rpds",
-        "Ronok Rpd Afs"
+        "Roanoke Rpds"
     ],
     "name:eus_x_preferred":[
         "Roanoke Rapids"
@@ -221,7 +232,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Roanoke Rapids",
     "wof:parent_id":102080921,
     "wof:placetype":"locality",

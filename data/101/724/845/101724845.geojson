@@ -16,6 +16,12 @@
     "lbl:longitude":-98.81991,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101724845 name=ETN language=eng privateuse=variant: \"Three-letter airport code for the airport serving the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.400963,
     "mps:longitude":-98.81991,
     "mz:hierarchy_label":1,
@@ -53,9 +59,6 @@
     ],
     "name:eng_x_preferred":[
         "Eastland"
-    ],
-    "name:eng_x_variant":[
-        "ETN"
     ],
     "name:epo_x_preferred":[
         "Eastland"
@@ -207,7 +210,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116292,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eastland",
     "wof:parent_id":102083191,
     "wof:placetype":"locality",

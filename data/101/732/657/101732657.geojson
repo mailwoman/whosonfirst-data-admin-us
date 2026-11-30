@@ -16,6 +16,12 @@
     "lbl:longitude":-90.447981,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101732657 name=PKF language=eng privateuse=variant: \"Three-letter airport code, never the settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":45.934479,
     "mps:longitude":-90.447981,
     "mz:hierarchy_label":1,
@@ -43,7 +49,6 @@
         "Park Falls"
     ],
     "name:eng_x_variant":[
-        "PKF",
         "Park Fls"
     ],
     "name:fas_x_preferred":[
@@ -192,7 +197,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116318,
+    "wof:lastmodified":1796066469,
     "wof:name":"Park Falls",
     "wof:parent_id":404494795,
     "wof:placetype":"locality",

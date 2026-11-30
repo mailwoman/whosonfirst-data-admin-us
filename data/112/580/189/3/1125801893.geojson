@@ -18,6 +18,12 @@
     "lbl:longitude":-75.12684,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125801893 name=Ogontz language=und privateuse=variant: \"The holder record's English name is Elkins Park, which was called Ogontz before its renaming; the nearest namesake is an unrelated place in Maine.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -25,7 +31,7 @@
     "name:eng_x_preferred":[
         "Elkins Park"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Ogontz"
     ],
     "qs_pg:aaroncc":"US",
@@ -77,7 +83,7 @@
         }
     ],
     "wof:id":1125801893,
-    "wof:lastmodified":1613729632,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peikin Park",
     "wof:parent_id":404485449,
     "wof:placetype":"locality",

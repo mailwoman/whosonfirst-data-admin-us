@@ -18,6 +18,16 @@
     "lbl:longitude":-74.142913,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975433 name=W Keansburg language=eng privateuse=variant: \"West Keansburg is a separate community in Hazlet Township (record 1259402117).\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85975433 name=West Keansburg language=eng privateuse=variant: \"Nearest is the West Keansburg record in Hazlet Township, 3 km away, a separate community.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.46974,
     "mps:longitude":-74.142913,
     "mz:hierarchy_label":1,
@@ -49,10 +59,6 @@
     ],
     "name:eng_x_preferred":[
         "Keansburg"
-    ],
-    "name:eng_x_variant":[
-        "W Keansburg",
-        "West Keansburg"
     ],
     "name:eus_x_preferred":[
         "Keansburg"
@@ -203,7 +209,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115942,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keansburg",
     "wof:parent_id":404478355,
     "wof:placetype":"locality",

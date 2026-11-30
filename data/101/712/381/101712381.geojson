@@ -16,6 +16,20 @@
     "lbl:longitude":-82.985331,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101712381 name=CMH language=eng privateuse=variant: \"IATA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101712381 name=Franklinton language=und privateuse=variant: \"Franklinton was a separate 1797 settlement annexed by Columbus; the nearest namesake is an unrelated Kentucky locality.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101712381 name=C language=eng privateuse=colloquial: \"The single letter C (eng colloquial) is not a name for Columbus, Ohio, and the identical row sits on Cleveland (101712563).\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":39.980761,
     "mps:longitude":-82.985331,
     "mz:hierarchy_label":1,
@@ -123,14 +137,12 @@
         "Indie Art Capital",
         "Cowtown",
         "The Biggest Small Town In America",
-        "Buckeye City",
-        "C"
+        "Buckeye City"
     ],
     "name:eng_x_preferred":[
         "Columbus"
     ],
     "name:eng_x_variant":[
-        "CMH",
         "Cowtown"
     ],
     "name:epo_x_preferred":[
@@ -461,9 +473,6 @@
     "name:ukr_x_preferred":[
         "\u041a\u043e\u043b\u0443\u043c\u0431\u0443\u0441"
     ],
-    "name:und_x_variant":[
-        "Franklinton"
-    ],
     "name:urd_x_preferred":[
         "\u06a9\u0648\u0644\u0645\u0628\u0633\u060c \u0627\u0648\u06c1\u0627\u0626\u06cc\u0648"
     ],
@@ -696,7 +705,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116290,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Columbus",
     "wof:parent_id":404524625,

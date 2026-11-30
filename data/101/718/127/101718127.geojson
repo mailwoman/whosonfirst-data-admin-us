@@ -16,6 +16,16 @@
     "lbl:longitude":-77.857341,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101718127 name=College Township language=eng privateuse=variant: \"College Township is a separate adjoining municipality (Lemont, Houserville) that does not contain State College borough.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101718127 name=SCE language=eng privateuse=variant: \"Airport code for the airport serving the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.793225,
     "mps:longitude":-77.857341,
     "mz:hierarchy_label":1,
@@ -55,9 +65,7 @@
         "State College"
     ],
     "name:eng_x_variant":[
-        "SCE",
-        "Statecollege",
-        "College Township"
+        "Statecollege"
     ],
     "name:eus_x_preferred":[
         "State College"
@@ -328,7 +336,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116390,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"State College",
     "wof:parent_id":404485883,

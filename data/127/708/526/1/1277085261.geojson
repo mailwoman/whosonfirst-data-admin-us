@@ -29,6 +29,12 @@
     "lbl:bbox":"-89.35564,38.23838,-89.31564,38.27838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1277085261 name=Bolo language=und privateuse=variant: \"Nearest namesake is the no-concordance record of Bolo Township, which contains the holder; the variant is the holder's own earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,7 +71,7 @@
     "name:swe_x_preferred":[
         "Posen"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Bolo"
     ],
     "name:vol_x_preferred":[
@@ -96,7 +102,7 @@
         }
     ],
     "wof:id":1277085261,
-    "wof:lastmodified":1613712283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Posen",
     "wof:parent_id":404498825,
     "wof:placetype":"locality",

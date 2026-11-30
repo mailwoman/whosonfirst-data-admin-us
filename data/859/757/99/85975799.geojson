@@ -18,6 +18,12 @@
     "lbl:longitude":-74.051036,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975799 name=Generic Railway Station language=eng privateuse=variant: \"Placeholder text for a railway station, not a place name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.042886,
     "mps:longitude":-74.051036,
     "mz:hierarchy_label":1,
@@ -46,9 +52,6 @@
     ],
     "name:eng_x_preferred":[
         "Mantoloking"
-    ],
-    "name:eng_x_variant":[
-        "Generic Railway Station"
     ],
     "name:eus_x_preferred":[
         "Mantoloking"
@@ -195,7 +198,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mantoloking",
     "wof:parent_id":404477337,
     "wof:placetype":"locality",

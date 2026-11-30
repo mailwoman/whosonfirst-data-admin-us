@@ -29,6 +29,12 @@
     "lbl:bbox":"-83.0938,40.41395,-83.0538,40.45395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1193156473 name=Fort Morrow language=und privateuse=variant: \"Fort Morrow was a War of 1812 fort near Norton, not a name of the settlement.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -108,7 +114,6 @@
         "\u041d\u043e\u0440\u0442\u043e\u043d"
     ],
     "name:und_x_variant":[
-        "Fort Morrow",
         "Fort Norton"
     ],
     "name:vol_x_preferred":[
@@ -139,7 +144,7 @@
         }
     ],
     "wof:id":1193156473,
-    "wof:lastmodified":1613719156,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norton",
     "wof:parent_id":404523463,
     "wof:placetype":"locality",

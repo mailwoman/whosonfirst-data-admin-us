@@ -20,6 +20,13 @@
     "lbl:longitude":-71.450481,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8531960: \"Lincoln\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8531960"
+        }
+    ],
     "mps:latitude":41.908034,
     "mps:longitude":-71.450481,
     "mz:hierarchy_label":1,
@@ -235,6 +242,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":8531960,
         "uscensus:geoid":"4400741500"
     },
     "wof:concordances_official":"uscensus:geoid",
@@ -256,7 +264,7 @@
         }
     ],
     "wof:id":404488369,
-    "wof:lastmodified":1722578217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lincoln",
     "wof:parent_id":102081597,
     "wof:placetype":"localadmin",

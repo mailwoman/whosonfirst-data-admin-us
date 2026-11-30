@@ -29,13 +29,19 @@
     "lbl:bbox":"-90.44816,34.95509,-90.40816,34.99509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1243275159 name=Penjur Spur language=und privateuse=variant: \"Holder's own name with a rail or landing suffix; the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Penjur"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Penjur Spur"
     ],
     "src:geom":"geonames",
@@ -61,7 +67,7 @@
         }
     ],
     "wof:id":1243275159,
-    "wof:lastmodified":1566640827,
+    "wof:lastmodified":1796066469,
     "wof:name":"Penjur",
     "wof:parent_id":102082037,
     "wof:placetype":"locality",

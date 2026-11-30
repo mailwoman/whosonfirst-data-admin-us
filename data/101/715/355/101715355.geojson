@@ -16,6 +16,12 @@
     "lbl:longitude":-97.950071,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101715355 name=CHK language=eng privateuse=variant: \"Airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":35.036793,
     "mps:longitude":-97.950071,
     "mz:hierarchy_label":1,
@@ -56,9 +62,6 @@
     ],
     "name:eng_x_preferred":[
         "Chickasha"
-    ],
-    "name:eng_x_variant":[
-        "CHK"
     ],
     "name:eus_x_preferred":[
         "Chickasha"
@@ -228,7 +231,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chickasha",
     "wof:parent_id":102083901,
     "wof:placetype":"locality",

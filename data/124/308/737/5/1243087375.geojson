@@ -29,14 +29,17 @@
     "lbl:bbox":"-72.76677,43.95229,-72.72677,43.99229",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1243087375 name=Braintree language=und privateuse=variant: \"Braintree has its own GeoNames-concorded locality record 1.8 km east of West Braintree.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "West Braintree"
-    ],
-    "name:und_x_variant":[
-        "Braintree"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +66,7 @@
         }
     ],
     "wof:id":1243087375,
-    "wof:lastmodified":1613738259,
+    "wof:lastmodified":1796066469,
     "wof:name":"West Braintree",
     "wof:parent_id":404527029,
     "wof:placetype":"locality",

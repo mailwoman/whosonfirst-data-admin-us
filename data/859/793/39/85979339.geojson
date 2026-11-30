@@ -18,6 +18,52 @@
     "lbl:longitude":-73.850996,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85979339 name=Milton language=cat privateuse=preferred: \"Nearest is the Milton census place (geoid 3647548), a separate community 1.7 km away.\"",
+            "property":"name:cat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979339 name=Milton language=deu privateuse=preferred: \"Nearest is the Milton census place (geoid 3647548), a separate community 1.7 km away.\"",
+            "property":"name:deu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979339 name=Milton language=eng privateuse=variant: \"Nearest is the Milton census place (geoid 3647548), a separate community 1.7 km away.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979339 name=Milton language=eus privateuse=preferred: \"Nearest is the Milton census place (geoid 3647548), a separate community 1.7 km away.\"",
+            "property":"name:eus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979339 name=Milton language=fra privateuse=preferred: \"Nearest is the Milton census place (geoid 3647548), a separate community 1.7 km away.\"",
+            "property":"name:fra_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979339 name=Milton language=hun privateuse=preferred: \"Nearest is the Milton census place (geoid 3647548), a separate community 1.7 km away.\"",
+            "property":"name:hun_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979339 name=Milton language=ita privateuse=preferred: \"Nearest is the Milton census place (geoid 3647548), a separate community 1.7 km away.\"",
+            "property":"name:ita_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979339 name=Milton language=pol privateuse=preferred: \"Nearest is the Milton census place (geoid 3647548), a separate community 1.7 km away.\"",
+            "property":"name:pol_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979339 name=Milton language=spa privateuse=preferred: \"Nearest is the Milton census place (geoid 3647548), a separate community 1.7 km away.\"",
+            "property":"name:spa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979339 name=Milton language=tur privateuse=preferred: \"Nearest is the Milton census place (geoid 3647548), a separate community 1.7 km away.\"",
+            "property":"name:tur_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979339 name=Milton language=vol privateuse=preferred: \"Nearest is the Milton census place (geoid 3647548), a separate community 1.7 km away.\"",
+            "property":"name:vol_x_preferred"
+        }
+    ],
     "mps:latitude":43.019475,
     "mps:longitude":-73.850996,
     "mz:hierarchy_label":1,
@@ -26,41 +72,14 @@
     "name:ara_x_preferred":[
         "\u0645\u064a\u0644\u062a\u0648\u0646"
     ],
-    "name:cat_x_preferred":[
-        "Milton"
-    ],
     "name:che_x_preferred":[
         "\u041c\u0438\u043b\u0442\u043e\u043d"
-    ],
-    "name:deu_x_preferred":[
-        "Milton"
     ],
     "name:eng_x_preferred":[
         "North Ballston Spa"
     ],
-    "name:eng_x_variant":[
-        "Milton"
-    ],
-    "name:eus_x_preferred":[
-        "Milton"
-    ],
     "name:fas_x_preferred":[
         "\u0645\u06cc\u0644\u062a\u0648\u0646"
-    ],
-    "name:fra_x_preferred":[
-        "Milton"
-    ],
-    "name:hun_x_preferred":[
-        "Milton"
-    ],
-    "name:ita_x_preferred":[
-        "Milton"
-    ],
-    "name:pol_x_preferred":[
-        "Milton"
-    ],
-    "name:spa_x_preferred":[
-        "Milton"
     ],
     "name:srp_x_preferred":[
         "\u041d\u043e\u0440\u0442 \u0411\u043e\u043b\u0441\u0442\u043e\u043d \u0421\u043f\u0430"
@@ -68,17 +87,11 @@
     "name:tat_x_preferred":[
         "\u041c\u0438\u043b\u0442\u043e\u043d"
     ],
-    "name:tur_x_preferred":[
-        "Milton"
-    ],
     "name:ukr_x_preferred":[
         "\u041c\u0456\u043b\u0442\u043e\u043d"
     ],
     "name:und_x_variant":[
         "North Ballston Spa CDP"
-    ],
-    "name:vol_x_preferred":[
-        "Milton"
     ],
     "qs:a0":"United States",
     "qs:a1":"*New York",
@@ -155,7 +168,7 @@
         }
     ],
     "wof:id":85979339,
-    "wof:lastmodified":1722116086,
+    "wof:lastmodified":1796066469,
     "wof:name":"North Ballston Spa",
     "wof:parent_id":404521395,
     "wof:placetype":"locality",

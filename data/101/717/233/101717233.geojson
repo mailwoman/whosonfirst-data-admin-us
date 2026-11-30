@@ -18,6 +18,12 @@
     "lbl:longitude":-76.718753,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101717233 name=Manchester Twp language=eng privateuse=variant: \"Names the civil township, localadmin 404487823, a separate Pennsylvania municipality; the holder sits under its own same-named localadmin, not inside the township.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.060211,
     "mps:longitude":-76.718753,
     "mz:hierarchy_label":1,
@@ -115,9 +121,6 @@
     ],
     "name:eng_x_preferred":[
         "Manchester"
-    ],
-    "name:eng_x_variant":[
-        "Manchester Twp"
     ],
     "name:epo_x_preferred":[
         "Manchester"
@@ -578,7 +581,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manchester",
     "wof:parent_id":404484217,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-149.395,60.17167,-149.355,60.21167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1327150307 name=Bear Creek language=und privateuse=variant: \"85917025 is the Bear Creek census place (pop 2116) 3.4 km away that contains Woodrow.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,9 +45,6 @@
     ],
     "name:pol_x_preferred":[
         "Woodrow"
-    ],
-    "name:und_x_variant":[
-        "Bear Creek"
     ],
     "name:vol_x_preferred":[
         "Woodrow"
@@ -69,7 +72,7 @@
         }
     ],
     "wof:id":1327150307,
-    "wof:lastmodified":1566607745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Woodrow",
     "wof:parent_id":102081909,
     "wof:placetype":"locality",

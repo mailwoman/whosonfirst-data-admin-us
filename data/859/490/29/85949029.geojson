@@ -14,6 +14,16 @@
     "lbl:longitude":-70.178334,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85949029 name=Brettun's Mill language=und privateuse=variant: \"Brettuns Mills is a village in the town of Livermore across the river; no record in the gazetteer\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85949029 name=Livermore language=eng privateuse=variant: \"1729454437 is the centroid of the town of Livermore, a different town from Livermore Falls\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":44.472116,
     "mps:longitude":-70.178334,
     "mz:hierarchy_label":1,
@@ -36,9 +46,6 @@
     ],
     "name:eng_x_preferred":[
         "Livermore Falls"
-    ],
-    "name:eng_x_variant":[
-        "Livermore"
     ],
     "name:eus_x_preferred":[
         "Livermore Falls"
@@ -93,9 +100,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041b\u0456\u0432\u0435\u0440\u043c\u043e\u0440-\u0424\u043e\u043b\u043b\u0441"
-    ],
-    "name:und_x_variant":[
-        "Brettun's Mill"
     ],
     "name:urd_x_preferred":[
         "\u0644\u06cc\u0648\u0631\u0645\u0648\u0631 \u0641\u0627\u0644\u0632"
@@ -185,7 +189,7 @@
         }
     ],
     "wof:id":85949029,
-    "wof:lastmodified":1722116011,
+    "wof:lastmodified":1796066469,
     "wof:name":"Livermore Falls",
     "wof:parent_id":404474839,
     "wof:placetype":"locality",

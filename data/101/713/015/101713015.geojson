@@ -14,6 +14,12 @@
     "lbl:longitude":-81.342047,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101713015 name=Russell Township language=eng privateuse=variant: \"Russell Township is the civil township from which South Russell village was carved and remains a distinct jurisdiction; no locality record carries the name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.432872,
     "mps:longitude":-81.342047,
     "mz:hierarchy_label":1,
@@ -44,8 +50,7 @@
         "South Russell"
     ],
     "name:eng_x_variant":[
-        "S Russell",
-        "Russell Township"
+        "S Russell"
     ],
     "name:eus_x_preferred":[
         "South Russell"
@@ -187,7 +192,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116261,
+    "wof:lastmodified":1796066469,
     "wof:name":"South Russell",
     "wof:parent_id":404525269,
     "wof:placetype":"locality",

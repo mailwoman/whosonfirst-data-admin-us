@@ -29,6 +29,12 @@
     "lbl:bbox":"-88.22399,44.14888,-88.18399,44.18888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276997887 name=Woodville language=und privateuse=variant: \"Nearest record is the centroid of the civil town of Woodville, which contains the holder; no second settlement on record, so the variant is the holder's own earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -110,8 +116,10 @@
     "name:ukr_x_variant":[
         "\u0421\u0435\u043d\u0442-\u0414\u0436\u043e\u043d"
     ],
+    "name:und_x_historical":[
+        "Woodville"
+    ],
     "name:und_x_variant":[
-        "Woodville",
         "Saint Johns"
     ],
     "name:urd_x_preferred":[
@@ -151,7 +159,7 @@
         }
     ],
     "wof:id":1276997887,
-    "wof:lastmodified":1794999722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saint John",
     "wof:parent_id":404493067,
     "wof:placetype":"locality",

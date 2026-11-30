@@ -29,13 +29,19 @@
     "lbl:bbox":"-84.09773,42.26615,-84.05773,42.30615",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1360021361 name=Sylvan language=und privateuse=variant: \"Nearest is the 1729 Sylvan Township record 0.9 km away; Sylvan was the post office name of Sylvan Center.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Sylvan Center"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Sylvan"
     ],
     "src:geom":"geonames",
@@ -63,7 +69,7 @@
         }
     ],
     "wof:id":1360021361,
-    "wof:lastmodified":1613724135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sylvan Center",
     "wof:parent_id":404508523,
     "wof:placetype":"locality",

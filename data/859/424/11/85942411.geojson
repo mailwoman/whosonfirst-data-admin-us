@@ -18,6 +18,12 @@
     "lbl:longitude":-87.444151,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85942411 name=KKT language=eng privateuse=variant: \"IATA airport code for the holder's airport, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.771529,
     "mps:longitude":-87.444151,
     "mz:hierarchy_label":1,
@@ -46,9 +52,6 @@
     ],
     "name:eng_x_preferred":[
         "Kentland"
-    ],
-    "name:eng_x_variant":[
-        "KKT"
     ],
     "name:eus_x_preferred":[
         "Kentland"
@@ -205,7 +208,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115999,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kentland",
     "wof:parent_id":404501341,
     "wof:placetype":"locality",

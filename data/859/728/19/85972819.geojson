@@ -18,6 +18,12 @@
     "lbl:longitude":-107.87075,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85972819 name=MLK language=eng privateuse=variant: \"IATA airport code, not a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":48.355907,
     "mps:longitude":-107.87075,
     "mz:hierarchy_label":1,
@@ -55,9 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Malta"
-    ],
-    "name:eng_x_variant":[
-        "MLK"
     ],
     "name:est_x_preferred":[
         "Malta"
@@ -219,7 +222,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malta",
     "wof:parent_id":102085089,
     "wof:placetype":"locality",

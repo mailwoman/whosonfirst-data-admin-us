@@ -28,6 +28,12 @@
     "lbl:bbox":"-117.35421,34.57888,-117.31421,34.61888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209250633 name=Oro Grande Station language=und privateuse=variant: \"'<holder> Station' is a form of the holder's own name, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,10 +52,12 @@
     "name:pol_x_preferred":[
         "Oro Grande"
     ],
+    "name:und_x_historical":[
+        "Oro Grande Station"
+    ],
     "name:und_x_variant":[
         "Lane's Crossing",
-        "Halleck",
-        "Oro Grande Station"
+        "Halleck"
     ],
     "name:zho_x_preferred":[
         "\u5967\u7f85\u683c\u862d\u5fb7"
@@ -72,7 +80,7 @@
         }
     ],
     "wof:id":1209250633,
-    "wof:lastmodified":1566622476,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oro Grande",
     "wof:parent_id":85633793,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-83.93993,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125785803 name=South Kingman language=und privateuse=variant: \"South Kingman has its own GNIS-concorded locality record 1.1 km away in Chester Township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -45,9 +51,6 @@
     ],
     "name:jpn_x_preferred":[
         "\u30ad\u30f3\u30b0\u30de\u30f3"
-    ],
-    "name:und_x_variant":[
-        "South Kingman"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -103,7 +106,7 @@
         }
     ],
     "wof:id":1125785803,
-    "wof:lastmodified":1690892643,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kingman",
     "wof:parent_id":404524921,
     "wof:placetype":"locality",

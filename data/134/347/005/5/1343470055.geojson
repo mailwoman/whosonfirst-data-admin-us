@@ -29,6 +29,12 @@
     "lbl:bbox":"-84.20995,41.39783,-84.16995,41.43783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343470055 name=Half-Way House language=und privateuse=variant: \"A tavern name, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,6 @@
     "name:und_x_variant":[
         "Dogtown",
         "Hell's Half Acre",
-        "Half-Way House",
         "Bostelman's Corners"
     ],
     "src:geom":"geonames",
@@ -66,7 +71,7 @@
         }
     ],
     "wof:id":1343470055,
-    "wof:lastmodified":1613706942,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bostelmans Corners",
     "wof:parent_id":404525467,
     "wof:placetype":"locality",

@@ -16,6 +16,20 @@
     "lbl:longitude":-75.785684,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101716993 name=Fort Pittston language=und privateuse=variant: \"Revolutionary-era fort at Pittston, a fortification name and not the settlement name.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101716993 name=Pittston Township language=eng privateuse=variant: \"Names the civil township, localadmin 404486983, a separate Pennsylvania municipality; the holder sits under its own same-named localadmin, not inside the township.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101716993 name=Pittston Twp language=eng privateuse=variant: \"Names the civil township, localadmin 404486983, a separate Pennsylvania municipality; the holder sits under its own same-named localadmin, not inside the township.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.337048,
     "mps:longitude":-75.785684,
     "mz:hierarchy_label":1,
@@ -47,10 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Pittston"
-    ],
-    "name:eng_x_variant":[
-        "Pittston Township",
-        "Pittston Twp"
     ],
     "name:eus_x_preferred":[
         "Pittston"
@@ -114,9 +124,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041f\u0456\u0442\u0442\u0441\u0442\u043e\u043d"
-    ],
-    "name:und_x_variant":[
-        "Fort Pittston"
     ],
     "name:uzb_x_preferred":[
         "Pittston"
@@ -213,7 +220,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116363,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pittston",
     "wof:parent_id":404486981,
     "wof:placetype":"locality",

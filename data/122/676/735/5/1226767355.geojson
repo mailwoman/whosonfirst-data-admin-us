@@ -28,13 +28,19 @@
     "lbl:bbox":"-145.64167,61.16861,-145.60167,61.20861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226767355 name=Ptarmigan Drop Roadhouse language=und privateuse=variant: \"Roadhouse form of the holder's own name; the locality is the roadhouse site.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Ptarmigan"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Ptarmigan Drop Roadhouse"
     ],
     "src:geom":"geonames",
@@ -60,7 +66,7 @@
         }
     ],
     "wof:id":1226767355,
-    "wof:lastmodified":1794401801,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ptarmigan",
     "wof:parent_id":1930466631,
     "wof:placetype":"locality",

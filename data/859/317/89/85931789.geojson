@@ -18,6 +18,12 @@
     "lbl:longitude":-82.495716,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85931789 name=Tpa language=eng privateuse=variant: \"Airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":27.935231,
     "mps:longitude":-82.495716,
     "mz:hierarchy_label":1,
@@ -105,9 +111,6 @@
     ],
     "name:eng_x_preferred":[
         "Tampa"
-    ],
-    "name:eng_x_variant":[
-        "Tpa"
     ],
     "name:epo_x_preferred":[
         "Tampa"
@@ -532,7 +535,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116207,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Tampa",
     "wof:parent_id":102085773,

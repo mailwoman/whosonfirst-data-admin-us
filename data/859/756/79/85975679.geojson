@@ -18,6 +18,12 @@
     "lbl:longitude":-74.974747,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975679 name=Prallsville language=und privateuse=variant: \"Prallsville is the mill hamlet on the northern edge of Stockton, mostly in Delaware Township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":40.405636,
     "mps:longitude":-74.974747,
     "mz:hierarchy_label":1,
@@ -106,9 +112,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0421\u0442\u043e\u043a\u0442\u043e\u043d"
-    ],
-    "name:und_x_variant":[
-        "Prallsville"
     ],
     "name:uzb_x_preferred":[
         "Stockton"
@@ -199,7 +202,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116090,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stockton",
     "wof:parent_id":404477461,
     "wof:placetype":"locality",

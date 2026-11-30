@@ -16,6 +16,12 @@
     "lbl:longitude":-98.473914,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101722223 name=ABR language=eng privateuse=variant: \"Airport or station location code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":45.467033,
     "mps:longitude":-98.473914,
     "mz:hierarchy_label":1,
@@ -74,9 +80,6 @@
     ],
     "name:eng_x_preferred":[
         "Aberdeen"
-    ],
-    "name:eng_x_variant":[
-        "ABR"
     ],
     "name:est_x_preferred":[
         "Aberdeen"
@@ -418,7 +421,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116249,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Aberdeen",
     "wof:parent_id":404491389,

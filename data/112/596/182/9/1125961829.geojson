@@ -18,6 +18,12 @@
     "lbl:longitude":-73.25428,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125961829 name=Stepney Depot language=und privateuse=variant: \"Holder name plus Depot, a GNIS variant of Stepney itself with no separate record.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,7 @@
     "name:tur_x_preferred":[
         "Stepney"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Stepney Depot"
     ],
     "name:zho_x_preferred":[
@@ -100,7 +106,7 @@
         }
     ],
     "wof:id":1125961829,
-    "wof:lastmodified":1690892125,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stepney",
     "wof:parent_id":404495951,
     "wof:placetype":"locality",

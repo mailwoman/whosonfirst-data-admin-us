@@ -18,6 +18,12 @@
     "lbl:longitude":-106.835836,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85929699 name=ASE language=eng privateuse=variant: \"IATA airport code for the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":39.20067,
     "mps:longitude":-106.835836,
     "mz:hierarchy_label":1,
@@ -73,9 +79,6 @@
     ],
     "name:eng_x_preferred":[
         "Aspen"
-    ],
-    "name:eng_x_variant":[
-        "ASE"
     ],
     "name:epo_x_preferred":[
         "Aspen"
@@ -351,7 +354,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aspen",
     "wof:parent_id":102084035,
     "wof:placetype":"locality",

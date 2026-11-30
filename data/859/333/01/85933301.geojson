@@ -18,6 +18,12 @@
     "lbl:longitude":-81.727464,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85933301 name=GIF language=eng privateuse=variant: \"IATA or FAA code of the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":28.026007,
     "mps:longitude":-81.727464,
     "mz:hierarchy_label":1,
@@ -69,7 +75,6 @@
         "Winter Haven"
     ],
     "name:eng_x_variant":[
-        "GIF",
         "Winter Hvn",
         "Winterhaven"
     ],
@@ -371,7 +376,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116107,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Winter Haven",
     "wof:parent_id":102085843,

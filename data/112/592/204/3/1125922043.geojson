@@ -18,15 +18,18 @@
     "lbl:longitude":-121.74578,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125922043 name=Pajaro language=und privateuse=variant: \"Pajaro is the census place 0.9 km away; Watsonville Junction is the rail yard locality inside it.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "Watsonville Junction"
-    ],
-    "name:und_x_variant":[
-        "Pajaro"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -79,7 +82,7 @@
         }
     ],
     "wof:id":1125922043,
-    "wof:lastmodified":1566634443,
+    "wof:lastmodified":1796066469,
     "wof:name":"Watsonville Junction",
     "wof:parent_id":102080859,
     "wof:placetype":"locality",

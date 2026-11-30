@@ -29,14 +29,22 @@
     "lbl:bbox":"-94.79441,40.27332,-94.75441,40.31332",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276564629 name=Calla Station language=und privateuse=variant: \"Bedison also carries the variant Calla, so Calla / Calla Station was the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Bedison"
     ],
+    "name:und_x_historical":[
+        "Calla Station"
+    ],
     "name:und_x_variant":[
-        "Calla Station",
         "Edison",
         "Valentine",
         "Calla"
@@ -66,7 +74,7 @@
         }
     ],
     "wof:id":1276564629,
-    "wof:lastmodified":1613713301,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bedison",
     "wof:parent_id":404516957,
     "wof:placetype":"locality",

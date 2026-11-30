@@ -28,6 +28,28 @@
     "lbl:bbox":"-110.64041,35.85528,-110.60041,35.89528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1309840283 name=Orabi language=und privateuse=variant: \"Historic spelling of Oraibi, the older village 1.8 km away (record 1344068101), predating Kykotsmovi.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1309840283 name=Oraiba language=und privateuse=variant: \"Historic spelling of Oraibi, the older village 1.8 km away (record 1344068101), predating Kykotsmovi.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1309840283 name=Oraibi language=und privateuse=variant: \"Old Oraibi is a separate standing village (gn 5307474, wk Oraibi, Arizona) 1.8 km away; Kykotsmovi is New Oraibi and its post office used the name.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1309840283 name=Oraybe language=und privateuse=variant: \"Historic spelling of Oraibi, the older village 1.8 km away (record 1344068101), predating Kykotsmovi.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1309840283 name=Third Mesa language=und privateuse=variant: \"The mesa is a landform holding several Hopi villages, not a name of Kykotsmovi.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,12 +57,7 @@
         "Kykotsmovi"
     ],
     "name:und_x_variant":[
-        "New Oraibi",
-        "Third Mesa",
-        "Oraybe",
-        "Oraibi",
-        "Orabi",
-        "Oraiba"
+        "New Oraibi"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":1309840283,
-    "wof:lastmodified":1566628061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kykotsmovi",
     "wof:parent_id":102081137,
     "wof:placetype":"locality",

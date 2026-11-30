@@ -18,15 +18,18 @@
     "lbl:longitude":-110.41586,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1126037581 name=Tower Falls language=und privateuse=variant: \"Tower Fall is the waterfall and visitor stop a few kilometres south of the Yellowstone road junction, not a name of the junction.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "Tower Junction"
-    ],
-    "name:und_x_variant":[
-        "Tower Falls"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -79,7 +82,7 @@
         }
     ],
     "wof:id":1126037581,
-    "wof:lastmodified":1566635184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tower Junction",
     "wof:parent_id":102080775,
     "wof:placetype":"locality",

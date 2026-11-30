@@ -28,6 +28,12 @@
     "lbl:bbox":"-91.74206,30.92185,-91.70206,30.96185",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209531799 name=Lettsworth language=und privateuse=variant: \"Lettsworth is its own Wikidata-concordant locality in Pointe Coupee Parish 1.9 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -94,9 +100,6 @@
     "name:ukr_x_preferred":[
         "\u041a\u0435\u043b\u043b\u0435\u0440"
     ],
-    "name:und_x_variant":[
-        "Lettsworth"
-    ],
     "name:vol_x_preferred":[
         "Keller"
     ],
@@ -117,7 +120,7 @@
         }
     ],
     "wof:id":1209531799,
-    "wof:lastmodified":1566621992,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keller",
     "wof:parent_id":85633793,
     "wof:placetype":"locality",

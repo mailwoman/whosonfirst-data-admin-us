@@ -18,6 +18,12 @@
     "lbl:longitude":-78.190846,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101728731 name=FRR language=eng privateuse=variant: \"IATA/FAA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":38.922574,
     "mps:longitude":-78.190846,
     "mz:hierarchy_label":1,
@@ -45,8 +51,7 @@
         "Front Royal"
     ],
     "name:eng_x_variant":[
-        "Frontroyal",
-        "FRR"
+        "Frontroyal"
     ],
     "name:eus_x_preferred":[
         "Front Royal"
@@ -201,7 +206,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116351,
+    "wof:lastmodified":1796066469,
     "wof:name":"Front Royal",
     "wof:parent_id":102085975,
     "wof:placetype":"locality",

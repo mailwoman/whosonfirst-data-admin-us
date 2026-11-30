@@ -18,15 +18,18 @@
     "lbl:longitude":-83.92269,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125988849 name=Big Ridge Park language=und privateuse=variant: \"State park name, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "New Loyston"
-    ],
-    "name:und_x_variant":[
-        "Big Ridge Park"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -79,7 +82,7 @@
         }
     ],
     "wof:id":1125988849,
-    "wof:lastmodified":1566637234,
+    "wof:lastmodified":1796066469,
     "wof:name":"New Loyston",
     "wof:parent_id":102086259,
     "wof:placetype":"locality",

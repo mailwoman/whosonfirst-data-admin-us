@@ -29,6 +29,52 @@
     "lbl:longitude":-122.35092,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101730567 name=North Stanwood language=cat privateuse=preferred: \"North Stanwood is a separate census-designated place with its own GeoNames and Wikipedia concordances.\"",
+            "property":"name:cat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101730567 name=North Stanwood language=ceb privateuse=preferred: \"North Stanwood is a separate census-designated place with its own GeoNames and Wikipedia concordances.\"",
+            "property":"name:ceb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101730567 name=North Stanwood language=eng privateuse=variant: \"North Stanwood is a separate census-designated place with its own GeoNames and Wikipedia concordances.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101730567 name=North Stanwood language=eus privateuse=preferred: \"North Stanwood is a separate census-designated place with its own GeoNames and Wikipedia concordances.\"",
+            "property":"name:eus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101730567 name=North Stanwood language=fra privateuse=preferred: \"North Stanwood is a separate census-designated place with its own GeoNames and Wikipedia concordances.\"",
+            "property":"name:fra_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101730567 name=North Stanwood language=nan privateuse=preferred: \"North Stanwood is a separate census-designated place with its own GeoNames and Wikipedia concordances.\"",
+            "property":"name:nan_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101730567 name=North Stanwood language=nld privateuse=preferred: \"North Stanwood is a separate census-designated place with its own GeoNames and Wikipedia concordances.\"",
+            "property":"name:nld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101730567 name=North Stanwood language=por privateuse=preferred: \"North Stanwood is a separate census-designated place with its own GeoNames and Wikipedia concordances.\"",
+            "property":"name:por_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101730567 name=North Stanwood language=spa privateuse=preferred: \"North Stanwood is a separate census-designated place with its own GeoNames and Wikipedia concordances.\"",
+            "property":"name:spa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101730567 name=North Stanwood language=uzb privateuse=preferred: \"North Stanwood is a separate census-designated place with its own GeoNames and Wikipedia concordances.\"",
+            "property":"name:uzb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101730567 name=North Stanwood language=vol privateuse=preferred: \"North Stanwood is a separate census-designated place with its own GeoNames and Wikipedia concordances.\"",
+            "property":"name:vol_x_preferred"
+        }
+    ],
     "mps:latitude":48.262084,
     "mps:longitude":-122.35092,
     "mz:hierarchy_label":1,
@@ -36,12 +82,6 @@
     "mz:min_zoom":12.0,
     "name:azb_x_preferred":[
         "\u0646\u0648\u0631\u062a\u0648\u0633\u062a \u0627\u0633\u062a\u0648\u0648\u062f"
-    ],
-    "name:cat_x_preferred":[
-        "North Stanwood"
-    ],
-    "name:ceb_x_preferred":[
-        "North Stanwood"
     ],
     "name:che_x_preferred":[
         "\u041d\u043e\u0440\u0442\u0432\u0435\u0441\u0442-\u0421\u0442\u0430\u043d\u0432\u0443\u0434"
@@ -52,17 +92,8 @@
     "name:eng_x_preferred":[
         "Northwest Stanwood"
     ],
-    "name:eng_x_variant":[
-        "North Stanwood"
-    ],
-    "name:eus_x_preferred":[
-        "North Stanwood"
-    ],
     "name:fas_x_preferred":[
         "\u0646\u0648\u0631\u062a\u0648\u0633\u062a \u0627\u0633\u062a\u0648\u0648\u062f"
-    ],
-    "name:fra_x_preferred":[
-        "North Stanwood"
     ],
     "name:gle_x_preferred":[
         "Northwest Stanwood"
@@ -79,23 +110,11 @@
     "name:lld_x_preferred":[
         "Northwest Stanwood"
     ],
-    "name:nan_x_preferred":[
-        "North Stanwood"
-    ],
-    "name:nld_x_preferred":[
-        "North Stanwood"
-    ],
     "name:nld_x_variant":[
         "Northwest Stanwood"
     ],
     "name:pol_x_preferred":[
         "Northwest Stanwood"
-    ],
-    "name:por_x_preferred":[
-        "North Stanwood"
-    ],
-    "name:spa_x_preferred":[
-        "North Stanwood"
     ],
     "name:srp_x_preferred":[
         "\u041d\u043e\u0440\u0442\u0432\u0435\u0441\u0442 \u0421\u0442\u0430\u043d\u0432\u0443\u0434"
@@ -105,12 +124,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041d\u043e\u0440\u0442\u0432\u0435\u0441\u0442-\u0421\u0442\u0430\u043d\u0432\u0443\u0434"
-    ],
-    "name:uzb_x_preferred":[
-        "North Stanwood"
-    ],
-    "name:vol_x_preferred":[
-        "North Stanwood"
     ],
     "qs:a0":"United States",
     "qs:a1":"*Washington",
@@ -172,7 +185,7 @@
         }
     ],
     "wof:id":101730567,
-    "wof:lastmodified":1722116404,
+    "wof:lastmodified":1796066469,
     "wof:name":"Northwest Stanwood",
     "wof:parent_id":102087537,
     "wof:placetype":"locality",

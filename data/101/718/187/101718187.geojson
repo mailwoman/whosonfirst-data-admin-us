@@ -14,6 +14,12 @@
     "lbl:longitude":-80.015489,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101718187 name=Connoquenessing Twp language=eng privateuse=variant: \"Name of the same-named civil township adjoining the borough; its only locality record is a no-concordance township centroid.\"",
+            "property":"name:eng_x_historical"
+        }
+    ],
     "mps:latitude":40.816882,
     "mps:longitude":-80.015489,
     "mz:hierarchy_label":1,
@@ -34,11 +40,13 @@
     "name:deu_x_preferred":[
         "Connoquenessing"
     ],
+    "name:eng_x_historical":[
+        "Connoquenessing Twp"
+    ],
     "name:eng_x_preferred":[
         "Connoquenessing"
     ],
     "name:eng_x_variant":[
-        "Connoquenessing Twp",
         "Connoqunsg"
     ],
     "name:eus_x_preferred":[
@@ -172,7 +180,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116389,
+    "wof:lastmodified":1796066469,
     "wof:name":"Connoquenessing",
     "wof:parent_id":404485073,
     "wof:placetype":"locality",

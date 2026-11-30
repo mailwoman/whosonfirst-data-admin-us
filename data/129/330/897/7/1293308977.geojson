@@ -29,14 +29,22 @@
     "lbl:bbox":"-88.09949,40.29642,-88.05949,40.33642",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293308977 name=Harwood language=und privateuse=variant: \"Nearest namesake is the no-concordance record of Harwood Township, which contains the holder; the variant is the holder's own earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Dillsburg"
     ],
+    "name:und_x_historical":[
+        "Harwood"
+    ],
     "name:und_x_variant":[
-        "Harwood",
         "Dillsburgh"
     ],
     "src:geom":"geonames",
@@ -65,7 +73,7 @@
         }
     ],
     "wof:id":1293308977,
-    "wof:lastmodified":1613709178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dillsburg",
     "wof:parent_id":404497327,
     "wof:placetype":"locality",

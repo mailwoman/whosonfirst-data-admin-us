@@ -18,6 +18,12 @@
     "lbl:longitude":-83.650961,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85936517 name=MCN language=eng privateuse=variant: \"IATA or FAA code of the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.820697,
     "mps:longitude":-83.650961,
     "mz:hierarchy_label":1,
@@ -91,9 +97,6 @@
     ],
     "name:eng_x_preferred":[
         "Macon"
-    ],
-    "name:eng_x_variant":[
-        "MCN"
     ],
     "name:eus_x_preferred":[
         "Macon"
@@ -440,7 +443,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115931,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Macon",
     "wof:parent_id":102084373,

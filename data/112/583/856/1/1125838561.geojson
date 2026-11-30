@@ -18,6 +18,12 @@
     "lbl:longitude":-88.51982,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125838561 name=Ashippun Station language=und privateuse=variant: \"Ashippun Station is the railroad community now recorded as Ashippun (101733841, census CDP) 0.8 km away; Old Ashippun is the original site.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -33,9 +39,6 @@
     ],
     "name:fra_x_preferred":[
         "Old Ashippun"
-    ],
-    "name:und_x_variant":[
-        "Ashippun Station"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -91,7 +94,7 @@
         }
     ],
     "wof:id":1125838561,
-    "wof:lastmodified":1690893002,
+    "wof:lastmodified":1796066469,
     "wof:name":"Old Ashippun",
     "wof:parent_id":404491685,
     "wof:placetype":"locality",

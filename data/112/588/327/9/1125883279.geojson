@@ -18,6 +18,12 @@
     "lbl:longitude":-92.77071,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125883279 name=Lena Station language=und privateuse=variant: \"Holder name plus Station.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -28,7 +34,7 @@
     "name:fra_x_preferred":[
         "Lena"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Lena Station"
     ],
     "name:urd_x_preferred":[
@@ -84,7 +90,7 @@
         }
     ],
     "wof:id":1125883279,
-    "wof:lastmodified":1636499520,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lena",
     "wof:parent_id":102081039,
     "wof:placetype":"locality",

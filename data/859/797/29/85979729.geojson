@@ -18,6 +18,12 @@
     "lbl:longitude":-72.985933,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85979729 name=Medford Station language=und privateuse=variant: \"Station form of the holder's own name, its earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":40.822162,
     "mps:longitude":-72.985933,
     "mz:hierarchy_label":1,
@@ -95,7 +101,7 @@
     "name:ukr_x_preferred":[
         "\u041c\u0435\u0434\u0444\u043e\u0440\u0434"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Medford Station"
     ],
     "name:urd_x_preferred":[
@@ -190,7 +196,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115920,
+    "wof:lastmodified":1796066469,
     "wof:name":"Medford",
     "wof:parent_id":404521441,
     "wof:placetype":"locality",

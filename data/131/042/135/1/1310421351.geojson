@@ -29,6 +29,12 @@
     "lbl:bbox":"-90.33038,36.56034,-90.29038,36.60034",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310421351 name=Whitlow language=und privateuse=variant: \"Whitlow is a separate GeoNames-concorded locality (gn 4414631) 0.7 km away in the same township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,8 +42,7 @@
         "Oglesville"
     ],
     "name:und_x_variant":[
-        "Muffittville",
-        "Whitlow"
+        "Muffittville"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +69,7 @@
         }
     ],
     "wof:id":1310421351,
-    "wof:lastmodified":1613721834,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oglesville",
     "wof:parent_id":404516393,
     "wof:placetype":"locality",

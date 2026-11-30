@@ -16,6 +16,16 @@
     "lbl:longitude":-83.164558,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85951091 name=DTT language=eng privateuse=variant: \"Airport or metro-area IATA code, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85951091 name=DC language=eng privateuse=colloquial: \"DC is the universal short form for Washington, District of Columbia, and is not a name of Detroit.\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":42.398648,
     "mps:longitude":-83.164558,
     "mz:categories":[],
@@ -136,14 +146,12 @@
         "The Motor City",
         "The D",
         "Hitsville USA",
-        "America's Automotive Capital",
-        "DC"
+        "America's Automotive Capital"
     ],
     "name:eng_x_preferred":[
         "Detroit"
     ],
     "name:eng_x_variant":[
-        "DTT",
         "Motorcity"
     ],
     "name:epo_x_preferred":[
@@ -714,7 +722,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116033,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Detroit",
     "wof:parent_id":404506393,

@@ -29,6 +29,12 @@
     "lbl:bbox":"-80.89093,39.86757,-80.85093,39.90757",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310025475 name=Captina Station language=und privateuse=variant: \"Holder's own name with Station.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,11 +44,13 @@
     "name:eng_x_preferred":[
         "Captina"
     ],
+    "name:und_x_historical":[
+        "Captina Station"
+    ],
     "name:und_x_variant":[
         "Dorsey",
         "Dover",
-        "Captina Mines",
-        "Captina Station"
+        "Captina Mines"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -69,7 +77,7 @@
         }
     ],
     "wof:id":1310025475,
-    "wof:lastmodified":1613722812,
+    "wof:lastmodified":1796066469,
     "wof:name":"Captina",
     "wof:parent_id":404524883,
     "wof:placetype":"locality",

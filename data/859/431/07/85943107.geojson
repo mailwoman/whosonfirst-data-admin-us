@@ -18,6 +18,12 @@
     "lbl:longitude":-93.242653,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85943107 name=Melcher language=und privateuse=variant: \"Melcher was a separate city that merged with Dallas in 1986 to form Melcher-Dallas; an absorbed community with no record of its own.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.229619,
     "mps:longitude":-93.242653,
     "mz:hierarchy_label":1,
@@ -128,9 +134,6 @@
     "name:ukr_x_preferred":[
         "\u041c\u0435\u043b\u0447\u0435\u0440-\u0414\u0430\u043b\u043b\u0430\u0441"
     ],
-    "name:und_x_variant":[
-        "Melcher"
-    ],
     "name:urd_x_preferred":[
         "\u0688\u06cc\u0644\u0627\u0633\u060c \u0622\u0626\u06cc\u0648\u0648\u0627"
     ],
@@ -208,7 +211,7 @@
         }
     ],
     "wof:id":85943107,
-    "wof:lastmodified":1722116019,
+    "wof:lastmodified":1796066469,
     "wof:name":"Melcher-Dallas",
     "wof:parent_id":102086411,
     "wof:placetype":"locality",

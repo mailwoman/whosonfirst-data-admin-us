@@ -16,6 +16,12 @@
     "lbl:longitude":-92.171345,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101733015 name=Glenwood language=und privateuse=variant: \"Nearest is the Town of Glenwood township record; Glenwood is the earlier and short name of Glenwood City.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":45.057464,
     "mps:longitude":-92.171345,
     "mz:hierarchy_label":1,
@@ -93,7 +99,7 @@
     "name:ukr_x_preferred":[
         "\u0413\u043b\u0435\u043d\u0432\u0443\u0434-\u0421\u0456\u0442\u0456"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Glenwood"
     ],
     "name:urd_x_preferred":[
@@ -194,7 +200,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116309,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glenwood City",
     "wof:parent_id":404492201,
     "wof:placetype":"locality",

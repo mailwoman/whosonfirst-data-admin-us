@@ -14,6 +14,12 @@
     "lbl:longitude":-84.567844,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85947227 name=Dudley Pike language=und privateuse=variant: \"Dudley Pike is a road through Crestview Hills, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":39.021233,
     "mps:longitude":-84.567844,
     "mz:hierarchy_label":1,
@@ -115,9 +121,6 @@
     "name:ukr_x_preferred":[
         "\u041a\u0440\u0435\u0441\u0442\u0432'\u044e-\u0413\u0456\u043b\u043b\u0441"
     ],
-    "name:und_x_variant":[
-        "Dudley Pike"
-    ],
     "name:uzb_x_preferred":[
         "Crestview Hills"
     ],
@@ -191,7 +194,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116129,
+    "wof:lastmodified":1796066469,
     "wof:name":"Crestview Hills",
     "wof:parent_id":102084469,
     "wof:placetype":"locality",

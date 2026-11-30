@@ -18,25 +18,43 @@
     "lbl:longitude":-76.70718,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125807017 name=Leroy Township language=cym privateuse=preferred: \"Township that contains the holder and shares its name; no second settlement, so the township name is the holder's own.\"",
+            "property":"name:cym_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125807017 name=Leroy Township language=eng privateuse=variant: \"Township that contains the holder and shares its name; no second settlement, so the township name is the holder's own.\"",
+            "property":"name:eng_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125807017 name=Leroy Township language=fra privateuse=preferred: \"Township that contains the holder and shares its name; no second settlement, so the township name is the holder's own.\"",
+            "property":"name:fra_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125807017 name=Leroy Township language=nld privateuse=preferred: \"Township that contains the holder and shares its name; no second settlement, so the township name is the holder's own.\"",
+            "property":"name:nld_x_historical"
+        }
+    ],
     "mps:latitude":41.635849,
     "mps:longitude":-76.724853,
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
-    "name:cym_x_preferred":[
+    "name:cym_x_historical":[
         "Leroy Township"
     ],
     "name:deu_x_preferred":[
         "Leroy"
     ],
+    "name:eng_x_historical":[
+        "Leroy Township"
+    ],
     "name:eng_x_preferred":[
         "Leroy"
     ],
-    "name:eng_x_variant":[
-        "Leroy Township"
-    ],
-    "name:fra_x_preferred":[
+    "name:fra_x_historical":[
         "Leroy Township"
     ],
     "name:ita_x_preferred":[
@@ -45,7 +63,7 @@
     "name:jpn_x_preferred":[
         "\u30ea\u30ed\u30a4\u90e1\u533a"
     ],
-    "name:nld_x_preferred":[
+    "name:nld_x_historical":[
         "Leroy Township"
     ],
     "name:spa_x_preferred":[
@@ -124,7 +142,7 @@
         }
     ],
     "wof:id":1125807017,
-    "wof:lastmodified":1706240878,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leroy",
     "wof:parent_id":404482723,
     "wof:placetype":"locality",

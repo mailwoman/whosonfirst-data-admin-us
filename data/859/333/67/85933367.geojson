@@ -18,6 +18,12 @@
     "lbl:longitude":-81.804177,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85933367 name=BOW language=eng privateuse=variant: \"Bartow airport code; the namesake is Bow, Kentucky, 1042 km away and unrelated.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":27.875866,
     "mps:longitude":-81.804177,
     "mz:hierarchy_label":1,
@@ -58,9 +64,6 @@
     ],
     "name:eng_x_preferred":[
         "Bartow"
-    ],
-    "name:eng_x_variant":[
-        "BOW"
     ],
     "name:eus_x_preferred":[
         "Bartow"
@@ -224,7 +227,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bartow",
     "wof:parent_id":102085843,
     "wof:placetype":"locality",

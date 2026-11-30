@@ -29,6 +29,12 @@
     "lbl:bbox":"-87.19973,38.30255,-87.15973,38.34255",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226657031 name=Hartwell Junction language=und privateuse=variant: \"1209430589 is the GNIS community of Hartwell Junction 5.4 km away in Marion Township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,8 +42,7 @@
         "Hartwell"
     ],
     "name:und_x_variant":[
-        "Cabel",
-        "Hartwell Junction"
+        "Cabel"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -65,7 +70,7 @@
         }
     ],
     "wof:id":1226657031,
-    "wof:lastmodified":1613746441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hartwell",
     "wof:parent_id":404500373,
     "wof:placetype":"locality",

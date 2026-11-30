@@ -18,6 +18,12 @@
     "lbl:longitude":-86.47388,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125783169 name=Bell Factory Station language=und privateuse=variant: \"Holder's own name plus a railroad suffix; the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -25,7 +31,7 @@
     "name:eng_x_preferred":[
         "Bell Factory"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Bell Factory Station"
     ],
     "qs_pg:aaroncc":"US",
@@ -79,7 +85,7 @@
         }
     ],
     "wof:id":1125783169,
-    "wof:lastmodified":1566638797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bell Factory",
     "wof:parent_id":102085487,
     "wof:placetype":"locality",

@@ -16,6 +16,12 @@
     "lbl:longitude":-87.214485,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101722817 name=White Bluff Station language=und privateuse=variant: \"Station/siding form of the holder's own name, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":36.078205,
     "mps:longitude":-87.214485,
     "mz:hierarchy_label":1,
@@ -105,7 +111,7 @@
     "name:ukr_x_preferred":[
         "\u0412\u0430\u0439\u0442-\u0411\u043b\u0430\u0444"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "White Bluff Station"
     ],
     "name:uzb_x_preferred":[
@@ -177,7 +183,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116246,
+    "wof:lastmodified":1796066469,
     "wof:name":"White Bluff",
     "wof:parent_id":102086975,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-74.314682,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85976291 name=Colonia Station language=und privateuse=variant: \"Station form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":40.592647,
     "mps:longitude":-74.314682,
     "mz:hierarchy_label":1,
@@ -92,7 +98,7 @@
     "name:ukr_x_preferred":[
         "\u041a\u043e\u043b\u043e\u043d\u0456\u044f"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Colonia Station"
     ],
     "name:uzb_x_preferred":[
@@ -181,7 +187,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colonia",
     "wof:parent_id":404478217,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-114.228429,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85973133 name=Camp Marshall language=und privateuse=variant: \"A church camp on Flathead Lake, not a name of the settlement.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":47.804645,
     "mps:longitude":-114.228429,
     "mz:hierarchy_label":1,
@@ -76,9 +82,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041b\u0456\u043d\u0434\u0456\u0441\u0444\u0435\u0439\u043c"
-    ],
-    "name:und_x_variant":[
-        "Camp Marshall"
     ],
     "qs:a0":"United States",
     "qs:a1":"*Montana",
@@ -140,7 +143,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115955,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lindisfarne",
     "wof:parent_id":102085121,
     "wof:placetype":"locality",

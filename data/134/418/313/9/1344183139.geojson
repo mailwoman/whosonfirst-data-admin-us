@@ -29,13 +29,19 @@
     "lbl:bbox":"-86.64474,41.63615,-86.60474,41.67615",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1344183139 name=Kankakee language=und privateuse=variant: \"1729441325 is the unconcorded Kankakee Township record; the township contains Byron, so the name is the holder's own.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Byron"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Kankakee"
     ],
     "src:geom":"geonames",
@@ -64,7 +70,7 @@
         }
     ],
     "wof:id":1344183139,
-    "wof:lastmodified":1613708077,
+    "wof:lastmodified":1796066469,
     "wof:name":"Byron",
     "wof:parent_id":404501779,
     "wof:placetype":"locality",

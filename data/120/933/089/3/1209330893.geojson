@@ -29,6 +29,12 @@
     "lbl:bbox":"-83.5177,40.60228,-83.4777,40.64228",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209330893 name=Dudley language=und privateuse=variant: \"Namesake is the Dudley Township record 3 km away that contains Pfeiffer.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -77,8 +83,10 @@
     "name:ukr_x_preferred":[
         "\u041f\u0444\u0430\u0439\u0444\u0435\u0440"
     ],
+    "name:und_x_historical":[
+        "Dudley"
+    ],
     "name:und_x_variant":[
-        "Dudley",
         "Wheelers",
         "Wheeler",
         "Pfeiffer Station",
@@ -110,7 +118,7 @@
         }
     ],
     "wof:id":1209330893,
-    "wof:lastmodified":1613717870,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pfeiffer",
     "wof:parent_id":404523829,
     "wof:placetype":"locality",

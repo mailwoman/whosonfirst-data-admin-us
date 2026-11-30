@@ -14,6 +14,12 @@
     "lbl:longitude":-79.380122,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101717185 name=Donegal Twp language=eng privateuse=variant: \"Names the civil township, localadmin 404487425, a separate Pennsylvania municipality; the holder sits under its own same-named localadmin, not inside the township.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.112651,
     "mps:longitude":-79.380122,
     "mz:hierarchy_label":1,
@@ -39,9 +45,6 @@
     ],
     "name:eng_x_preferred":[
         "Donegal"
-    ],
-    "name:eng_x_variant":[
-        "Donegal Twp"
     ],
     "name:eus_x_preferred":[
         "Donegal"
@@ -194,7 +197,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116351,
+    "wof:lastmodified":1796066469,
     "wof:name":"Donegal",
     "wof:parent_id":404484095,
     "wof:placetype":"locality",

@@ -16,6 +16,12 @@
     "lbl:longitude":-78.760764,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101717781 name=Summerhill Twp language=eng privateuse=variant: \"Summerhill Township centroid is about 10 km away and Croyle Township, not it, surrounds Summerhill borough.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.376124,
     "mps:longitude":-78.760764,
     "mz:hierarchy_label":1,
@@ -41,9 +47,6 @@
     ],
     "name:eng_x_preferred":[
         "Summerhill"
-    ],
-    "name:eng_x_variant":[
-        "Summerhill Twp"
     ],
     "name:eus_x_preferred":[
         "Summerhill"
@@ -184,7 +187,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Summerhill",
     "wof:parent_id":404483055,
     "wof:placetype":"locality",

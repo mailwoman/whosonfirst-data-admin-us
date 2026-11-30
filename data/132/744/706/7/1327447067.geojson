@@ -28,6 +28,12 @@
     "lbl:bbox":"-88.93534,35.39091,-88.89534,35.43091",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1327447067 name=Teagues Station language=und privateuse=variant: \"Teagues Station is a railroad or store form of the holder's own name Teague, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,9 +58,11 @@
     "name:rus_x_preferred":[
         "\u0422\u0438\u0433"
     ],
-    "name:und_x_variant":[
-        "Teagues",
+    "name:und_x_historical":[
         "Teagues Station"
+    ],
+    "name:und_x_variant":[
+        "Teagues"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -79,7 +87,7 @@
         }
     ],
     "wof:id":1327447067,
-    "wof:lastmodified":1566608413,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teague",
     "wof:parent_id":102086295,
     "wof:placetype":"locality",

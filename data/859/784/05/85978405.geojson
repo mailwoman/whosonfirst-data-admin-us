@@ -18,6 +18,12 @@
     "lbl:longitude":-72.189648,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85978405 name=HTO language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.955063,
     "mps:longitude":-72.189648,
     "mz:hierarchy_label":1,
@@ -65,8 +71,7 @@
     "name:eng_x_variant":[
         "E Hampton",
         "East Hampton, Town of",
-        "Easthampton",
-        "HTO"
+        "Easthampton"
     ],
     "name:eus_x_preferred":[
         "East Hampton"
@@ -245,7 +250,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116069,
+    "wof:lastmodified":1796066469,
     "wof:name":"East Hampton",
     "wof:parent_id":404521445,
     "wof:placetype":"locality",

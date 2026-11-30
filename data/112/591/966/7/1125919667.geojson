@@ -18,6 +18,12 @@
     "lbl:longitude":-80.86925,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125919667 name=Bristol language=und privateuse=variant: \"Namesake is the Bristol Township record 1 km away; Bristolville is that township's centre, earlier Bristol.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -31,7 +37,7 @@
     "name:swe_x_preferred":[
         "Bristolville"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Bristol"
     ],
     "name:vol_x_preferred":[
@@ -89,7 +95,7 @@
         }
     ],
     "wof:id":1125919667,
-    "wof:lastmodified":1690892143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bristolville",
     "wof:parent_id":404526075,
     "wof:placetype":"locality",

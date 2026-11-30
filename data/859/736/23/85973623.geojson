@@ -18,6 +18,12 @@
     "lbl:longitude":-103.000766,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85973623 name=CDR language=eng privateuse=variant: \"IATA airport code, not a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.825182,
     "mps:longitude":-103.000766,
     "mz:hierarchy_label":1,
@@ -67,9 +73,6 @@
     ],
     "name:eng_x_preferred":[
         "Chadron"
-    ],
-    "name:eng_x_variant":[
-        "CDR"
     ],
     "name:eus_x_preferred":[
         "Chadron"
@@ -358,7 +361,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115952,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Chadron",
     "wof:parent_id":404519803,

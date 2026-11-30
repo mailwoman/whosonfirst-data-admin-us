@@ -29,6 +29,12 @@
     "lbl:bbox":"-88.38366,39.8817,-88.34366,39.9217",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276146507 name=Parkville language=und privateuse=variant: \"Parkville has its own record (gn, wk) 1.1 km away in Sadorus Township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,6 @@
         "Jimtown"
     ],
     "name:und_x_variant":[
-        "Parkville",
         "Grange"
     ],
     "src:geom":"geonames",
@@ -65,7 +70,7 @@
         }
     ],
     "wof:id":1276146507,
-    "wof:lastmodified":1613714050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jimtown",
     "wof:parent_id":404497345,
     "wof:placetype":"locality",

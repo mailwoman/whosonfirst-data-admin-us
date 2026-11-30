@@ -18,6 +18,12 @@
     "lbl:longitude":-82.695169,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85932757 name=Cortez language=und privateuse=variant: \"Cortez is a census-designated place 2.8 km away on the mainland.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":27.46489,
     "mps:longitude":-82.695169,
     "mz:hierarchy_label":1,
@@ -113,9 +119,6 @@
     "name:ukr_x_preferred":[
         "\u0411\u0440\u0435\u0439\u0434\u0435\u043d\u0442\u043e\u043d-\u0411\u0456\u0447"
     ],
-    "name:und_x_variant":[
-        "Cortez"
-    ],
     "name:uzb_x_preferred":[
         "Bradenton Beach"
     ],
@@ -188,7 +191,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116188,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bradenton Beach",
     "wof:parent_id":102084763,
     "wof:placetype":"locality",

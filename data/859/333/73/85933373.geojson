@@ -18,6 +18,12 @@
     "lbl:longitude":-84.262894,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85933373 name=TLH language=eng privateuse=variant: \"IATA or FAA code of the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":30.449457,
     "mps:longitude":-84.262894,
     "mz:hierarchy_label":1,
@@ -113,9 +119,6 @@
     ],
     "name:eng_x_preferred":[
         "Tallahassee"
-    ],
-    "name:eng_x_variant":[
-        "TLH"
     ],
     "name:epo_x_preferred":[
         "Tallahassee"
@@ -609,7 +612,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116107,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Tallahassee",
     "wof:parent_id":102085783,

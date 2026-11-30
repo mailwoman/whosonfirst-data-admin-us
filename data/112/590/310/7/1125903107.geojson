@@ -18,6 +18,12 @@
     "lbl:longitude":-83.95745,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125903107 name=Lima language=und privateuse=variant: \"Record 1729465841 has no concordance and sits 0.2 km away under the same Lima Township parent, a duplicate of Lima Center under its short name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -25,7 +31,7 @@
     "name:eng_x_preferred":[
         "Lima Center"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Lima"
     ],
     "qs_pg:aaroncc":"US",
@@ -81,7 +87,7 @@
         }
     ],
     "wof:id":1125903107,
-    "wof:lastmodified":1613731321,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lima Center",
     "wof:parent_id":404508243,
     "wof:placetype":"locality",

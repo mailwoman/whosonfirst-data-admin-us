@@ -16,6 +16,12 @@
     "lbl:longitude":-76.172854,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101717569 name=Schuylkill Township language=eng privateuse=variant: \"Names civil township localadmin 404487311 in the same county, a separate municipality that does not adjoin or contain the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.627926,
     "mps:longitude":-76.172854,
     "mz:hierarchy_label":1,
@@ -44,8 +50,7 @@
     ],
     "name:eng_x_variant":[
         "Schuykl Havn",
-        "Schuylkill Hvn",
-        "Schuylkill Township"
+        "Schuylkill Hvn"
     ],
     "name:eus_x_preferred":[
         "Schuylkill Haven"
@@ -187,7 +192,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116344,
+    "wof:lastmodified":1796066469,
     "wof:name":"Schuylkill Haven",
     "wof:parent_id":404487313,
     "wof:placetype":"locality",

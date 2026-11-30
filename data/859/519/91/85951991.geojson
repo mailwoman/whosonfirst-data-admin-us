@@ -14,6 +14,16 @@
     "lbl:longitude":-83.267776,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85951991 name=Southfield Township language=eng privateuse=variant: \"The holder is an incorporated city outside Southfield Township, a separate municipality with its own territory and residents (Beverly Hills, Bingham Farms, Franklin); no gazetteer record of it was found.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85951991 name=Southfield Twp language=eng privateuse=variant: \"The holder is an incorporated city outside Southfield Township, a separate municipality with its own territory and residents (Beverly Hills, Bingham Farms, Franklin); no gazetteer record of it was found.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.4737,
     "mps:longitude":-83.267776,
     "mz:hierarchy_label":1,
@@ -51,10 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Southfield"
-    ],
-    "name:eng_x_variant":[
-        "Southfield Township",
-        "Southfield Twp"
     ],
     "name:eus_x_preferred":[
         "Southfield"
@@ -257,7 +263,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Southfield",
     "wof:parent_id":404508305,
     "wof:placetype":"locality",

@@ -13,6 +13,13 @@
     "lbl:latitude":40.853551,
     "lbl:longitude":-73.874979,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 5110266: \"The Bronx\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/5110266"
+        }
+    ],
     "mps:latitude":40.853551,
     "mps:longitude":-73.874979,
     "mz:hierarchy_label":1,
@@ -397,6 +404,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":5110266,
         "wd:id":"Q18426"
     },
     "wof:country":"US",
@@ -415,7 +423,7 @@
         }
     ],
     "wof:id":421205773,
-    "wof:lastmodified":1690890535,
+    "wof:lastmodified":1796066469,
     "wof:name":"The Bronx",
     "wof:parent_id":85977539,
     "wof:placetype":"borough",

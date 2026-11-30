@@ -29,6 +29,12 @@
     "lbl:bbox":"-73.23235,44.94893,-73.19235,44.98893",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276253647 name=Lakewood Spur language=und privateuse=variant: \"Railroad spur, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,8 +43,7 @@
     ],
     "name:und_x_variant":[
         "Hog Island",
-        "Lakewood",
-        "Lakewood Spur"
+        "Lakewood"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -65,7 +70,7 @@
         }
     ],
     "wof:id":1276253647,
-    "wof:lastmodified":1613714298,
+    "wof:lastmodified":1796066469,
     "wof:name":"West Swanton",
     "wof:parent_id":404527137,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-97.975545,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85945611 name=Colorado language=und privateuse=variant: \"Beverly's post office was named Colorado before the town took the name Beverly, and it lies in Colorado Township.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":39.01382,
     "mps:longitude":-97.975545,
     "mz:hierarchy_label":1,
@@ -109,7 +115,7 @@
     "name:ukr_x_preferred":[
         "\u0411\u0435\u0432\u0435\u0440\u043b\u0456"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Colorado"
     ],
     "name:urd_x_preferred":[
@@ -214,7 +220,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116157,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beverly",
     "wof:parent_id":404504515,
     "wof:placetype":"locality",

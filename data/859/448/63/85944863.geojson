@@ -18,6 +18,12 @@
     "lbl:longitude":-91.064624,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85944863 name=MUT language=eng privateuse=variant: \"Airport code for the holder's airport, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.429462,
     "mps:longitude":-91.064624,
     "mz:hierarchy_label":1,
@@ -58,9 +64,6 @@
     ],
     "name:eng_x_preferred":[
         "Muscatine"
-    ],
-    "name:eng_x_variant":[
-        "MUT"
     ],
     "name:eus_x_preferred":[
         "Muscatine"
@@ -246,7 +249,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115985,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muscatine",
     "wof:parent_id":102086287,
     "wof:placetype":"locality",

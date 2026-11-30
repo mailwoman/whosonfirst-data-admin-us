@@ -18,6 +18,44 @@
     "lbl:longitude":-92.18043,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125837595 name=Soudan language=ceb privateuse=preferred: \"Soudan is a census-designated place 4.1 km west with full concordances; Murray wrongly shares its Wikidata id.\"",
+            "property":"name:ceb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125837595 name=Soudan language=deu privateuse=preferred: \"Soudan is a census-designated place 4.1 km west with full concordances; Murray wrongly shares its Wikidata id.\"",
+            "property":"name:deu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125837595 name=Soudan language=eng privateuse=variant: \"Soudan is a census-designated place 4.1 km west with full concordances; Murray wrongly shares its Wikidata id.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125837595 name=Soudan language=fra privateuse=preferred: \"Soudan is a census-designated place 4.1 km west with full concordances; Murray wrongly shares its Wikidata id.\"",
+            "property":"name:fra_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125837595 name=Soudan language=gle privateuse=preferred: \"Soudan is a census-designated place 4.1 km west with full concordances; Murray wrongly shares its Wikidata id.\"",
+            "property":"name:gle_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125837595 name=Soudan language=ita privateuse=preferred: \"Soudan is a census-designated place 4.1 km west with full concordances; Murray wrongly shares its Wikidata id.\"",
+            "property":"name:ita_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125837595 name=Soudan language=lld privateuse=preferred: \"Soudan is a census-designated place 4.1 km west with full concordances; Murray wrongly shares its Wikidata id.\"",
+            "property":"name:lld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125837595 name=Soudan language=pol privateuse=preferred: \"Soudan is a census-designated place 4.1 km west with full concordances; Murray wrongly shares its Wikidata id.\"",
+            "property":"name:pol_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125837595 name=Soudan language=spa privateuse=preferred: \"Soudan is a census-designated place 4.1 km west with full concordances; Murray wrongly shares its Wikidata id.\"",
+            "property":"name:spa_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -25,41 +63,14 @@
     "name:azb_x_preferred":[
         "\u0633\u0648\u062f\u0627\u0646"
     ],
-    "name:ceb_x_preferred":[
-        "Soudan"
-    ],
-    "name:deu_x_preferred":[
-        "Soudan"
-    ],
     "name:eng_x_preferred":[
         "Murray"
-    ],
-    "name:eng_x_variant":[
-        "Soudan"
     ],
     "name:fas_x_preferred":[
         "\u0633\u0648\u062f\u0627\u0646"
     ],
-    "name:fra_x_preferred":[
-        "Soudan"
-    ],
-    "name:gle_x_preferred":[
-        "Soudan"
-    ],
-    "name:ita_x_preferred":[
-        "Soudan"
-    ],
     "name:jpn_x_preferred":[
         "\u30b9\u30fc\u30c0\u30f3"
-    ],
-    "name:lld_x_preferred":[
-        "Soudan"
-    ],
-    "name:pol_x_preferred":[
-        "Soudan"
-    ],
-    "name:spa_x_preferred":[
-        "Soudan"
     ],
     "name:srp_x_preferred":[
         "\u0421\u0443\u0434\u0430"
@@ -124,7 +135,7 @@
         }
     ],
     "wof:id":1125837595,
-    "wof:lastmodified":1690893049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Murray",
     "wof:parent_id":404513565,
     "wof:placetype":"locality",

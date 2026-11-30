@@ -18,6 +18,12 @@
     "lbl:longitude":-79.43338,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125882839 name=Bethea Camp Ground language=und privateuse=variant: \"A camp-meeting ground named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,9 +60,6 @@
     ],
     "name:tgl_x_preferred":[
         "Dothan"
-    ],
-    "name:und_x_variant":[
-        "Bethea Camp Ground"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -109,7 +112,7 @@
         }
     ],
     "wof:id":1125882839,
-    "wof:lastmodified":1566635611,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dothan",
     "wof:parent_id":102085701,
     "wof:placetype":"locality",

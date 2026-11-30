@@ -28,13 +28,19 @@
     "lbl:bbox":"-78.32306,37.74959,-78.28306,37.78959",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1242697341 name=Fork Union Station language=und privateuse=variant: \"Cohasset was the railroad stop for Fork Union and was called Fork Union Station; no separate record holds the name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Cohasset"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Fork Union Station"
     ],
     "src:geom":"geonames",
@@ -61,7 +67,7 @@
         }
     ],
     "wof:id":1242697341,
-    "wof:lastmodified":1566640183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cohasset",
     "wof:parent_id":102084947,
     "wof:placetype":"locality",

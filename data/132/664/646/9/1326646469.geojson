@@ -28,6 +28,12 @@
     "lbl:bbox":"-118.14274,47.0846,-118.10274,47.1246",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1326646469 name=Emden Station language=und privateuse=variant: \"Holder's own name with a rail or trade suffix (Station); the community's earlier name form.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -187,7 +193,7 @@
     "name:ukr_x_preferred":[
         "\u0415\u043c\u0434\u0435\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Emden Station"
     ],
     "name:urd_x_preferred":[
@@ -234,7 +240,7 @@
         }
     ],
     "wof:id":1326646469,
-    "wof:lastmodified":1636497704,
+    "wof:lastmodified":1796066469,
     "wof:name":"Emden",
     "wof:parent_id":102086921,
     "wof:placetype":"locality",

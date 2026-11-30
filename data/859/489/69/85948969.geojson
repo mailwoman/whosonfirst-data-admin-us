@@ -14,6 +14,12 @@
     "lbl:longitude":-70.973787,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85948969 name=FRY language=eng privateuse=variant: \"airport code; the only namesake is Fry, West Virginia, 1145 km away\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":44.018066,
     "mps:longitude":-70.973787,
     "mz:hierarchy_label":1,
@@ -47,7 +53,6 @@
         "Fryeburg"
     ],
     "name:eng_x_variant":[
-        "FRY",
         "Fryeburg, Town of"
     ],
     "name:eus_x_preferred":[
@@ -190,7 +195,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116145,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fryeburg",
     "wof:parent_id":404475737,
     "wof:placetype":"locality",

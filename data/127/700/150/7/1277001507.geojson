@@ -29,6 +29,12 @@
     "lbl:bbox":"-74.68544,40.7026,-74.64544,40.7426",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1277001507 name=Peapack and Gladstone language=und privateuse=variant: \"Nearest is the census-concorded borough record 1 km away; Gladstone is one of the borough's two villages, and the borough record holds the name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,9 +46,6 @@
     ],
     "name:rus_x_preferred":[
         "\u0413\u043b\u0430\u0434\u0441\u0442\u043e\u043d"
-    ],
-    "name:und_x_variant":[
-        "Peapack and Gladstone"
     ],
     "src:geom":"geonames",
     "src:population":"geonames",
@@ -71,7 +74,7 @@
         }
     ],
     "wof:id":1277001507,
-    "wof:lastmodified":1636498390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gladstone",
     "wof:parent_id":404477933,
     "wof:placetype":"locality",

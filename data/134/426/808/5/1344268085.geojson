@@ -28,14 +28,17 @@
     "lbl:bbox":"-86.72639,34.74981,-86.68639,34.78981",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1344268085 name=Monrovia language=und privateuse=variant: \"Monrovia is a separate locality (gn:4076741, Wikidata Q14679296) 2 km north in Madison County; the holder is the old site.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Old Monrovia"
-    ],
-    "name:und_x_variant":[
-        "Monrovia"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -60,7 +63,7 @@
         }
     ],
     "wof:id":1344268085,
-    "wof:lastmodified":1566610895,
+    "wof:lastmodified":1796066469,
     "wof:name":"Old Monrovia",
     "wof:parent_id":102085487,
     "wof:placetype":"locality",

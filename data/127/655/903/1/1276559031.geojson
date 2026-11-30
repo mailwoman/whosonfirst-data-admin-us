@@ -28,14 +28,22 @@
     "lbl:bbox":"-87.97113,32.49597,-87.93113,32.53597",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276559031 name=Halls Station language=und privateuse=variant: \"Station form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Hall Creek"
     ],
+    "name:und_x_historical":[
+        "Halls Station"
+    ],
     "name:und_x_variant":[
-        "Halls Station",
         "Halls Creek"
     ],
     "src:geom":"geonames",
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":1276559031,
-    "wof:lastmodified":1566621766,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hall Creek",
     "wof:parent_id":102085595,
     "wof:placetype":"locality",

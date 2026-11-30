@@ -14,6 +14,16 @@
     "lbl:longitude":-85.256994,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85951435 name=Battle Creek Twp language=eng privateuse=variant: \"Battle Creek Township was a separate municipality beside the city until it merged into it in 1983.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85951435 name=BTL language=eng privateuse=variant: \"Airport or metro-area IATA code, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.283246,
     "mps:longitude":-85.256994,
     "mz:hierarchy_label":1,
@@ -81,8 +91,6 @@
         "Battle Creek"
     ],
     "name:eng_x_variant":[
-        "BTL",
-        "Battle Creek Twp",
         "Battle Crk",
         "Battlecreek"
     ],
@@ -384,7 +392,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116193,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Battle Creek",
     "wof:parent_id":404507051,

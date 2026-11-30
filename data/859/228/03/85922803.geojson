@@ -18,6 +18,12 @@
     "lbl:longitude":-115.57632,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85922803 name=IPL language=eng privateuse=variant: \"Three-letter airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.829291,
     "mps:longitude":-115.57632,
     "mz:hierarchy_label":1,
@@ -52,9 +58,6 @@
     ],
     "name:eng_x_preferred":[
         "Imperial"
-    ],
-    "name:eng_x_variant":[
-        "IPL"
     ],
     "name:eus_x_preferred":[
         "Imperial"
@@ -211,7 +214,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115995,
+    "wof:lastmodified":1796066469,
     "wof:name":"Imperial",
     "wof:parent_id":102080869,
     "wof:placetype":"locality",

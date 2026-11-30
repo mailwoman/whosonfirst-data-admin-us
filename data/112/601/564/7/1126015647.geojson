@@ -18,6 +18,12 @@
     "lbl:longitude":-94.33716,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1126015647 name=Rich Mountain Station language=und privateuse=variant: \"Holder's own name plus a railroad generic; the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -28,7 +34,7 @@
     "name:eng_x_preferred":[
         "Rich Mountain"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Rich Mountain Station"
     ],
     "qs_pg:aaroncc":"US",
@@ -82,7 +88,7 @@
         }
     ],
     "wof:id":1126015647,
-    "wof:lastmodified":1566637754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rich Mountain",
     "wof:parent_id":102083245,
     "wof:placetype":"locality",

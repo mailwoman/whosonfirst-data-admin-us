@@ -29,6 +29,12 @@
     "lbl:bbox":"-90.76041,38.07311,-90.72041,38.11311",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276360665 name=Kingston language=und privateuse=variant: \"Namesake is the concordance-less centroid record of Kingston Township, 0.8 km away, which contains Bliss.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -95,7 +101,7 @@
     "name:ukr_x_preferred":[
         "\u0411\u043b\u0456\u0441\u0441"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Kingston"
     ],
     "src:geom":"geonames",
@@ -123,7 +129,7 @@
         }
     ],
     "wof:id":1276360665,
-    "wof:lastmodified":1613715411,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bliss",
     "wof:parent_id":404517797,
     "wof:placetype":"locality",

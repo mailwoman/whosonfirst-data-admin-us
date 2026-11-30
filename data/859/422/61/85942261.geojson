@@ -18,6 +18,12 @@
     "lbl:longitude":-85.817668,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85942261 name=GSH language=eng privateuse=variant: \"IATA airport code for the holder's airport, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.560219,
     "mps:longitude":-85.817668,
     "mz:hierarchy_label":1,
@@ -58,9 +64,6 @@
     ],
     "name:eng_x_preferred":[
         "Goshen"
-    ],
-    "name:eng_x_variant":[
-        "GSH"
     ],
     "name:epo_x_preferred":[
         "Goshen"
@@ -251,7 +254,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goshen",
     "wof:parent_id":404500587,
     "wof:placetype":"locality",

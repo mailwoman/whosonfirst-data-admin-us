@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.6227,39.32178,-75.5827,39.36178",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1193156797 name=Walker School language=und privateuse=variant: \"Holder name plus School recorded as a variant of the crossroads itself.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -100,7 +106,7 @@
     "name:ukr_x_preferred":[
         "\u0412\u043e\u043a\u0435\u0440"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Walker School"
     ],
     "name:vie_x_preferred":[
@@ -132,7 +138,7 @@
         }
     ],
     "wof:id":1193156797,
-    "wof:lastmodified":1566623301,
+    "wof:lastmodified":1796066469,
     "wof:name":"Walker",
     "wof:parent_id":102083891,
     "wof:placetype":"locality",

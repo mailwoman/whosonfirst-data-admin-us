@@ -28,17 +28,29 @@
     "lbl:bbox":"-111.69956,31.79119,-111.65956,31.83119",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1259694773 name=Fresnal Well language=und privateuse=variant: \"Holder also carries 'Fresnal'; the well name is the village's earlier name.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1259694773 name=Pitoikam Ranch language=und privateuse=variant: \"Holder's own name plus Ranch; an earlier form of the same village name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Pitoikam"
     ],
+    "name:und_x_historical":[
+        "Fresnal Well",
+        "Pitoikam Ranch"
+    ],
     "name:und_x_variant":[
         "Pitoi Kam",
-        "Fresnal",
-        "Pitoikam Ranch",
-        "Fresnal Well"
+        "Fresnal"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +75,7 @@
         }
     ],
     "wof:id":1259694773,
-    "wof:lastmodified":1566641614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pitoikam",
     "wof:parent_id":102081135,
     "wof:placetype":"locality",

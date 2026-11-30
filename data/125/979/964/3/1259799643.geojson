@@ -28,6 +28,12 @@
     "lbl:bbox":"-81.59954,34.81347,-81.55954,34.85347",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1259799643 name=Robat Station language=und privateuse=variant: \"A rail stop named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,9 +42,6 @@
     ],
     "name:eng_x_preferred":[
         "Kelton"
-    ],
-    "name:und_x_variant":[
-        "Robat Station"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +66,7 @@
         }
     ],
     "wof:id":1259799643,
-    "wof:lastmodified":1566641228,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kelton",
     "wof:parent_id":102085415,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-75.056941,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975693 name=Alexandria language=und privateuse=variant: \"Frenchtown was first called Alexandria, after William Alexander; the nearest is the Alexandria Township record (Wikidata Q3017769), a township that does not contain the borough.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":40.527564,
     "mps:longitude":-75.056941,
     "mz:hierarchy_label":1,
@@ -107,7 +113,7 @@
     "name:ukr_x_preferred":[
         "\u0424\u0440\u0435\u043d\u0447\u0442\u0430\u0443\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Alexandria"
     ],
     "name:urd_x_preferred":[
@@ -205,7 +211,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116090,
+    "wof:lastmodified":1796066469,
     "wof:name":"Frenchtown",
     "wof:parent_id":404477455,
     "wof:placetype":"locality",

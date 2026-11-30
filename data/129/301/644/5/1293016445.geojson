@@ -28,16 +28,28 @@
     "lbl:bbox":"-76.67079,37.37348,-76.63079,37.41348",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293016445 name=Allmonds Wharf language=und privateuse=variant: \"Allmonds Wharf is the wharf form of the same Allmond name the holder Allmondsville carries, its earlier name.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1293016445 name=Almonds Wharf language=und privateuse=variant: \"Respelled Allmonds Wharf, the wharf form of the holder's own name, its earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Allmondsville"
     ],
-    "name:und_x_variant":[
-        "Almondsville",
+    "name:und_x_historical":[
         "Allmonds Wharf",
         "Almonds Wharf"
+    ],
+    "name:und_x_variant":[
+        "Almondsville"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -62,7 +74,7 @@
         }
     ],
     "wof:id":1293016445,
-    "wof:lastmodified":1566619512,
+    "wof:lastmodified":1796066469,
     "wof:name":"Allmondsville",
     "wof:parent_id":102081417,
     "wof:placetype":"locality",

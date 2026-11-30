@@ -19,6 +19,12 @@
     "lbl:longitude":-157.763801,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915783 name=PIP language=eng privateuse=variant: \"Three-letter airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":57.599515,
     "mps:longitude":-157.763801,
     "mz:hierarchy_label":1,
@@ -55,7 +61,6 @@
         "Pilot Point"
     ],
     "name:eng_x_variant":[
-        "PIP",
         "Pilot Pt"
     ],
     "name:eus_x_preferred":[
@@ -337,7 +342,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116395,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pilot Point",
     "wof:parent_id":102080999,
     "wof:placetype":"locality",

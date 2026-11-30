@@ -14,6 +14,12 @@
     "lbl:longitude":-88.545361,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85940421 name=HSB language=eng privateuse=variant: \"Three-letter airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":37.737289,
     "mps:longitude":-88.545361,
     "mz:hierarchy_label":1,
@@ -51,9 +57,6 @@
     ],
     "name:eng_x_preferred":[
         "Harrisburg"
-    ],
-    "name:eng_x_variant":[
-        "HSB"
     ],
     "name:eus_x_preferred":[
         "Harrisburg"
@@ -246,7 +249,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harrisburg",
     "wof:parent_id":404499849,
     "wof:placetype":"locality",

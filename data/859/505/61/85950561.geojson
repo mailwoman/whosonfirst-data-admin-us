@@ -18,6 +18,12 @@
     "lbl:longitude":-70.466481,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85950561 name=Mashpee language=eng privateuse=variant: \"Names the containing town, whose centre lies off Mashpee Neck; the namesake is a township record with no concordance.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.613003,
     "mps:longitude":-70.466481,
     "mz:hierarchy_label":1,
@@ -43,9 +49,6 @@
     ],
     "name:eng_x_preferred":[
         "Mashpee Neck"
-    ],
-    "name:eng_x_variant":[
-        "Mashpee"
     ],
     "name:fas_x_preferred":[
         "\u0645\u0627\u0634\u067e\u06cc\u060c \u0645\u0627\u0633\u0627\u0686\u0648\u0633\u062a"
@@ -165,7 +168,7 @@
         }
     ],
     "wof:id":85950561,
-    "wof:lastmodified":1722115941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mashpee Neck",
     "wof:parent_id":404476185,
     "wof:placetype":"locality",

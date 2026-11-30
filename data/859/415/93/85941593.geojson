@@ -17,6 +17,16 @@
     "lbl:longitude":-86.48951,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85941593 name=BFR language=eng privateuse=variant: \"IATA airport code for the holder's airport, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85941593 name=Narragansett Number 5 language=und privateuse=variant: \"Numbered works name, not a form of Bedford and not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":38.864732,
     "mps:longitude":-86.48951,
     "mz:hierarchy_label":1,
@@ -60,9 +70,6 @@
     ],
     "name:eng_x_preferred":[
         "Bedford"
-    ],
-    "name:eng_x_variant":[
-        "BFR"
     ],
     "name:eus_x_preferred":[
         "Bedford"
@@ -154,9 +161,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0411\u0435\u0434\u0444\u043e\u0440\u0434"
-    ],
-    "name:und_x_variant":[
-        "Narragansett Number 5"
     ],
     "name:urd_x_preferred":[
         "\u0628\u06cc\u0688\u0641\u0648\u0631\u0688\u060c \u0627\u0646\u0688\u06cc\u0627\u0646\u0627"
@@ -291,7 +295,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bedford",
     "wof:parent_id":404502005,
     "wof:placetype":"locality",

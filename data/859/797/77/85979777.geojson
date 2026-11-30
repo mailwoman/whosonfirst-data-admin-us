@@ -18,6 +18,12 @@
     "lbl:longitude":-72.343802,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85979777 name=Rocky Point language=und privateuse=variant: \"East Marion was called Rocky Point before its renaming; the nearest namesake is an unrelated Brookhaven hamlet 54 km away.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":41.128411,
     "mps:longitude":-72.343802,
     "mz:hierarchy_label":1,
@@ -95,7 +101,7 @@
     "name:ukr_x_preferred":[
         "\u0406\u0441\u0442-\u041c\u0435\u0440\u0456\u043e\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Rocky Point"
     ],
     "name:vol_x_preferred":[
@@ -181,7 +187,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115920,
+    "wof:lastmodified":1796066469,
     "wof:name":"East Marion",
     "wof:parent_id":404523179,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-104.771307,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85929071 name=GXY language=eng privateuse=variant: \"IATA airport code for the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.411237,
     "mps:longitude":-104.771307,
     "mz:hierarchy_label":1,
@@ -70,9 +76,6 @@
     ],
     "name:eng_x_preferred":[
         "Greeley"
-    ],
-    "name:eng_x_variant":[
-        "GXY"
     ],
     "name:est_x_preferred":[
         "Greeley"
@@ -359,7 +362,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116181,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Greeley",
     "wof:parent_id":102086117,

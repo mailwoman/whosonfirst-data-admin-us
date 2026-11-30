@@ -31,6 +31,12 @@
     "lbl:longitude":-80.746067,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101712121 name=Kirkwood language=und privateuse=variant: \"Kirkwood was an adjoining village annexed into Bridgeport; nearest namesake is an unrelated township 36 km off.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":40.067541,
     "mps:longitude":-80.746067,
     "mz:hierarchy_label":1,
@@ -101,9 +107,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0411\u0440\u0438\u0434\u0436\u043f\u043e\u0440\u0442"
-    ],
-    "name:und_x_variant":[
-        "Kirkwood"
     ],
     "name:urd_x_preferred":[
         "\u0628\u0631\u062c \u067e\u0648\u0631\u0679\u060c \u0627\u0648\u06c1\u0627\u0626\u06cc\u0648"
@@ -208,7 +211,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bridgeport",
     "wof:parent_id":404524867,
     "wof:placetype":"locality",

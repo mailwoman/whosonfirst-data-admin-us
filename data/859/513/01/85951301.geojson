@@ -14,6 +14,17 @@
     "lbl:longitude":-84.779695,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 5002714: \"Mount Pleasant\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/5002714"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85951301 name=MOP language=eng privateuse=variant: \"Airport or metro-area IATA code, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":43.59739,
     "mps:longitude":-84.779695,
     "mz:hierarchy_label":1,
@@ -53,7 +64,6 @@
         "Mount Pleasant"
     ],
     "name:eng_x_variant":[
-        "MOP",
         "Mountpleasant",
         "Mt Pleasant",
         "Mt. Pleasant"
@@ -206,7 +216,7 @@
     "wof:concordances":{
         "fct:id":"08c86e50-8f76-11e1-848f-cfd5bf3ef515",
         "fips:code":"2656020",
-        "gn:id":5002713,
+        "gn:id":5002714,
         "gp:id":2455300,
         "loc:id":"n85155116",
         "qs_pg:id":197320,
@@ -238,7 +248,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116198,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mount Pleasant",
     "wof:parent_id":404507757,
     "wof:placetype":"locality",

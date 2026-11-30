@@ -18,6 +18,12 @@
     "lbl:longitude":-122.73304,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125994871 name=Gum Tree Point language=und privateuse=variant: \"A point on the Clear Lake shore, named differently from Glenhaven.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -36,9 +42,6 @@
     ],
     "name:tur_x_preferred":[
         "Glenhaven"
-    ],
-    "name:und_x_variant":[
-        "Gum Tree Point"
     ],
     "name:zho_x_preferred":[
         "\u683c\u502b\u9ed1\u82ac"
@@ -95,7 +98,7 @@
         }
     ],
     "wof:id":1125994871,
-    "wof:lastmodified":1690891919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glenhaven",
     "wof:parent_id":102086949,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-110.41741,46.41689,-110.37741,46.45689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1210053013 name=Groveland Siding language=und privateuse=variant: \"Siding form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,7 @@
     "name:ukr_x_preferred":[
         "\u0413\u0440\u043e\u0443\u0432\u043b\u0435\u043d\u0434"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Groveland Siding"
     ],
     "name:vol_x_preferred":[
@@ -87,7 +93,7 @@
         }
     ],
     "wof:id":1210053013,
-    "wof:lastmodified":1566623225,
+    "wof:lastmodified":1796066469,
     "wof:name":"Groveland",
     "wof:parent_id":102085075,
     "wof:placetype":"locality",

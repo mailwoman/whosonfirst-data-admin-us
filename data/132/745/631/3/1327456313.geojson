@@ -28,6 +28,12 @@
     "lbl:bbox":"-81.84373,33.07349,-81.80373,33.11349",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1327456313 name=Fort Telfair language=und privateuse=variant: \"Frontier fort, named differently from the subdivision that holds it.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,6 @@
     ],
     "name:und_x_variant":[
         "Telfairs Woods",
-        "Fort Telfair",
         "Telfairville"
     ],
     "src:geom":"geonames",
@@ -62,7 +67,7 @@
         }
     ],
     "wof:id":1327456313,
-    "wof:lastmodified":1566608509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telfair Woods",
     "wof:parent_id":102082897,
     "wof:placetype":"locality",

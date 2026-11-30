@@ -14,6 +14,16 @@
     "lbl:longitude":-117.325168,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85923967 name=Mormon Crossing language=und privateuse=variant: \"Mormon Crossing is a recorded early name of the Victorville site; the 598 km namesake is unrelated.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85923967 name=VCV language=eng privateuse=variant: \"Three-letter airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":34.537027,
     "mps:longitude":-117.325168,
     "mz:hierarchy_label":1,
@@ -63,9 +73,6 @@
     ],
     "name:eng_x_preferred":[
         "Victorville"
-    ],
-    "name:eng_x_variant":[
-        "VCV"
     ],
     "name:epo_x_preferred":[
         "Victorville"
@@ -214,7 +221,7 @@
     "name:ukr_x_preferred":[
         "\u0412\u0456\u043a\u0442\u043e\u0440\u0432\u0456\u043b\u044c"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Mormon Crossing"
     ],
     "name:urd_x_preferred":[
@@ -397,7 +404,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116166,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Victorville",
     "wof:parent_id":102085395,

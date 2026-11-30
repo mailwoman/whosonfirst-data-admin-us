@@ -14,6 +14,12 @@
     "lbl:longitude":-90.271984,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85969961 name=MMS language=eng privateuse=variant: \"Airport code for the airport serving Marks.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":34.255274,
     "mps:longitude":-90.271984,
     "mz:hierarchy_label":1,
@@ -48,9 +54,6 @@
     ],
     "name:eng_x_preferred":[
         "Marks"
-    ],
-    "name:eng_x_variant":[
-        "MMS"
     ],
     "name:eus_x_preferred":[
         "Marks"
@@ -214,7 +217,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marks",
     "wof:parent_id":102084859,
     "wof:placetype":"locality",

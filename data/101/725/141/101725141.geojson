@@ -16,6 +16,12 @@
     "lbl:longitude":-95.568451,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101725141 name=BZT language=eng privateuse=variant: \"Three-letter airport code for the airport serving the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":29.051386,
     "mps:longitude":-95.568451,
     "mz:hierarchy_label":1,
@@ -53,9 +59,6 @@
     ],
     "name:eng_x_preferred":[
         "Brazoria"
-    ],
-    "name:eng_x_variant":[
-        "BZT"
     ],
     "name:eus_x_preferred":[
         "Brazoria"
@@ -195,7 +198,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brazoria",
     "wof:parent_id":102080677,
     "wof:placetype":"locality",

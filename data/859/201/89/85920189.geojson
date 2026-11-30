@@ -18,6 +18,16 @@
     "lbl:longitude":-92.738207,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85920189 name=Lewisburg language=und privateuse=variant: \"Lewisburg is its own record (gn 4118751, wk Lewisburg, Arkansas), the river town 1.5 km south that Morrilton superseded.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85920189 name=MPJ language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":35.155552,
     "mps:longitude":-92.738207,
     "mz:hierarchy_label":1,
@@ -52,9 +62,6 @@
     ],
     "name:eng_x_preferred":[
         "Morrilton"
-    ],
-    "name:eng_x_variant":[
-        "MPJ"
     ],
     "name:eus_x_preferred":[
         "Morrilton"
@@ -140,9 +147,6 @@
     "name:ukr_x_preferred":[
         "\u041c\u043e\u0440\u0440\u0456\u043b\u0442\u043e\u043d"
     ],
-    "name:und_x_variant":[
-        "Lewisburg"
-    ],
     "name:uzb_x_preferred":[
         "Morrilton"
     ],
@@ -218,7 +222,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Morrilton",
     "wof:parent_id":102083217,
     "wof:placetype":"locality",

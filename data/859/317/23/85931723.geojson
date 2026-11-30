@@ -18,6 +18,12 @@
     "lbl:longitude":-75.68274,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85931723 name=Bear Station language=und privateuse=variant: \"Holder name plus Station, the community's railroad-era name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":39.618872,
     "mps:longitude":-75.68274,
     "mz:hierarchy_label":1,
@@ -140,7 +146,7 @@
     "name:ukr_x_preferred":[
         "\u0411\u0435\u0440"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Bear Station"
     ],
     "name:urd_x_preferred":[
@@ -217,7 +223,7 @@
         }
     ],
     "wof:id":85931723,
-    "wof:lastmodified":1722116208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bear",
     "wof:parent_id":102083891,
     "wof:placetype":"locality",

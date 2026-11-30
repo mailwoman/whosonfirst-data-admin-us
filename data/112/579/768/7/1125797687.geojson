@@ -18,6 +18,12 @@
     "lbl:longitude":-76.88192,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125797687 name=Atholton language=und privateuse=variant: \"Atholton was a separate post-office community beside Simpsonville; no gazetteer record to confirm.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -30,9 +36,6 @@
     ],
     "name:fra_x_preferred":[
         "Simpsonville"
-    ],
-    "name:und_x_variant":[
-        "Atholton"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -86,7 +89,7 @@
         }
     ],
     "wof:id":1125797687,
-    "wof:lastmodified":1690892758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Simpsonville",
     "wof:parent_id":102084263,
     "wof:placetype":"locality",

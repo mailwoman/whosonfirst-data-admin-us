@@ -29,13 +29,19 @@
     "lbl:bbox":"-73.20373,44.10339,-73.16373,44.14339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209020737 name=New Haven Depot language=und privateuse=variant: \"Depot-form name of the same railroad settlement now called New Haven Junction.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "New Haven Junction"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "New Haven Depot"
     ],
     "src:geom":"geonames",
@@ -63,7 +69,7 @@
         }
     ],
     "wof:id":1209020737,
-    "wof:lastmodified":1613717649,
+    "wof:lastmodified":1796066469,
     "wof:name":"New Haven Junction",
     "wof:parent_id":404527443,
     "wof:placetype":"locality",

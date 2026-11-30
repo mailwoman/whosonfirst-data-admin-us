@@ -18,6 +18,12 @@
     "lbl:longitude":-88.30344,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125981085 name=Calumet language=und privateuse=variant: \"Nearest record is the centroid of the civil town of Calumet, which contains the holder; no second settlement on record, so the variant is the holder's own earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -25,7 +31,7 @@
     "name:eng_x_preferred":[
         "Calumetville"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Calumet"
     ],
     "qs_pg:aaroncc":"US",
@@ -81,7 +87,7 @@
         }
     ],
     "wof:id":1125981085,
-    "wof:lastmodified":1613732726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calumetville",
     "wof:parent_id":404493607,
     "wof:placetype":"locality",

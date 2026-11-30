@@ -14,6 +14,12 @@
     "lbl:longitude":-95.698306,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85945467 name=TOP language=eng privateuse=variant: \"Airport code for Topeka; the nearest namesake is an unrelated Top in Pennsylvania.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":39.042021,
     "mps:longitude":-95.698306,
     "mz:hierarchy_label":1,
@@ -116,9 +122,6 @@
     ],
     "name:eng_x_preferred":[
         "Topeka"
-    ],
-    "name:eng_x_variant":[
-        "TOP"
     ],
     "name:epo_x_preferred":[
         "Topeka"
@@ -589,7 +592,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116024,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Topeka",
     "wof:parent_id":404503163,

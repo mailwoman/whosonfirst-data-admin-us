@@ -20,6 +20,13 @@
     "lbl:longitude":-72.896296,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 5283837: \"Cheshire\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/5283837"
+        }
+    ],
     "mps:latitude":41.514109,
     "mps:longitude":-72.896296,
     "mz:hierarchy_label":1,
@@ -255,6 +262,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":5283837,
         "uscensus:geoid":"0900914160"
     },
     "wof:concordances_official":"uscensus:geoid",
@@ -273,7 +281,7 @@
         }
     ],
     "wof:id":404495767,
-    "wof:lastmodified":1695878139,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheshire",
     "wof:parent_id":102086923,
     "wof:placetype":"localadmin",

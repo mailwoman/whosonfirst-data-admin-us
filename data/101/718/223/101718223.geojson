@@ -16,6 +16,16 @@
     "lbl:longitude":-79.986595,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101718223 name=Fort Le Boeuf language=und privateuse=variant: \"Fort Le Boeuf was the French fort on the site, a fort name rather than the settlement name.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101718223 name=Waterford Twp language=eng privateuse=variant: \"Name of the same-named civil township adjoining the borough; its only locality record is a no-concordance township centroid.\"",
+            "property":"name:eng_x_historical"
+        }
+    ],
     "mps:latitude":41.944912,
     "mps:longitude":-79.986595,
     "mz:hierarchy_label":1,
@@ -39,11 +49,11 @@
     "name:deu_x_preferred":[
         "Waterford"
     ],
+    "name:eng_x_historical":[
+        "Waterford Twp"
+    ],
     "name:eng_x_preferred":[
         "Waterford"
-    ],
-    "name:eng_x_variant":[
-        "Waterford Twp"
     ],
     "name:eus_x_preferred":[
         "Waterford"
@@ -86,9 +96,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0412\u043e\u0442\u0435\u0440\u0444\u043e\u0440\u0434"
-    ],
-    "name:und_x_variant":[
-        "Fort Le Boeuf"
     ],
     "name:uzb_x_preferred":[
         "Waterford"
@@ -182,7 +189,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116392,
+    "wof:lastmodified":1796066469,
     "wof:name":"Waterford",
     "wof:parent_id":404483199,
     "wof:placetype":"locality",

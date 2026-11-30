@@ -28,6 +28,12 @@
     "lbl:bbox":"-80.52036,33.64933,-80.48036,33.68933",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1243091815 name=Remini Station language=und privateuse=variant: \"Station form of the holder name in a variant spelling.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -256,7 +262,7 @@
     "name:ukr_x_preferred":[
         "\u0420\u0456\u043c\u0456\u043d\u0456"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Remini Station"
     ],
     "name:urd_x_preferred":[
@@ -300,7 +306,7 @@
         }
     ],
     "wof:id":1243091815,
-    "wof:lastmodified":1566639700,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rimini",
     "wof:parent_id":102085455,
     "wof:placetype":"locality",

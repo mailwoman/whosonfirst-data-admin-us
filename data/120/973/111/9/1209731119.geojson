@@ -28,6 +28,12 @@
     "lbl:bbox":"-86.23471,36.90449,-86.19471,36.94449",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209731119 name=Rocky Hill Station language=und privateuse=variant: \"A station named differently from the holder; no evidence it was the settlement's name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -70,9 +76,6 @@
     "name:ukr_x_preferred":[
         "\u041c\u0430\u0440\u0442\u0456\u043d\u0441\u0432\u0456\u043b\u043b"
     ],
-    "name:und_x_variant":[
-        "Rocky Hill Station"
-    ],
     "name:vol_x_preferred":[
         "Martinsville"
     ],
@@ -99,7 +102,7 @@
         }
     ],
     "wof:id":1209731119,
-    "wof:lastmodified":1566622900,
+    "wof:lastmodified":1796066469,
     "wof:name":"Martinsville",
     "wof:parent_id":102084479,
     "wof:placetype":"locality",

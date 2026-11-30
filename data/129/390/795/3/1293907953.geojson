@@ -28,14 +28,22 @@
     "lbl:bbox":"-117.3448,37.23826,-117.3048,37.27826",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293907953 name=Oriental language=und privateuse=variant: \"Recorded beside Gold Mountain as earlier names of the Old Camp site; the nearest namesake is an unrelated Oklahoma locality 1894 km away.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Old Camp"
     ],
+    "name:und_x_historical":[
+        "Oriental"
+    ],
     "name:und_x_variant":[
-        "Oriental",
         "Gold Mountain"
     ],
     "src:geom":"geonames",
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":1293907953,
-    "wof:lastmodified":1566619591,
+    "wof:lastmodified":1796066469,
     "wof:name":"Old Camp",
     "wof:parent_id":102081529,
     "wof:placetype":"locality",

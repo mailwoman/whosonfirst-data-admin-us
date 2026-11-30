@@ -18,6 +18,12 @@
     "lbl:longitude":-92.354009,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85944325 name=ALO language=eng privateuse=variant: \"Airport code for the holder's airport, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.49261,
     "mps:longitude":-92.354009,
     "mz:hierarchy_label":1,
@@ -79,9 +85,6 @@
     ],
     "name:eng_x_preferred":[
         "Waterloo"
-    ],
-    "name:eng_x_variant":[
-        "ALO"
     ],
     "name:eus_x_preferred":[
         "Waterloo"
@@ -415,7 +418,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116124,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Waterloo",
     "wof:parent_id":102086513,

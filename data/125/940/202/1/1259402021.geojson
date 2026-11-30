@@ -29,6 +29,12 @@
     "lbl:bbox":"-82.86239,38.74647,-82.82239,38.78647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1259402021 name=Slocums Station language=und privateuse=variant: \"Holder's own name with Station.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,11 +68,13 @@
     "name:ukr_x_preferred":[
         "\u0421\u043b\u043e\u043a\u0430\u043c"
     ],
+    "name:und_x_historical":[
+        "Slocums Station"
+    ],
     "name:und_x_variant":[
         "Slocums",
         "Wait",
-        "Watt",
-        "Slocums Station"
+        "Watt"
     ],
     "name:zho_x_preferred":[
         "\u65af\u6d1b\u514b\u59c6\u9668\u5751"
@@ -96,7 +104,7 @@
         }
     ],
     "wof:id":1259402021,
-    "wof:lastmodified":1613742210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Slocum",
     "wof:parent_id":404526929,
     "wof:placetype":"locality",

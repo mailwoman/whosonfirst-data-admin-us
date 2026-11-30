@@ -29,14 +29,17 @@
     "lbl:bbox":"-86.82001,39.98032,-86.78001,40.02032",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1210036021 name=Mace language=und privateuse=variant: \"1125960789 Mace is a separate GNIS and Wikidata community 1.2 km north.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Linnsburg"
-    ],
-    "name:und_x_variant":[
-        "Mace"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +67,7 @@
         }
     ],
     "wof:id":1210036021,
-    "wof:lastmodified":1613718695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Linnsburg",
     "wof:parent_id":404500261,
     "wof:placetype":"locality",

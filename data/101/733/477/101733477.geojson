@@ -16,6 +16,12 @@
     "lbl:longitude":-88.4715,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101733477 name=Utica language=und privateuse=variant: \"Nearest is a GeoNames-concorded locality Utica 1.4 km away in the Town of Summit, a separate hamlet beside Dousman.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":43.014218,
     "mps:longitude":-88.4715,
     "mz:hierarchy_label":1,
@@ -71,9 +77,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0414\u0430\u0443\u0441\u043c\u0435\u043d"
-    ],
-    "name:und_x_variant":[
-        "Utica"
     ],
     "name:vie_x_preferred":[
         "Dousman"
@@ -161,7 +164,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116310,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dousman",
     "wof:parent_id":404495633,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-113.79385,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85937773 name=BYI language=eng privateuse=variant: \"IATA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.537171,
     "mps:longitude":-113.79385,
     "mz:hierarchy_label":1,
@@ -70,9 +76,6 @@
     ],
     "name:eng_x_preferred":[
         "Burley"
-    ],
-    "name:eng_x_variant":[
-        "BYI"
     ],
     "name:eus_x_preferred":[
         "Burley"
@@ -367,7 +370,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116039,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Burley",
     "wof:parent_id":102086095,

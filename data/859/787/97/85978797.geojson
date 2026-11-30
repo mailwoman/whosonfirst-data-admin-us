@@ -18,6 +18,12 @@
     "lbl:longitude":-74.929717,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85978797 name=Otsego language=und privateuse=variant: \"Cooperstown was incorporated as the Village of Otsego in 1807 and renamed in 1812; nearest is the parent town's record.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":42.700118,
     "mps:longitude":-74.929717,
     "mz:hierarchy_label":1,
@@ -143,7 +149,7 @@
     "name:ukr_x_preferred":[
         "\u041a\u0443\u043f\u0435\u0440\u0441\u0442\u0430\u0443\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Otsego"
     ],
     "name:vol_x_preferred":[
@@ -241,7 +247,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cooperstown",
     "wof:parent_id":404522989,
     "wof:placetype":"locality",

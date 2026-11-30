@@ -16,6 +16,12 @@
     "lbl:longitude":-80.084381,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101716651 name=Woodcock Twp language=eng privateuse=variant: \"names the separate civil township (localadmin 404486299), a distinct municipality from the borough\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.754564,
     "mps:longitude":-80.084381,
     "mz:hierarchy_label":1,
@@ -38,9 +44,6 @@
     ],
     "name:eng_x_preferred":[
         "Woodcock"
-    ],
-    "name:eng_x_variant":[
-        "Woodcock Twp"
     ],
     "name:eus_x_preferred":[
         "Woodcock"
@@ -173,7 +176,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Woodcock",
     "wof:parent_id":404486297,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-90.226282,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85942947 name=CWI language=eng privateuse=variant: \"Airport code for the holder's airport, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.83892,
     "mps:longitude":-90.226282,
     "mz:hierarchy_label":1,
@@ -61,9 +67,6 @@
     ],
     "name:eng_x_preferred":[
         "Clinton"
-    ],
-    "name:eng_x_variant":[
-        "CWI"
     ],
     "name:eus_x_preferred":[
         "Clinton"
@@ -240,7 +243,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116132,
+    "wof:lastmodified":1796066469,
     "wof:name":"Clinton",
     "wof:parent_id":102086301,
     "wof:placetype":"locality",

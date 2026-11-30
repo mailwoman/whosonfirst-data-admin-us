@@ -18,6 +18,12 @@
     "lbl:longitude":-111.484688,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85918355 name=Picacho Station language=und privateuse=variant: \"Holder-name station form; Picacho began as the stage and rail station.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":32.705884,
     "mps:longitude":-111.484688,
     "mz:hierarchy_label":1,
@@ -83,7 +89,7 @@
     "name:ukr_x_preferred":[
         "\u041f\u0456\u043a\u0430\u0447\u043e"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Picacho Station"
     ],
     "name:zho_x_preferred":[
@@ -149,7 +155,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116199,
+    "wof:lastmodified":1796066469,
     "wof:name":"Picacho",
     "wof:parent_id":102081547,
     "wof:placetype":"locality",

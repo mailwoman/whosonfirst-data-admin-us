@@ -14,6 +14,12 @@
     "lbl:longitude":-76.903628,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85949291 name=Chesapeake Junction language=und privateuse=variant: \"Seat Pleasant was named Chesapeake Junction until it was renamed in 1906.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":38.895601,
     "mps:longitude":-76.903628,
     "mz:hierarchy_label":1,
@@ -109,7 +115,7 @@
     "name:ukr_x_preferred":[
         "\u0421\u0456\u0442-\u041f\u043b\u0435\u0437\u0430\u043d\u0442"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Chesapeake Junction"
     ],
     "name:uzb_x_preferred":[
@@ -184,7 +190,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seat Pleasant",
     "wof:parent_id":102082191,
     "wof:placetype":"locality",

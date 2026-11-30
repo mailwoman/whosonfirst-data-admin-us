@@ -18,6 +18,12 @@
     "lbl:longitude":-75.074399,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975633 name=Marlboro language=und privateuse=variant: \"Runnemede was called Marlboro before its 1844 renaming; the Marlboro record 14 km away in Evesham Township is unrelated.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":39.852672,
     "mps:longitude":-75.074399,
     "mz:hierarchy_label":1,
@@ -110,7 +116,7 @@
     "name:ukr_x_preferred":[
         "\u0420\u0430\u043d\u043d\u0435\u043c\u0456\u0434"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Marlboro"
     ],
     "name:uzb_x_preferred":[
@@ -198,7 +204,7 @@
         }
     ],
     "wof:id":85975633,
-    "wof:lastmodified":1722116090,
+    "wof:lastmodified":1796066469,
     "wof:name":"Runnemede",
     "wof:parent_id":404478031,
     "wof:placetype":"locality",

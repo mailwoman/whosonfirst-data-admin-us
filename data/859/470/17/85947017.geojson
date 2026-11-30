@@ -14,6 +14,12 @@
     "lbl:longitude":-82.700524,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85947017 name=Neon language=und privateuse=variant: \"Neon is a separate GeoNames locality 1.3 km away, one of the two towns merged into Fleming-Neon.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":37.19631,
     "mps:longitude":-82.700524,
     "mz:hierarchy_label":1,
@@ -118,9 +124,6 @@
     "name:ukr_x_preferred":[
         "\u0424\u043b\u0435\u043c\u0456\u043d\u0433-\u041d\u0456\u043e\u043d"
     ],
-    "name:und_x_variant":[
-        "Neon"
-    ],
     "name:uzb_x_preferred":[
         "Fleming-Neon"
     ],
@@ -193,7 +196,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fleming-Neon",
     "wof:parent_id":102084685,
     "wof:placetype":"locality",

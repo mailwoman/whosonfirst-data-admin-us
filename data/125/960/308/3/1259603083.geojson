@@ -28,6 +28,12 @@
     "lbl:bbox":"-92.75459,31.41712,-92.71459,31.45712",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1259603083 name=Rock Quarry Station language=und privateuse=variant: \"Rock is the clipped form of Rock Quarry Station, the stop the community grew at\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -106,10 +112,12 @@
     "name:tur_x_preferred":[
         "Rock"
     ],
+    "name:und_x_historical":[
+        "Rock Quarry Station"
+    ],
     "name:und_x_variant":[
         "Rock Quarry",
-        "Quarry",
-        "Rock Quarry Station"
+        "Quarry"
     ],
     "name:vie_x_preferred":[
         "Rock"
@@ -140,7 +148,7 @@
         }
     ],
     "wof:id":1259603083,
-    "wof:lastmodified":1566641538,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rock",
     "wof:parent_id":102081039,
     "wof:placetype":"locality",

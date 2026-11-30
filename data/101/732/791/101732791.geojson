@@ -16,6 +16,12 @@
     "lbl:longitude":-87.679883,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101732791 name=MTW language=eng privateuse=variant: \"Three-letter airport code, never the settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":44.097326,
     "mps:longitude":-87.679883,
     "mz:hierarchy_label":1,
@@ -47,9 +53,6 @@
     ],
     "name:eng_x_preferred":[
         "Manitowoc"
-    ],
-    "name:eng_x_variant":[
-        "MTW"
     ],
     "name:eus_x_preferred":[
         "Manitowoc"
@@ -243,7 +246,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manitowoc",
     "wof:parent_id":404495167,
     "wof:placetype":"locality",

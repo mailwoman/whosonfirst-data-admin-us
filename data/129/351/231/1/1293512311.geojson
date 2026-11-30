@@ -29,6 +29,12 @@
     "lbl:bbox":"-92.49936,40.4092,-92.45936,40.4492",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293512311 name=Clifton language=und privateuse=variant: \"Clifton is a separate GeoNames-concorded locality (gn 5054506) 0.5 km away, not a township or duplicate record.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -179,9 +185,6 @@
     "name:ukr_x_preferred":[
         "\u0421\u0442\u0430\u0440\u043e\u0434\u0430\u0432\u043d\u044f \u0413\u0435\u0440\u043c\u0430\u043d\u0456\u044f"
     ],
-    "name:und_x_variant":[
-        "Clifton"
-    ],
     "name:vec_x_preferred":[
         "Germania"
     ],
@@ -216,7 +219,7 @@
         }
     ],
     "wof:id":1293512311,
-    "wof:lastmodified":1613710978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Germania",
     "wof:parent_id":404517587,
     "wof:placetype":"locality",

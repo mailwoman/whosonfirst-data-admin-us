@@ -18,6 +18,12 @@
     "lbl:longitude":-75.30852,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1126055723 name=Llanereh language=und privateuse=variant: \"Misspelling of Llanerch, a separate community in Haverford Township beside Havertown.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -54,9 +60,6 @@
     ],
     "name:swe_x_preferred":[
         "Havertown"
-    ],
-    "name:und_x_variant":[
-        "Llanereh"
     ],
     "name:vol_x_preferred":[
         "Havertown"
@@ -115,7 +118,7 @@
         }
     ],
     "wof:id":1126055723,
-    "wof:lastmodified":1690891251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Havertown",
     "wof:parent_id":404486449,
     "wof:placetype":"locality",

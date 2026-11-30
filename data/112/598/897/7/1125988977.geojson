@@ -18,6 +18,12 @@
     "lbl:longitude":-82.5735,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125988977 name=Liberty language=und privateuse=variant: \"Namesake is the concordance-less Liberty Township record that contains New Way.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -28,7 +34,7 @@
     "name:fra_x_preferred":[
         "New Way"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Liberty"
     ],
     "qs_pg:aaroncc":"US",
@@ -85,7 +91,7 @@
         }
     ],
     "wof:id":1125988977,
-    "wof:lastmodified":1613732845,
+    "wof:lastmodified":1796066469,
     "wof:name":"New Way",
     "wof:parent_id":404523717,
     "wof:placetype":"locality",

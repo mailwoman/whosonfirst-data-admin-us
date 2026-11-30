@@ -18,6 +18,16 @@
     "lbl:longitude":-73.125335,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85979903 name=Suny Stony Brk language=eng privateuse=variant: \"University postal name, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979903 name=Suny Stony Brook language=eng privateuse=variant: \"University postal name, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.883301,
     "mps:longitude":-73.125335,
     "mz:hierarchy_label":1,
@@ -55,9 +65,7 @@
     ],
     "name:eng_x_variant":[
         "Stony Brk",
-        "Stonybrook",
-        "Suny Stony Brk",
-        "Suny Stony Brook"
+        "Stonybrook"
     ],
     "name:eus_x_preferred":[
         "Stony Brook"
@@ -217,7 +225,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stony Brook",
     "wof:parent_id":404521441,
     "wof:placetype":"locality",

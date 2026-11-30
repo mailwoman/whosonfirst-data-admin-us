@@ -29,15 +29,23 @@
     "lbl:bbox":"-104.01326,43.43303,-103.97326,43.47303",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226550821 name=Argentine language=und privateuse=variant: \"Nearest is a 1729 record with no concordance under Argentine Township, which is the holder's own parent.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Burdock"
     ],
-    "name:und_x_variant":[
-        "Argyle",
+    "name:und_x_historical":[
         "Argentine"
+    ],
+    "name:und_x_variant":[
+        "Argyle"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -65,7 +73,7 @@
         }
     ],
     "wof:id":1226550821,
-    "wof:lastmodified":1613746026,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burdock",
     "wof:parent_id":404488671,
     "wof:placetype":"locality",

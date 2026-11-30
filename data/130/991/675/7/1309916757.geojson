@@ -28,6 +28,16 @@
     "lbl:bbox":"-112.15819,32.10729,-112.11819,32.14729",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1309916757 name=Logan language=und privateuse=variant: \"Short form of Logan City, a separate 1880s boom camp beside Quijotoa; the nearest record is the unrelated Logan, New Mexico.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1309916757 name=Logan City language=und privateuse=variant: \"Logan City was one of the separate boom camps beside Quijotoa in 1883-84, since absorbed.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,9 +45,7 @@
         "Quijotoa"
     ],
     "name:und_x_variant":[
-        "Logan",
         "Quigotoa",
-        "Logan City",
         "Komaktjuert",
         "Horseshoe",
         "Komaktjiuurt"
@@ -65,7 +73,7 @@
         }
     ],
     "wof:id":1309916757,
-    "wof:lastmodified":1566628035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quijotoa",
     "wof:parent_id":102081135,
     "wof:placetype":"locality",

@@ -18,6 +18,16 @@
     "lbl:longitude":-75.070932,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85978805 name=ONH language=eng privateuse=variant: \"Airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85978805 name=Otego language=und privateuse=variant: \"The Town of Oneonta was formed as Otego in 1796 and renamed in 1830; nearest is the record of the present Town of Otego, a different town with its own village.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":42.454807,
     "mps:longitude":-75.070932,
     "mz:hierarchy_label":1,
@@ -66,7 +76,6 @@
         "Oneonta"
     ],
     "name:eng_x_variant":[
-        "ONH",
         "Oneonta, Town of"
     ],
     "name:eus_x_preferred":[
@@ -192,7 +201,7 @@
     "name:ukr_x_preferred":[
         "\u041e\u043d\u0435\u043e\u043d\u0442\u0430"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Otego"
     ],
     "name:urd_x_preferred":[
@@ -292,7 +301,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116187,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oneonta",
     "wof:parent_id":404522983,
     "wof:placetype":"locality",

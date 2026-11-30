@@ -18,6 +18,20 @@
     "lbl:longitude":-104.813228,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85929457 name=Ciudad Los Resortes de Colorado language=spa privateuse=variant: \"Machine translation of 'Springs' as mechanical springs; Spanish speakers call the city Colorado Springs.\"",
+            "property":"name:spa_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85929457 name=Resortes de Colorado language=spa privateuse=variant: \"Machine translation of 'Springs' as mechanical springs; Spanish speakers call the city Colorado Springs.\"",
+            "property":"name:spa_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85929457 name=Los Resortes de Colorado language=spa privateuse=variant: \"Machine translation of 'Springs' as mechanical springs; Spanish speakers call the city Colorado Springs.\"",
+            "property":"name:spa_x_variant"
+        }
+    ],
     "mps:latitude":38.875356,
     "mps:longitude":-104.813228,
     "mz:hierarchy_label":1,
@@ -298,11 +312,6 @@
     "name:spa_x_preferred":[
         "Colorado Springs"
     ],
-    "name:spa_x_variant":[
-        "Ciudad Los Resortes de Colorado",
-        "Resortes de Colorado",
-        "Los Resortes de Colorado"
-    ],
     "name:sqi_x_preferred":[
         "Colorado Springs"
     ],
@@ -546,7 +555,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116016,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Colorado Springs",
     "wof:parent_id":102086875,

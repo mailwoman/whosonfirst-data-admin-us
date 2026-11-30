@@ -14,6 +14,12 @@
     "lbl:longitude":-98.282861,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85946315 name=Rochester language=und privateuse=variant: \"Zenda was platted as Rochester and renamed; it lies in Rochester Township, whose centroid is the nearest record.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":37.44447,
     "mps:longitude":-98.282861,
     "mz:hierarchy_label":1,
@@ -100,7 +106,7 @@
     "name:ukr_x_preferred":[
         "\u0417\u0435\u043d\u0434\u0430"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Rochester"
     ],
     "name:uzb_x_preferred":[
@@ -201,7 +207,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zenda",
     "wof:parent_id":404504355,
     "wof:placetype":"locality",

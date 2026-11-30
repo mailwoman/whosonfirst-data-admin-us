@@ -28,14 +28,17 @@
     "lbl:bbox":"-110.39293,39.54663,-110.35293,39.58663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1277019773 name=Sunnyside language=und privateuse=variant: \"Sunnyside is the incorporated city (census place) 2.5 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Upper Sunnyside"
-    ],
-    "name:und_x_variant":[
-        "Sunnyside"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -60,7 +63,7 @@
         }
     ],
     "wof:id":1277019773,
-    "wof:lastmodified":1566620677,
+    "wof:lastmodified":1796066469,
     "wof:name":"Upper Sunnyside",
     "wof:parent_id":102082305,
     "wof:placetype":"locality",

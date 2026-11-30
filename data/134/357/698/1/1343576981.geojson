@@ -29,14 +29,17 @@
     "lbl:bbox":"-89.71925,36.04396,-89.67925,36.08396",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343576981 name=Brasher language=und privateuse=variant: \"Brasher is a separate locality 3.5 km away across the Mississippi in Dyer County, Tennessee.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Cottonwood Point"
-    ],
-    "name:und_x_variant":[
-        "Brasher"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +66,7 @@
         }
     ],
     "wof:id":1343576981,
-    "wof:lastmodified":1613707408,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cottonwood Point",
     "wof:parent_id":404515833,
     "wof:placetype":"locality",

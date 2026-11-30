@@ -20,6 +20,13 @@
     "lbl:longitude":-74.094029,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 5101170: \"Middletown\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/5101170"
+        }
+    ],
     "mps:latitude":40.39731,
     "mps:longitude":-74.094029,
     "mz:hierarchy_label":1,
@@ -73,6 +80,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":5101170,
         "uscensus:geoid":"3402545990"
     },
     "wof:concordances_official":"uscensus:geoid",
@@ -91,7 +99,7 @@
         }
     ],
     "wof:id":404478371,
-    "wof:lastmodified":1722578149,
+    "wof:lastmodified":1796066469,
     "wof:name":"Middletown Township",
     "wof:parent_id":102085049,
     "wof:placetype":"localadmin",

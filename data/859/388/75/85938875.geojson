@@ -14,6 +14,12 @@
     "lbl:longitude":-88.024559,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85938875 name=Grandville language=und privateuse=variant: \"Nearest namesake is a 1729 township-centroid record with no concordance for the civil township containing the holder, not a second settlement.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":39.120282,
     "mps:longitude":-88.024559,
     "mz:hierarchy_label":1,
@@ -73,7 +79,7 @@
     "name:ukr_x_preferred":[
         "\u0404\u043b\u044c"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Grandville"
     ],
     "name:urd_x_preferred":[
@@ -169,7 +175,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116227,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yale",
     "wof:parent_id":404496497,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-91.399796,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85944793 name=EOK language=eng privateuse=variant: \"Airport code for the holder's airport, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.409563,
     "mps:longitude":-91.399796,
     "mz:hierarchy_label":1,
@@ -55,9 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Keokuk"
-    ],
-    "name:eng_x_variant":[
-        "EOK"
     ],
     "name:eus_x_preferred":[
         "Keokuk"
@@ -233,7 +236,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keokuk",
     "wof:parent_id":102086651,
     "wof:placetype":"locality",

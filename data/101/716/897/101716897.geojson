@@ -16,6 +16,16 @@
     "lbl:longitude":-76.138897,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101716897 name=Robeson language=eng privateuse=variant: \"nearest is the centroid record of Robeson Township 25 km away, which does not contain Robesonia and was never its name\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101716897 name=Robeson Twp language=eng privateuse=variant: \"names the separate civil township (localadmin 404484549), a distinct municipality from the borough; 25 km from Robesonia\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.349848,
     "mps:longitude":-76.138897,
     "mz:hierarchy_label":1,
@@ -38,10 +48,6 @@
     ],
     "name:eng_x_preferred":[
         "Robesonia"
-    ],
-    "name:eng_x_variant":[
-        "Robeson",
-        "Robeson Twp"
     ],
     "name:eus_x_preferred":[
         "Robesonia"
@@ -177,7 +183,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Robesonia",
     "wof:parent_id":404482679,
     "wof:placetype":"locality",

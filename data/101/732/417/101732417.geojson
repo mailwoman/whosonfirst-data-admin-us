@@ -16,6 +16,17 @@
     "lbl:longitude":-88.394479,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 5244080: \"Appleton\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/5244080"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101732417 name=ATW language=eng privateuse=variant: \"Three-letter airport code, never the settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":44.264286,
     "mps:longitude":-88.394479,
     "mz:hierarchy_label":1,
@@ -77,9 +88,6 @@
     ],
     "name:eng_x_preferred":[
         "Appleton"
-    ],
-    "name:eng_x_variant":[
-        "ATW"
     ],
     "name:eus_x_preferred":[
         "Appleton"
@@ -393,7 +401,7 @@
     "wof:concordances":{
         "fct:id":"08bea8c0-8f76-11e1-848f-cfd5bf3ef515",
         "fips:code":"5502375",
-        "gn:id":4956815,
+        "gn:id":5244080,
         "gp:id":2355326,
         "loc:id":"n82000868",
         "qs_pg:id":274811,
@@ -425,7 +433,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116321,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Appleton",
     "wof:parent_id":404494867,

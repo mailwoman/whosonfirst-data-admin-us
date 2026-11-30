@@ -18,6 +18,12 @@
     "lbl:longitude":-119.626979,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85974945 name=Pyramid Lake Ranch language=und privateuse=variant: \"A guest ranch at Sutcliffe, not a name of the settlement.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":39.941371,
     "mps:longitude":-119.626979,
     "mz:hierarchy_label":1,
@@ -98,9 +104,6 @@
     "name:ukr_x_preferred":[
         "\u0421\u0430\u0442\u043a\u043b\u0456\u0444\u0444"
     ],
-    "name:und_x_variant":[
-        "Pyramid Lake Ranch"
-    ],
     "name:vol_x_preferred":[
         "Sutcliffe"
     ],
@@ -164,7 +167,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sutcliffe",
     "wof:parent_id":102081533,
     "wof:placetype":"locality",

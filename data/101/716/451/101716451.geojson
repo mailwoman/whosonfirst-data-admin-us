@@ -16,6 +16,12 @@
     "lbl:longitude":-121.651955,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101716451 name=Black Butte Ranch Cpu language=eng privateuse=variant: \"USPS community post office unit label, not a place name\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":44.357738,
     "mps:longitude":-121.651955,
     "mz:hierarchy_label":1,
@@ -38,7 +44,6 @@
     ],
     "name:eng_x_variant":[
         "Black Butte",
-        "Black Butte Ranch Cpu",
         "Black Butte Rnch",
         "Blackbutte"
     ],
@@ -144,7 +149,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116364,
+    "wof:lastmodified":1796066469,
     "wof:name":"Black Butte Ranch",
     "wof:parent_id":102082251,
     "wof:placetype":"locality",

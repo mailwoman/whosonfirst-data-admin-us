@@ -28,15 +28,25 @@
     "lbl:bbox":"-80.63228,26.89339,-80.59228,26.93339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226359001 name=Sand Cut Siding language=und privateuse=variant: \"Holder's own name plus Siding, the railroad-era form of the community's name.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1226359001 name=Sandcut Siding language=und privateuse=variant: \"Holder's own name plus Siding, the railroad-era form of the community's name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Sand Cut"
     ],
-    "name:und_x_variant":[
-        "Sandcut Siding",
-        "Sand Cut Siding"
+    "name:und_x_historical":[
+        "Sand Cut Siding",
+        "Sandcut Siding"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -61,7 +71,7 @@
         }
     ],
     "wof:id":1226359001,
-    "wof:lastmodified":1566642142,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sand Cut",
     "wof:parent_id":102085845,
     "wof:placetype":"locality",

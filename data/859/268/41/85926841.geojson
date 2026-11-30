@@ -18,6 +18,12 @@
     "lbl:longitude":-121.381746,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85926841 name=Arcade language=eng privateuse=variant: \"Arcade is one of the two communities joined in the census place; 9895005860 is an unrelated Arcade in Yolo County 22 km away.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":38.602265,
     "mps:longitude":-121.381746,
     "mz:hierarchy_label":1,
@@ -42,7 +48,6 @@
         "Arden Arcade"
     ],
     "name:eng_x_variant":[
-        "Arcade",
         "Arden-Arcade"
     ],
     "name:eus_x_preferred":[
@@ -183,7 +188,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arden-Arcade",
     "wof:parent_id":102082889,
     "wof:placetype":"locality",

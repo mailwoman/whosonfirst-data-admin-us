@@ -14,6 +14,12 @@
     "lbl:longitude":-90.650845,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85939577 name=Flint language=und privateuse=variant: \"Nearest namesake is a 1729 township-centroid record with no concordance for the civil township containing the holder, not a second settlement.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":39.706609,
     "mps:longitude":-90.650845,
     "mz:hierarchy_label":1,
@@ -76,7 +82,7 @@
     "name:ukr_x_preferred":[
         "\u0412\u0435\u043b\u043b\u0456-\u0421\u0456\u0442\u0456"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Flint"
     ],
     "name:urd_x_preferred":[
@@ -174,7 +180,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Valley City",
     "wof:parent_id":404496903,
     "wof:placetype":"locality",

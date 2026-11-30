@@ -28,6 +28,16 @@
     "lbl:bbox":"-84.06604,37.97369,-84.02604,38.01369",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1243083661 name=K. U. Junction language=und privateuse=variant: \"A railroad junction named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1243083661 name=L. E. Junction language=und privateuse=variant: \"A railroad junction named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,8 +46,6 @@
     ],
     "name:und_x_variant":[
         "Fairlie",
-        "L. E. Junction",
-        "K. U. Junction",
         "Hedges Station"
     ],
     "src:geom":"geonames",
@@ -63,7 +71,7 @@
         }
     ],
     "wof:id":1243083661,
-    "wof:lastmodified":1566639805,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hedges",
     "wof:parent_id":102084625,
     "wof:placetype":"locality",

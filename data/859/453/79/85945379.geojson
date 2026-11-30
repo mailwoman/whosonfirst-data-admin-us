@@ -14,6 +14,12 @@
     "lbl:longitude":-97.918993,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85945379 name=HUT language=eng privateuse=variant: \"Airport code for the holder's airport, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":38.066384,
     "mps:longitude":-97.918993,
     "mz:hierarchy_label":1,
@@ -60,9 +66,6 @@
     ],
     "name:eng_x_preferred":[
         "Hutchinson"
-    ],
-    "name:eng_x_variant":[
-        "HUT"
     ],
     "name:eus_x_preferred":[
         "Hutchinson"
@@ -386,7 +389,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116026,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Hutchinson",
     "wof:parent_id":404504767,

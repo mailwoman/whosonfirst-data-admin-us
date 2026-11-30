@@ -29,14 +29,22 @@
     "lbl:bbox":"-89.40342,37.84505,-89.36342,37.88505",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276146509 name=Ora language=und privateuse=variant: \"Nearest namesake is the no-concordance record of Ora Township, which contains the holder; the variant is the holder's own earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Oraville"
     ],
+    "name:und_x_historical":[
+        "Ora"
+    ],
     "name:und_x_variant":[
-        "Ora",
         "Gillsburgh"
     ],
     "src:geom":"geonames",
@@ -65,7 +73,7 @@
         }
     ],
     "wof:id":1276146509,
-    "wof:lastmodified":1613714049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oraville",
     "wof:parent_id":404496487,
     "wof:placetype":"locality",

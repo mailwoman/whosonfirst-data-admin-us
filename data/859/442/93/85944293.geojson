@@ -18,6 +18,12 @@
     "lbl:longitude":-95.864271,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85944293 name=CBF language=eng privateuse=variant: \"Airport code for the holder's airport, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.239106,
     "mps:longitude":-95.864271,
     "mz:hierarchy_label":1,
@@ -73,7 +79,6 @@
         "Council Bluffs"
     ],
     "name:eng_x_variant":[
-        "CBF",
         "Co Blfs",
         "Co Bluffs",
         "Council Blfs"
@@ -362,7 +367,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116143,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Council Bluffs",
     "wof:parent_id":102086657,

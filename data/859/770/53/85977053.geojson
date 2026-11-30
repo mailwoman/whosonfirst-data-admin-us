@@ -18,6 +18,12 @@
     "lbl:longitude":-106.490713,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85977053 name=WSD language=eng privateuse=variant: \"IATA airport code for the holder's airport, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.38532,
     "mps:longitude":-106.490713,
     "mz:hierarchy_label":1,
@@ -46,9 +52,6 @@
     ],
     "name:eng_x_preferred":[
         "White Sands"
-    ],
-    "name:eng_x_variant":[
-        "WSD"
     ],
     "name:fas_x_preferred":[
         "\u0648\u0627\u06cc\u062a \u0633\u0646\u062f\u0632\u060c \u0646\u06cc\u0648\u0645\u06a9\u0632\u06cc\u06a9\u0648"
@@ -201,7 +204,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116069,
+    "wof:lastmodified":1796066469,
     "wof:name":"White Sands",
     "wof:parent_id":102081557,
     "wof:placetype":"locality",

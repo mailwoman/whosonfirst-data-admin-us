@@ -18,6 +18,12 @@
     "lbl:longitude":-77.816513,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85980455 name=RWI language=eng privateuse=variant: \"IATA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":35.956144,
     "mps:longitude":-77.816513,
     "mz:hierarchy_label":1,
@@ -66,7 +72,6 @@
         "Rocky Mount"
     ],
     "name:eng_x_variant":[
-        "RWI",
         "Rocky Mt",
         "Rockymount"
     ],
@@ -334,7 +339,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116008,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Rocky Mount",
     "wof:parent_id":102080949,

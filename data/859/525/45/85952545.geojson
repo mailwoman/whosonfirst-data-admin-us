@@ -14,6 +14,12 @@
     "lbl:longitude":-92.988013,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85952545 name=AUM language=eng privateuse=variant: \"Airport code for the airport serving Austin.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":43.66604,
     "mps:longitude":-92.988013,
     "mz:hierarchy_label":1,
@@ -54,9 +60,6 @@
     ],
     "name:eng_x_preferred":[
         "Austin"
-    ],
-    "name:eng_x_variant":[
-        "AUM"
     ],
     "name:eus_x_preferred":[
         "Austin"
@@ -260,7 +263,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Austin",
     "wof:parent_id":404512999,
     "wof:placetype":"locality",

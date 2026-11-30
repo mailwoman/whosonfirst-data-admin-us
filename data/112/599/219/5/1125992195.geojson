@@ -18,15 +18,18 @@
     "lbl:longitude":-155.97861,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125992195 name=Honok\u014dhau language=und privateuse=variant: \"Honokohau is a separate Hawaii County locality record 5.7 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "Palani Junction"
-    ],
-    "name:und_x_variant":[
-        "Honok\u014dhau"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -79,7 +82,7 @@
         }
     ],
     "wof:id":1125992195,
-    "wof:lastmodified":1566636424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palani Junction",
     "wof:parent_id":102085433,
     "wof:placetype":"locality",

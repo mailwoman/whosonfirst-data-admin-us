@@ -18,6 +18,12 @@
     "lbl:longitude":-80.743658,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85981331 name=Providence language=und privateuse=variant: \"1209330497 is a GeoNames-concorded Providence locality 5.3 km away in Mecklenburg County.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":35.022448,
     "mps:longitude":-80.743658,
     "mz:hierarchy_label":1,
@@ -98,9 +104,6 @@
     "name:ukr_x_preferred":[
         "\u0412\u0435\u0434\u0434\u0456\u043d\u0433\u0442\u043e\u043d"
     ],
-    "name:und_x_variant":[
-        "Providence"
-    ],
     "name:uzb_x_preferred":[
         "Weddington"
     ],
@@ -167,7 +170,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116142,
+    "wof:lastmodified":1796066469,
     "wof:name":"Weddington",
     "wof:parent_id":102080895,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-71.243815,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85950845 name=Walpole Junction language=und privateuse=variant: \"Junction form of the holder's own name; the rail junction is at Walpole centre where the holder sits.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":42.136876,
     "mps:longitude":-71.243815,
     "mz:hierarchy_label":1,
@@ -247,7 +253,7 @@
     "name:ukr_x_preferred":[
         "\u0412\u043e\u043b\u043f\u043e\u0443\u043b"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Walpole Junction"
     ],
     "name:vec_x_preferred":[
@@ -350,7 +356,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116073,
+    "wof:lastmodified":1796066469,
     "wof:name":"Walpole",
     "wof:parent_id":404476599,
     "wof:placetype":"locality",

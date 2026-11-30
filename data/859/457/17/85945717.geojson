@@ -14,6 +14,12 @@
     "lbl:longitude":-95.270997,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85945717 name=Ohio City language=und privateuse=variant: \"Ohio City was a separate early Franklin County townsite superseded by the railroad town of Princeton; the nearest namesake is an unrelated Ohio village.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":38.488409,
     "mps:longitude":-95.270997,
     "mz:hierarchy_label":1,
@@ -108,9 +114,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041f\u0440\u0438\u043d\u0441\u0442\u043e\u043d"
-    ],
-    "name:und_x_variant":[
-        "Ohio City"
     ],
     "name:urd_x_preferred":[
         "\u067e\u0631\u0646\u0633\u0679\u0646\u060c \u06a9\u0646\u0633\u0627\u0633"
@@ -213,7 +216,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Princeton",
     "wof:parent_id":404503663,
     "wof:placetype":"locality",

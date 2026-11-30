@@ -18,6 +18,12 @@
     "lbl:longitude":-108.554491,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85929587 name=GJT language=eng privateuse=variant: \"IATA airport code for the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":39.091798,
     "mps:longitude":-108.554491,
     "mz:hierarchy_label":1,
@@ -67,7 +73,6 @@
         "Grand Junction"
     ],
     "name:eng_x_variant":[
-        "GJT",
         "Grand Jct",
         "Grandjunction"
     ],
@@ -408,7 +413,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116006,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Grand Junction",
     "wof:parent_id":102085221,

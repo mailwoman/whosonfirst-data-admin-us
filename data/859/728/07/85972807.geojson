@@ -18,6 +18,12 @@
     "lbl:longitude":-108.541627,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85972807 name=RPX language=eng privateuse=variant: \"IATA airport code, not a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":46.448087,
     "mps:longitude":-108.541627,
     "mz:hierarchy_label":1,
@@ -55,9 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Roundup"
-    ],
-    "name:eng_x_variant":[
-        "RPX"
     ],
     "name:eus_x_preferred":[
         "Roundup"
@@ -207,7 +210,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Roundup",
     "wof:parent_id":102085117,
     "wof:placetype":"locality",

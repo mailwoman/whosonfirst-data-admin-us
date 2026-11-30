@@ -18,6 +18,12 @@
     "lbl:longitude":-87.050201,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85933263 name=NSE language=eng privateuse=variant: \"IATA or FAA code of the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":30.631849,
     "mps:longitude":-87.050201,
     "mz:hierarchy_label":1,
@@ -55,9 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Milton"
-    ],
-    "name:eng_x_variant":[
-        "NSE"
     ],
     "name:eus_x_preferred":[
         "Milton"
@@ -220,7 +223,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116090,
+    "wof:lastmodified":1796066469,
     "wof:name":"Milton",
     "wof:parent_id":102085871,
     "wof:placetype":"locality",

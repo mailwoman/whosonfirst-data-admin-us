@@ -18,6 +18,12 @@
     "lbl:longitude":-100.990382,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85946123 name=Sherlock language=und privateuse=variant: \"Holcomb was called Sherlock before its renaming and lies in Sherlock Township, whose centroid is the nearest record.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":37.988146,
     "mps:longitude":-100.990382,
     "mz:hierarchy_label":1,
@@ -113,7 +119,7 @@
     "name:ukr_x_preferred":[
         "\u0413\u043e\u043a\u0435\u043c"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Sherlock"
     ],
     "name:uzb_x_preferred":[
@@ -211,7 +217,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116176,
+    "wof:lastmodified":1796066469,
     "wof:name":"Holcomb",
     "wof:parent_id":404503619,
     "wof:placetype":"locality",

@@ -29,14 +29,22 @@
     "lbl:bbox":"-81.7693,39.75952,-81.7293,39.79952",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209831691 name=Meigsville language=und privateuse=variant: \"Nearest is the Meigsville Township record in Morgan County 16 km off, not a settlement; holder lies in Meigs Township and carries the name as its own variant.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Young Hickory"
     ],
+    "name:und_x_historical":[
+        "Meigsville"
+    ],
     "name:und_x_variant":[
-        "Meigsville",
         "Lytlesburg",
         "Hickory"
     ],
@@ -65,7 +73,7 @@
         }
     ],
     "wof:id":1209831691,
-    "wof:lastmodified":1613716210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Young Hickory",
     "wof:parent_id":404524115,
     "wof:placetype":"locality",

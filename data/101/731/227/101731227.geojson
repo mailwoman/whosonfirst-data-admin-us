@@ -14,34 +14,46 @@
     "lbl:longitude":-122.557461,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101731227 name=Port Gamble language=cym privateuse=preferred: \"Port Gamble is the mill town across the bay from the S'Klallam reservation community, a separate settlement.\"",
+            "property":"name:cym_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101731227 name=Port Gamble language=deu privateuse=preferred: \"Port Gamble is the mill town across the bay from the S'Klallam reservation community, a separate settlement.\"",
+            "property":"name:deu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101731227 name=Port Gamble language=eng privateuse=variant: \"Port Gamble is the mill town across the bay from the S'Klallam reservation community, a separate settlement.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101731227 name=Port Gamble language=fra privateuse=preferred: \"Port Gamble is the mill town across the bay from the S'Klallam reservation community, a separate settlement.\"",
+            "property":"name:fra_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101731227 name=Port Gamble language=hun privateuse=preferred: \"Port Gamble is the mill town across the bay from the S'Klallam reservation community, a separate settlement.\"",
+            "property":"name:hun_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101731227 name=Port Gamble language=nld privateuse=preferred: \"Port Gamble is the mill town across the bay from the S'Klallam reservation community, a separate settlement.\"",
+            "property":"name:nld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101731227 name=Port Gamble language=vol privateuse=preferred: \"Port Gamble is the mill town across the bay from the S'Klallam reservation community, a separate settlement.\"",
+            "property":"name:vol_x_preferred"
+        }
+    ],
     "mps:latitude":47.851771,
     "mps:longitude":-122.557461,
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
-    "name:cym_x_preferred":[
-        "Port Gamble"
-    ],
-    "name:deu_x_preferred":[
-        "Port Gamble"
-    ],
     "name:eng_x_preferred":[
         "Port Gamble Tribal Community"
     ],
-    "name:eng_x_variant":[
-        "Port Gamble"
-    ],
     "name:fas_x_preferred":[
         "\u067e\u0648\u0631\u062a \u06af\u0645\u0628\u0644"
-    ],
-    "name:fra_x_preferred":[
-        "Port Gamble"
-    ],
-    "name:hun_x_preferred":[
-        "Port Gamble"
-    ],
-    "name:nld_x_preferred":[
-        "Port Gamble"
     ],
     "name:spa_x_preferred":[
         "Port Gamble Tribal Community"
@@ -51,9 +63,6 @@
     ],
     "name:und_x_variant":[
         "Teekalet"
-    ],
-    "name:vol_x_preferred":[
-        "Port Gamble"
     ],
     "name:zho_x_preferred":[
         "\u8ced\u6e2f"
@@ -111,7 +120,7 @@
         }
     ],
     "wof:id":101731227,
-    "wof:lastmodified":1722116238,
+    "wof:lastmodified":1796066469,
     "wof:name":"Port Gamble Tribal Community",
     "wof:parent_id":102081243,
     "wof:placetype":"locality",

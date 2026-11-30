@@ -17,6 +17,12 @@
     "lbl:longitude":-161.720234,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915955 name=PTU language=eng privateuse=variant: \"Three-letter airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":58.97337,
     "mps:longitude":-161.720234,
     "mz:hierarchy_label":1,
@@ -45,9 +51,6 @@
     ],
     "name:eng_x_preferred":[
         "Platinum"
-    ],
-    "name:eng_x_variant":[
-        "PTU"
     ],
     "name:eus_x_preferred":[
         "Platinum"
@@ -202,7 +205,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Platinum",
     "wof:parent_id":102085877,
     "wof:placetype":"locality",

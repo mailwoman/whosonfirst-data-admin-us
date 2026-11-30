@@ -28,14 +28,17 @@
     "lbl:bbox":"-85.46053,36.08395,-85.42053,36.12395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1193152719 name=Dry Valley language=und privateuse=variant: \"Nearest is locality Dry Valley (gn:4619359) 0.4 km away with its own GNIS record distinct from Goffton's.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Goffton"
-    ],
-    "name:und_x_variant":[
-        "Dry Valley"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -60,7 +63,7 @@
         }
     ],
     "wof:id":1193152719,
-    "wof:lastmodified":1566623300,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goffton",
     "wof:parent_id":102086339,
     "wof:placetype":"locality",

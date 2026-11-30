@@ -16,6 +16,12 @@
     "lbl:longitude":-88.501173,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101733789 name=Van Dyne Station language=und privateuse=variant: \"Station/junction/siding form of the holder's own name, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":43.886232,
     "mps:longitude":-88.501173,
     "mz:hierarchy_label":1,
@@ -87,7 +93,7 @@
     "name:ukr_x_preferred":[
         "\u0412\u0430\u043d-\u0414\u0430\u0439\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Van Dyne Station"
     ],
     "name:zho_x_preferred":[
@@ -173,7 +179,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116315,
+    "wof:lastmodified":1796066469,
     "wof:name":"Van Dyne",
     "wof:parent_id":404493623,
     "wof:placetype":"locality",

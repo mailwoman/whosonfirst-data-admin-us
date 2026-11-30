@@ -28,14 +28,17 @@
     "lbl:bbox":"-85.25884,34.93285,-85.21884,34.97285",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310520813 name=Fort Oglethorpe language=und privateuse=variant: \"Fort Oglethorpe is the incorporated, census-concorded city 3.7 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Old Fort Estates"
-    ],
-    "name:und_x_variant":[
-        "Fort Oglethorpe"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -60,7 +63,7 @@
         }
     ],
     "wof:id":1310520813,
-    "wof:lastmodified":1566624543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Old Fort Estates",
     "wof:parent_id":102084401,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"-90.54596,38.15783,-90.50596,38.19783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1225964123 name=Victoria Station language=und privateuse=variant: \"Station form of the holder's own name; the nearest namesake is in Oconee County, Georgia, 801 km away.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -215,7 +221,7 @@
     "name:ukr_x_preferred":[
         "Victoria"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Victoria Station"
     ],
     "name:urd_x_preferred":[
@@ -267,7 +273,7 @@
         }
     ],
     "wof:id":1225964123,
-    "wof:lastmodified":1794999722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Victoria",
     "wof:parent_id":404518157,
     "wof:placetype":"locality",

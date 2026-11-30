@@ -29,15 +29,23 @@
     "lbl:bbox":"-91.7793,34.09038,-91.7393,34.13038",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1327447635 name=Tamo Station language=und privateuse=variant: \"Holder's own name with a rail or landing suffix; the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Tamo"
     ],
-    "name:und_x_variant":[
-        "Toronto",
+    "name:und_x_historical":[
         "Tamo Station"
+    ],
+    "name:und_x_variant":[
+        "Toronto"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -62,7 +70,7 @@
         }
     ],
     "wof:id":1327447635,
-    "wof:lastmodified":1566608411,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamo",
     "wof:parent_id":102083243,
     "wof:placetype":"locality",

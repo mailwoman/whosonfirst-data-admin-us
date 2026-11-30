@@ -14,6 +14,12 @@
     "lbl:longitude":-72.749244,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85950391 name=BAF language=eng privateuse=variant: \"IATA/FAA airport code, not a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.141056,
     "mps:longitude":-72.749244,
     "mz:hierarchy_label":1,
@@ -51,9 +57,6 @@
     ],
     "name:eng_x_preferred":[
         "Westfield"
-    ],
-    "name:eng_x_variant":[
-        "BAF"
     ],
     "name:eus_x_preferred":[
         "Westfield"
@@ -252,7 +255,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Westfield",
     "wof:parent_id":404476375,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-121.91233,47.29427,-121.87233,47.33427",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276248629 name=Green River Siding language=und privateuse=variant: \"Railroad siding named differently from Palmer; no evidence it was the settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,9 +60,6 @@
     ],
     "name:spa_x_preferred":[
         "Palmer"
-    ],
-    "name:und_x_variant":[
-        "Green River Siding"
     ],
     "name:urd_x_preferred":[
         "\u067e\u0627\u0645\u0631"
@@ -91,7 +94,7 @@
         }
     ],
     "wof:id":1276248629,
-    "wof:lastmodified":1636498427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palmer",
     "wof:parent_id":102086191,
     "wof:placetype":"locality",

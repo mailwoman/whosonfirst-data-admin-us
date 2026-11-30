@@ -18,6 +18,16 @@
     "lbl:longitude":-121.30777,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85928041 name=S Woodbridge language=eng privateuse=variant: \"Abbreviation of South Woodbridge, which has its own locality record 1343678189 about 1 km south.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85928041 name=South Woodbridge language=eng privateuse=variant: \"South Woodbridge is its own locality record under San Joaquin County with GeoNames and Wikipedia concordances.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":38.164175,
     "mps:longitude":-121.30777,
     "mz:hierarchy_label":1,
@@ -37,10 +47,6 @@
     ],
     "name:eng_x_preferred":[
         "Woodbridge"
-    ],
-    "name:eng_x_variant":[
-        "S Woodbridge",
-        "South Woodbridge"
     ],
     "name:eus_x_preferred":[
         "Woodbridge"
@@ -153,7 +159,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115907,
+    "wof:lastmodified":1796066469,
     "wof:name":"Woodbridge",
     "wof:parent_id":102085393,
     "wof:placetype":"locality",

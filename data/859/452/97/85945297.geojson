@@ -14,6 +14,12 @@
     "lbl:longitude":-95.244749,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85945297 name=Shannon language=und privateuse=variant: \"Shannon was the extinct first county seat of Anderson County beside Garnett; the nearest record is an unrelated Atchison County township 148 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":38.285717,
     "mps:longitude":-95.244749,
     "mz:hierarchy_label":1,
@@ -124,9 +130,6 @@
     "name:ukr_x_preferred":[
         "\u0413\u0430\u0440\u043d\u0435\u0442\u0442"
     ],
-    "name:und_x_variant":[
-        "Shannon"
-    ],
     "name:uzb_x_preferred":[
         "Garnett"
     ],
@@ -224,7 +227,7 @@
         }
     ],
     "wof:id":85945297,
-    "wof:lastmodified":1722116014,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garnett",
     "wof:parent_id":404503759,
     "wof:placetype":"locality",

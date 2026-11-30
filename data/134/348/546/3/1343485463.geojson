@@ -28,6 +28,12 @@
     "lbl:bbox":"-87.25667,33.72483,-87.21667,33.76483",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343485463 name=Big Ridge Station language=und privateuse=variant: \"Holder's own name with Station.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,7 @@
     "name:eng_x_preferred":[
         "Big Ridge"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Big Ridge Station"
     ],
     "src:geom":"geonames",
@@ -66,7 +72,7 @@
         }
     ],
     "wof:id":1343485463,
-    "wof:lastmodified":1566610514,
+    "wof:lastmodified":1796066469,
     "wof:name":"Big Ridge",
     "wof:parent_id":102085523,
     "wof:placetype":"locality",

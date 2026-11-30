@@ -28,6 +28,12 @@
     "lbl:bbox":"-85.88747,33.62288,-85.84747,33.66288",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293808461 name=Cobb Town language=und privateuse=variant: \"Cobb Town is its own locality record (gn:7172781) 1.6 km west in Calhoun County, the second half of the West End-Cobb Town census place.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,8 +41,7 @@
         "West End Anniston"
     ],
     "name:und_x_variant":[
-        "West End Cobb Town",
-        "Cobb Town"
+        "West End Cobb Town"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -61,7 +66,7 @@
         }
     ],
     "wof:id":1293808461,
-    "wof:lastmodified":1566620543,
+    "wof:lastmodified":1796066469,
     "wof:name":"West End Anniston",
     "wof:parent_id":102085603,
     "wof:placetype":"locality",

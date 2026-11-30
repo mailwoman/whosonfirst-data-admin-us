@@ -18,6 +18,12 @@
     "lbl:longitude":-151.089682,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915775 name=SXQ language=eng privateuse=variant: \"Three-letter airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":60.486017,
     "mps:longitude":-151.089682,
     "mz:hierarchy_label":1,
@@ -55,9 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Soldotna"
-    ],
-    "name:eng_x_variant":[
-        "SXQ"
     ],
     "name:eus_x_preferred":[
         "Soldotna"
@@ -233,7 +236,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soldotna",
     "wof:parent_id":102081909,
     "wof:placetype":"locality",

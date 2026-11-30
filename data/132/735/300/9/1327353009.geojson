@@ -28,13 +28,23 @@
     "lbl:bbox":"-78.13167,38.06597,-78.09167,38.10597",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1327353009 name=Green Spring Depot language=und privateuse=variant: \"Depot form of the holder's own name, the community's earlier railroad name.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1327353009 name=Greenspring Depot language=und privateuse=variant: \"Respelled depot form of the holder's own name, the community's earlier railroad name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Green Springs"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Green Spring Depot",
         "Greenspring Depot"
     ],
@@ -61,7 +71,7 @@
         }
     ],
     "wof:id":1327353009,
-    "wof:lastmodified":1566607928,
+    "wof:lastmodified":1796066469,
     "wof:name":"Green Springs",
     "wof:parent_id":102084949,
     "wof:placetype":"locality",

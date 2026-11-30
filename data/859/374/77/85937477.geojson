@@ -18,6 +18,12 @@
     "lbl:longitude":-159.556882,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85937477 name=Pali \u2018Ele\u2018ele language=und privateuse=variant: \"A pali is a cliff; named differently from Haena and not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":22.219131,
     "mps:longitude":-159.556882,
     "mz:hierarchy_label":1,
@@ -37,9 +43,6 @@
     ],
     "name:kor_x_preferred":[
         "\uc774\ud574\ub098"
-    ],
-    "name:und_x_variant":[
-        "Pali \u2018Ele\u2018ele"
     ],
     "name:zho_x_preferred":[
         "\u6d77\u5a1c"
@@ -103,7 +106,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115912,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haena",
     "wof:parent_id":102085457,
     "wof:placetype":"locality",

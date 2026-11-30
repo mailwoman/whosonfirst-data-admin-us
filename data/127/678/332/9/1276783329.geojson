@@ -28,14 +28,17 @@
     "lbl:bbox":"-79.72701,33.38961,-79.68701,33.42961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276783329 name=Cedar Creek language=und privateuse=variant: \"Separate GeoNames locality (gn 4573928) 7.4 km away in Williamsburg County.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Martin Corner"
-    ],
-    "name:und_x_variant":[
-        "Cedar Creek"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -60,7 +63,7 @@
         }
     ],
     "wof:id":1276783329,
-    "wof:lastmodified":1566621490,
+    "wof:lastmodified":1796066469,
     "wof:name":"Martin Corner",
     "wof:parent_id":102085431,
     "wof:placetype":"locality",

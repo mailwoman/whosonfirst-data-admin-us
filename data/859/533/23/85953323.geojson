@@ -18,6 +18,12 @@
     "lbl:longitude":-95.04991,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85953323 name=ILL language=eng privateuse=variant: \"Airport code for the airport serving Willmar.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":45.117613,
     "mps:longitude":-95.04991,
     "mz:hierarchy_label":1,
@@ -67,9 +73,6 @@
     ],
     "name:eng_x_preferred":[
         "Willmar"
-    ],
-    "name:eng_x_variant":[
-        "ILL"
     ],
     "name:eus_x_preferred":[
         "Willmar"
@@ -363,7 +366,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115929,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Willmar",
     "wof:parent_id":404513961,

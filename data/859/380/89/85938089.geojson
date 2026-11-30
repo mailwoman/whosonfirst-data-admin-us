@@ -18,6 +18,12 @@
     "lbl:longitude":-116.471156,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85938089 name=Chicago language=und privateuse=variant: \"Chicago was the 1898 name of the settlement (later Ilo) that merged into Craigmont; the nearest Chicago is a North Dakota township record.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":46.241275,
     "mps:longitude":-116.471156,
     "mz:hierarchy_label":1,
@@ -131,7 +137,7 @@
     "name:ukr_x_preferred":[
         "\u041a\u0440\u0435\u0439\u0491\u043c\u043e\u043d\u0442"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Chicago"
     ],
     "name:uzb_x_preferred":[
@@ -206,7 +212,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Craigmont",
     "wof:parent_id":102085051,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-81.507165,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101713363 name=Boston Ledges language=und privateuse=variant: \"Boston Ledges is a rock-ledge and park feature, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.258274,
     "mps:longitude":-81.507165,
     "mz:hierarchy_label":1,
@@ -81,9 +87,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0411\u043e\u0441\u0442\u043e\u043d-\u0413\u0430\u0439\u0442\u0441"
-    ],
-    "name:und_x_variant":[
-        "Boston Ledges"
     ],
     "name:vie_x_preferred":[
         "Boston Heights"
@@ -170,7 +173,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boston Heights",
     "wof:parent_id":404525905,
     "wof:placetype":"locality",

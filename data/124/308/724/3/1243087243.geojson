@@ -28,14 +28,22 @@
     "lbl:bbox":"-88.81867,37.19339,-88.77867,37.23339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1243087243 name=Crossroads language=und privateuse=variant: \"The Crossroads record is 15.2 km away in another precinct; on Choat it sits with Morgantown and Forktown as the crossroads hamlet's own earlier names.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Choat"
     ],
+    "name:und_x_historical":[
+        "Crossroads"
+    ],
     "name:und_x_variant":[
-        "Crossroads",
         "Morgantown",
         "Forktown"
     ],
@@ -64,7 +72,7 @@
         }
     ],
     "wof:id":1243087243,
-    "wof:lastmodified":1613738327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Choat",
     "wof:parent_id":404499721,
     "wof:placetype":"locality",

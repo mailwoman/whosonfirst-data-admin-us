@@ -28,6 +28,16 @@
     "lbl:bbox":"-119.91546,37.78659,-119.87546,37.82659",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310140489 name=Crocker language=und privateuse=variant: \"Sequoia post office stood at Crockers Station on the Big Oak Flat Road; the namesake is an unrelated Washington locality.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1310140489 name=Crockers language=und privateuse=variant: \"Sequoia post office stood at Crockers Station on the Big Oak Flat Road.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -91,9 +101,9 @@
     "name:ukr_x_preferred":[
         "\u0421\u0435\u043a\u0432\u043e\u044f"
     ],
-    "name:und_x_variant":[
-        "Crockers",
-        "Crocker"
+    "name:und_x_historical":[
+        "Crocker",
+        "Crockers"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -118,7 +128,7 @@
         }
     ],
     "wof:id":1310140489,
-    "wof:lastmodified":1566624295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sequoia",
     "wof:parent_id":102086939,
     "wof:placetype":"locality",

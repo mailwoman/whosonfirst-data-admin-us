@@ -29,6 +29,12 @@
     "lbl:bbox":"-76.94219,42.97479,-76.90219,43.01479",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276992199 name=Junius language=und privateuse=variant: \"Nearest Junius record is the Town of Junius (Wikidata town item); Junius was the post office name at Dublin.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,7 @@
     "name:kor_x_preferred":[
         "\ub354\ube14\ub9b0"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Junius"
     ],
     "name:vie_x_preferred":[
@@ -88,7 +94,7 @@
         }
     ],
     "wof:id":1276992199,
-    "wof:lastmodified":1636498438,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dublin",
     "wof:parent_id":404522567,
     "wof:placetype":"locality",

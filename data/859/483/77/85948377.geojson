@@ -14,6 +14,17 @@
     "lbl:longitude":-92.031897,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 4330145: \"Lafayette\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/4330145"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85948377 name=LFT language=eng privateuse=variant: \"IATA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":30.211987,
     "mps:longitude":-92.031897,
     "mz:hierarchy_label":1,
@@ -78,9 +89,6 @@
     ],
     "name:eng_x_preferred":[
         "Lafayette"
-    ],
-    "name:eng_x_variant":[
-        "LFT"
     ],
     "name:epo_x_preferred":[
         "Lafayette"
@@ -399,7 +407,7 @@
         "fb:id":"en.lafayette_louisiana",
         "fct:id":"08c62ee2-8f76-11e1-848f-cfd5bf3ef515",
         "fips:code":"2240735",
-        "gn:id":4898938,
+        "gn:id":4330145,
         "gp:id":2434560,
         "loc:id":"n84069225",
         "nyt:id":"N8837053923874376891",
@@ -430,7 +438,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115984,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Lafayette",
     "wof:parent_id":102081919,

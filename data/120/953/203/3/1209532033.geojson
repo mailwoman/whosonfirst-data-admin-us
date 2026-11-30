@@ -29,6 +29,16 @@
     "lbl:bbox":"-72.12871,44.68394,-72.08871,44.72394",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209532033 name=Kimball language=und privateuse=variant: \"Recorded with Kimball Station as the earlier name of the railroad settlement Willoughby; nearest namesake is 848 km away.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1209532033 name=Kimball Station language=und privateuse=variant: \"Station-form earlier name of the Willoughby settlement, paired with the bare variant Kimball.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,9 +72,11 @@
     "name:swe_x_preferred":[
         "Willoughby"
     ],
-    "name:und_x_variant":[
-        "Kimball Station",
+    "name:und_x_historical":[
         "Kimball",
+        "Kimball Station"
+    ],
+    "name:und_x_variant":[
         "South Barton"
     ],
     "src:geom":"geonames",
@@ -92,7 +104,7 @@
         }
     ],
     "wof:id":1209532033,
-    "wof:lastmodified":1613715572,
+    "wof:lastmodified":1796066469,
     "wof:name":"Willoughby",
     "wof:parent_id":404527193,
     "wof:placetype":"locality",

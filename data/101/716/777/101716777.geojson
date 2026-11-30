@@ -14,6 +14,12 @@
     "lbl:longitude":-78.503086,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101716777 name=Bedford Twp language=eng privateuse=variant: \"names the separate civil township (localadmin 404484407), a distinct municipality from the borough\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.01721,
     "mps:longitude":-78.503086,
     "mz:hierarchy_label":1,
@@ -51,9 +57,6 @@
     ],
     "name:eng_x_preferred":[
         "Bedford"
-    ],
-    "name:eng_x_variant":[
-        "Bedford Twp"
     ],
     "name:eus_x_preferred":[
         "Bedford"
@@ -229,7 +232,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bedford",
     "wof:parent_id":404484405,
     "wof:placetype":"locality",

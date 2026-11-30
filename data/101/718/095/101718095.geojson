@@ -16,6 +16,12 @@
     "lbl:longitude":-80.083485,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101718095 name=Sandy Lake Twp language=eng privateuse=variant: \"Name of the same-named civil township adjoining the borough; its only locality record is a no-concordance township centroid.\"",
+            "property":"name:eng_x_historical"
+        }
+    ],
     "mps:latitude":41.350213,
     "mps:longitude":-80.083485,
     "mz:hierarchy_label":1,
@@ -42,11 +48,13 @@
     "name:ell_x_preferred":[
         "\u03a3\u03ac\u03bd\u03c4\u03b9 \u039b\u03ad\u03b9\u03ba"
     ],
+    "name:eng_x_historical":[
+        "Sandy Lake Twp"
+    ],
     "name:eng_x_preferred":[
         "Sandy Lake"
     ],
     "name:eng_x_variant":[
-        "Sandy Lake Twp",
         "Sandy Lk"
     ],
     "name:eus_x_preferred":[
@@ -213,7 +221,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sandy Lake",
     "wof:parent_id":404483747,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-88.132649,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85913299 name=Moscow language=und privateuse=variant: \"Moscow is a separate community just north of Sulligent (neighbourhood record 420510495, 1.1 km); the listed nearest is an unrelated Mississippi locality.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":33.889151,
     "mps:longitude":-88.132649,
     "mz:hierarchy_label":1,
@@ -128,9 +134,6 @@
     "name:ukr_x_preferred":[
         "\u0421\u0430\u043b\u043b\u0456\u0434\u0436\u0435\u043d\u0442"
     ],
-    "name:und_x_variant":[
-        "Moscow"
-    ],
     "name:uzb_x_preferred":[
         "Sulligent"
     ],
@@ -209,7 +212,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115923,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sulligent",
     "wof:parent_id":102085725,
     "wof:placetype":"locality",

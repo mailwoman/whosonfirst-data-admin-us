@@ -18,6 +18,12 @@
     "lbl:longitude":-89.30896,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125794161 name=Forty Five Siding language=und privateuse=variant: \"Station/siding form of the holder's own name, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -28,7 +34,7 @@
     "name:fra_x_preferred":[
         "Forty Five"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Forty Five Siding"
     ],
     "qs_pg:aaroncc":"US",
@@ -83,7 +89,7 @@
         }
     ],
     "wof:id":1125794161,
-    "wof:lastmodified":1566639100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Forty Five",
     "wof:parent_id":102086439,
     "wof:placetype":"locality",

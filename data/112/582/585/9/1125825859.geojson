@@ -18,6 +18,12 @@
     "lbl:longitude":-83.34797,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125825859 name=Paint language=und privateuse=variant: \"Namesake is a concordance-less Paint Township record and The Point lies in a Paint Township; no second settlement.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -31,7 +37,7 @@
     "name:swe_x_preferred":[
         "The Point"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Paint"
     ],
     "qs_pg:aaroncc":"US",
@@ -87,7 +93,7 @@
         }
     ],
     "wof:id":1125825859,
-    "wof:lastmodified":1613733988,
+    "wof:lastmodified":1796066469,
     "wof:name":"The Point",
     "wof:parent_id":404525497,
     "wof:placetype":"locality",

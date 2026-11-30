@@ -18,6 +18,28 @@
     "lbl:longitude":-111.046704,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85918425 name=Tumacacori language=ceb privateuse=preferred: \"1125854917 Tumacacori is one of the two communities the census place Tumacacori-Carmen combines.\"",
+            "property":"name:ceb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85918425 name=Tumacacori language=eng privateuse=variant: \"1125854917 Tumacacori is one of the two communities the census place Tumacacori-Carmen combines.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85918425 name=Tumacacori language=eus privateuse=preferred: \"1125854917 Tumacacori is one of the two communities the census place Tumacacori-Carmen combines.\"",
+            "property":"name:eus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85918425 name=Tumacacori language=fra privateuse=preferred: \"1125854917 Tumacacori is one of the two communities the census place Tumacacori-Carmen combines.\"",
+            "property":"name:fra_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85918425 name=Tumacacori language=ita privateuse=preferred: \"1125854917 Tumacacori is one of the two communities the census place Tumacacori-Carmen combines.\"",
+            "property":"name:ita_x_preferred"
+        }
+    ],
     "mps:latitude":31.57292,
     "mps:longitude":-111.046704,
     "mz:hierarchy_label":1,
@@ -29,26 +51,14 @@
     "name:cat_x_preferred":[
         "Tumacacori-Carmen"
     ],
-    "name:ceb_x_preferred":[
-        "Tumacacori"
-    ],
     "name:deu_x_preferred":[
         "Tumacacori-Carmen"
     ],
     "name:eng_x_preferred":[
         "Tumacacori-Carmen"
     ],
-    "name:eng_x_variant":[
-        "Tumacacori"
-    ],
-    "name:eus_x_preferred":[
-        "Tumacacori"
-    ],
     "name:fas_x_preferred":[
         "\u062a\u06cc\u0648\u0645\u0627\u06a9\u0627\u06a9\u0648\u0631\u06cc"
-    ],
-    "name:fra_x_preferred":[
-        "Tumacacori"
     ],
     "name:gle_x_preferred":[
         "Tumacacori-Carmen"
@@ -58,9 +68,6 @@
     ],
     "name:hrv_x_preferred":[
         "Tumacacori-Carmen"
-    ],
-    "name:ita_x_preferred":[
-        "Tumacacori"
     ],
     "name:ita_x_variant":[
         "Tumacacori-Carmen"
@@ -155,7 +162,7 @@
         }
     ],
     "wof:id":85918425,
-    "wof:lastmodified":1722116193,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumacacori-Carmen",
     "wof:parent_id":102086827,
     "wof:placetype":"locality",

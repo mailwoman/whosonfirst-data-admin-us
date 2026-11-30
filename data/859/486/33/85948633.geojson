@@ -14,6 +14,12 @@
     "lbl:longitude":-90.623443,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85948633 name=Glencoe Plantation language=und privateuse=variant: \"A plantation named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":30.066548,
     "mps:longitude":-90.623443,
     "mz:hierarchy_label":1,
@@ -91,9 +97,6 @@
     "name:ukr_x_preferred":[
         "\u0413\u0435\u0440\u0456\u0432\u0456\u043b\u043b"
     ],
-    "name:und_x_variant":[
-        "Glencoe Plantation"
-    ],
     "name:vol_x_preferred":[
         "Garyville"
     ],
@@ -157,7 +160,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116129,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garyville",
     "wof:parent_id":102082461,
     "wof:placetype":"locality",

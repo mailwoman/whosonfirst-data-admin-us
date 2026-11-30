@@ -16,6 +16,12 @@
     "lbl:longitude":-94.829314,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101715405 name=Bokhoma language=und privateuse=variant: \"Idabel's post office opened as Bokhoma in 1902 before the rename; the namesake locality is 24 km away and a different place.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":33.899332,
     "mps:longitude":-94.829314,
     "mz:hierarchy_label":1,
@@ -129,7 +135,7 @@
     "name:ukr_x_preferred":[
         "\u0410\u0439\u0434\u0430\u0431\u0435\u043b"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Bokhoma"
     ],
     "name:uzb_x_preferred":[
@@ -207,7 +213,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116281,
+    "wof:lastmodified":1796066469,
     "wof:name":"Idabel",
     "wof:parent_id":102084009,
     "wof:placetype":"locality",

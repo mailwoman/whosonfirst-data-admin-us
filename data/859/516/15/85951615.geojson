@@ -14,6 +14,12 @@
     "lbl:longitude":-86.251468,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85951615 name=NLE language=eng privateuse=variant: \"IATA code of Jerry Tyler Memorial Airport, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.828637,
     "mps:longitude":-86.251468,
     "mz:hierarchy_label":1,
@@ -53,7 +59,6 @@
         "Niles"
     ],
     "name:eng_x_variant":[
-        "NLE",
         "Niles Twp"
     ],
     "name:eus_x_preferred":[
@@ -226,7 +231,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Niles",
     "wof:parent_id":404507003,
     "wof:placetype":"locality",

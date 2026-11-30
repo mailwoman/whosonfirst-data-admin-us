@@ -18,6 +18,12 @@
     "lbl:longitude":-76.74303,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125771595 name=Dorseys Switch Station language=und privateuse=variant: \"Holder's own name with switch and station suffixes.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -28,7 +34,7 @@
     "name:fra_x_preferred":[
         "Dorsey"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Dorseys Switch Station"
     ],
     "qs_pg:aaroncc":"US",
@@ -83,7 +89,7 @@
         }
     ],
     "wof:id":1125771595,
-    "wof:lastmodified":1566639290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dorsey",
     "wof:parent_id":102083469,
     "wof:placetype":"locality",

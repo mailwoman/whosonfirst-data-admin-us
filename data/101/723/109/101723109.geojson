@@ -30,6 +30,17 @@
     "lbl:longitude":-86.51765,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 4658590: \"Smyrna\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/4658590"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101723109 name=MQY language=eng privateuse=variant: \"Airport or station location code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":35.973462,
     "mps:longitude":-86.51765,
     "mz:hierarchy_label":1,
@@ -64,9 +75,6 @@
     ],
     "name:eng_x_preferred":[
         "Smyrna"
-    ],
-    "name:eng_x_variant":[
-        "MQY"
     ],
     "name:eus_x_preferred":[
         "Smyrna"
@@ -186,7 +194,7 @@
     "wof:concordances":{
         "fct:id":"08cc3a08-8f76-11e1-848f-cfd5bf3ef515",
         "fips:code":"4769420",
-        "gn:id":4658630,
+        "gn:id":4658590,
         "gp:id":2495225,
         "qs_pg:id":830468,
         "uscensus:geoid":"4769420",
@@ -223,7 +231,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116402,
+    "wof:lastmodified":1796066469,
     "wof:name":"Smyrna",
     "wof:parent_id":102086355,
     "wof:placetype":"locality",

@@ -16,6 +16,12 @@
     "lbl:longitude":-104.455232,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101733961 name=LSK language=eng privateuse=variant: \"Airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.763414,
     "mps:longitude":-104.455232,
     "mz:hierarchy_label":1,
@@ -47,9 +53,6 @@
     ],
     "name:eng_x_preferred":[
         "Lusk"
-    ],
-    "name:eng_x_variant":[
-        "LSK"
     ],
     "name:epo_x_preferred":[
         "Lusk"
@@ -183,7 +186,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lusk",
     "wof:parent_id":102080743,
     "wof:placetype":"locality",

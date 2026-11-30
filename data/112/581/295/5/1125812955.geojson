@@ -18,6 +18,12 @@
     "lbl:longitude":-79.66171,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125812955 name=Schenley Station language=und privateuse=variant: \"The holder's own name with Station; the community's earlier railroad-era name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,7 @@
     "name:spa_x_preferred":[
         "Schenley"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Schenley Station"
     ],
     "qs_pg:aaroncc":"US",
@@ -94,7 +100,7 @@
         }
     ],
     "wof:id":1125812955,
-    "wof:lastmodified":1690891441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Schenley",
     "wof:parent_id":404484279,
     "wof:placetype":"locality",

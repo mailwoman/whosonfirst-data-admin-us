@@ -29,6 +29,12 @@
     "lbl:bbox":"-79.00558,39.78647,-78.96558,39.82647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343878037 name=Keystone Junction language=und privateuse=variant: \"Junction form of the holder's own name; the listed namesake is in Nevada.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -74,7 +80,7 @@
     "name:ukr_x_preferred":[
         "\u041a\u0456\u0441\u0442\u043e\u0443\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Keystone Junction"
     ],
     "name:vol_x_preferred":[
@@ -105,7 +111,7 @@
         }
     ],
     "wof:id":1343878037,
-    "wof:lastmodified":1613708429,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keystone",
     "wof:parent_id":404488133,
     "wof:placetype":"locality",

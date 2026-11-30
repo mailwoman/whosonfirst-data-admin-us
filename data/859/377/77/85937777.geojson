@@ -18,6 +18,12 @@
     "lbl:longitude":-113.675012,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85937777 name=BYI language=eng privateuse=variant: \"IATA airport code, never a settlement name (Burley's airport).\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.617655,
     "mps:longitude":-113.675012,
     "mz:hierarchy_label":1,
@@ -58,9 +64,6 @@
     ],
     "name:eng_x_preferred":[
         "Rupert"
-    ],
-    "name:eng_x_variant":[
-        "BYI"
     ],
     "name:eus_x_preferred":[
         "Rupert"
@@ -244,7 +247,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1794999722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rupert",
     "wof:parent_id":102085195,
     "wof:placetype":"locality",

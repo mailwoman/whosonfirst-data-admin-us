@@ -28,6 +28,12 @@
     "lbl:bbox":"-87.55194,31.72876,-87.51194,31.76876",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1326656141 name=McDuffees Gin language=und privateuse=variant: \"A cotton gin named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,7 +74,6 @@
         "Chance"
     ],
     "name:und_x_variant":[
-        "McDuffees Gin",
         "Cane Creek"
     ],
     "src:geom":"geonames",
@@ -94,7 +99,7 @@
         }
     ],
     "wof:id":1326656141,
-    "wof:lastmodified":1566608322,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chance",
     "wof:parent_id":102085639,
     "wof:placetype":"locality",

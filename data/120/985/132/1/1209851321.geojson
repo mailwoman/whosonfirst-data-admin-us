@@ -28,6 +28,12 @@
     "lbl:bbox":"-118.4172,47.35154,-118.3772,47.39154",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209851321 name=Downs Station language=und privateuse=variant: \"Railroad form of the holder's own name, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -73,7 +79,7 @@
     "name:ukr_x_preferred":[
         "\u0414\u0430\u0443\u043d\u0441"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Downs Station"
     ],
     "name:vol_x_preferred":[
@@ -102,7 +108,7 @@
         }
     ],
     "wof:id":1209851321,
-    "wof:lastmodified":1566622438,
+    "wof:lastmodified":1796066469,
     "wof:name":"Downs",
     "wof:parent_id":102081245,
     "wof:placetype":"locality",

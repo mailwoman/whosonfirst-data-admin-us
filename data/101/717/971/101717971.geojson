@@ -16,6 +16,16 @@
     "lbl:longitude":-79.083817,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101717971 name=Somerset Township language=eng privateuse=variant: \"Name of the same-named civil township adjoining the borough; its only locality record is a no-concordance township centroid.\"",
+            "property":"name:eng_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101717971 name=Somerset Twp language=eng privateuse=variant: \"Name of the same-named civil township adjoining the borough; its only locality record is a no-concordance township centroid.\"",
+            "property":"name:eng_x_historical"
+        }
+    ],
     "mps:latitude":40.007378,
     "mps:longitude":-79.083817,
     "mz:hierarchy_label":1,
@@ -48,12 +58,12 @@
     "name:deu_x_preferred":[
         "Somerset"
     ],
+    "name:eng_x_historical":[
+        "Somerset Township",
+        "Somerset Twp"
+    ],
     "name:eng_x_preferred":[
         "Somerset"
-    ],
-    "name:eng_x_variant":[
-        "Somerset Twp",
-        "Somerset Township"
     ],
     "name:eus_x_preferred":[
         "Somerset"
@@ -213,7 +223,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Somerset",
     "wof:parent_id":404488217,
     "wof:placetype":"locality",

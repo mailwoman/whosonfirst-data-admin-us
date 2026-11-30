@@ -29,6 +29,12 @@
     "lbl:bbox":"-81.74652,40.34868,-81.70652,40.38868",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226559263 name=Chili Station language=und privateuse=variant: \"Station for Chili, a separate locality (1125802383) 2.4 km away; never the name of Pearl.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -278,9 +284,6 @@
     "name:ukr_x_preferred":[
         "\u041f\u0435\u0440\u043b\u0438"
     ],
-    "name:und_x_variant":[
-        "Chili Station"
-    ],
     "name:urd_x_preferred":[
         "\u0645\u0648\u062a\u06cc"
     ],
@@ -324,7 +327,7 @@
         }
     ],
     "wof:id":1226559263,
-    "wof:lastmodified":1636499800,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pearl",
     "wof:parent_id":404525135,
     "wof:placetype":"locality",

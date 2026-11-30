@@ -31,6 +31,12 @@
     "lbl:longitude":-94.451941,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85970381 name=Concord language=und privateuse=variant: \"Nearest is the centroid record of Concord Township, which contains Plattsburg; Plattsburg was first named Concord.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":39.562889,
     "mps:longitude":-94.451941,
     "mz:hierarchy_label":1,
@@ -135,7 +141,7 @@
     "name:ukr_x_preferred":[
         "\u041f\u043b\u0430\u0442\u0442\u0441\u0431\u0443\u0440\u0433"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Concord"
     ],
     "name:uzb_x_preferred":[
@@ -242,7 +248,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Plattsburg",
     "wof:parent_id":404516725,
     "wof:placetype":"locality",

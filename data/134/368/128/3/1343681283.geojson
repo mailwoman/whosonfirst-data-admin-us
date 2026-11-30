@@ -29,6 +29,20 @@
     "lbl:bbox":"-82.3571,39.2984,-82.3171,39.3384",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343681283 name=Big Sand Station language=und privateuse=variant: \"Station named for Big Sand Furnace, a different furnace from the holder's Hope Furnace.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1343681283 name=Hope Furnace Station language=und privateuse=variant: \"Station form of Hope Furnace, the holder's own earlier name.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1343681283 name=Hope Station language=und privateuse=variant: \"Holder's own name with Station.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -176,11 +190,12 @@
     "name:ukr_x_preferred":[
         "\u041d\u0430\u0434\u0456\u044f"
     ],
-    "name:und_x_variant":[
-        "Hope Station",
-        "Golf",
+    "name:und_x_historical":[
         "Hope Furnace Station",
-        "Big Sand Station",
+        "Hope Station"
+    ],
+    "name:und_x_variant":[
+        "Golf",
         "Hope Furnace"
     ],
     "name:vie_x_preferred":[
@@ -211,7 +226,7 @@
         }
     ],
     "wof:id":1343681283,
-    "wof:lastmodified":1613707207,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hope",
     "wof:parent_id":404524173,
     "wof:placetype":"locality",

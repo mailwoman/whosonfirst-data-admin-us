@@ -18,6 +18,12 @@
     "lbl:longitude":-97.359366,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85974401 name=OLU language=eng privateuse=variant: \"FAA/IATA airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.435927,
     "mps:longitude":-97.359366,
     "mz:hierarchy_label":1,
@@ -64,9 +70,6 @@
     ],
     "name:eng_x_preferred":[
         "Columbus"
-    ],
-    "name:eng_x_variant":[
-        "OLU"
     ],
     "name:eus_x_preferred":[
         "Columbus"
@@ -297,7 +300,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116186,
+    "wof:lastmodified":1796066469,
     "wof:name":"Columbus",
     "wof:parent_id":404520295,
     "wof:placetype":"locality",

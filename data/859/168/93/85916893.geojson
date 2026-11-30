@@ -18,6 +18,12 @@
     "lbl:longitude":-157.14674,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85916893 name=UGS language=eng privateuse=variant: \"Three-letter airport code for the holder's airstrip, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":57.534202,
     "mps:longitude":-157.14674,
     "mz:hierarchy_label":1,
@@ -37,9 +43,6 @@
     ],
     "name:eng_x_preferred":[
         "Ugashik"
-    ],
-    "name:eng_x_variant":[
-        "UGS"
     ],
     "name:eus_x_preferred":[
         "Ugashik"
@@ -161,7 +164,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115928,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ugashik",
     "wof:parent_id":102080999,
     "wof:placetype":"locality",

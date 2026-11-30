@@ -29,6 +29,12 @@
     "lbl:bbox":"-83.64326,40.40728,-83.60326,40.44728",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209939357 name=Nelson Station language=und privateuse=variant: \"Station named unlike the holder with no bare Nelson variant on the record to show it named the settlement.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -78,8 +84,7 @@
         "Walnut Grove"
     ],
     "name:und_x_variant":[
-        "Walnutgrove",
-        "Nelson Station"
+        "Walnutgrove"
     ],
     "name:vol_x_preferred":[
         "Walnut Grove"
@@ -109,7 +114,7 @@
         }
     ],
     "wof:id":1209939357,
-    "wof:lastmodified":1613717391,
+    "wof:lastmodified":1796066469,
     "wof:name":"Walnut Grove",
     "wof:parent_id":404525193,
     "wof:placetype":"locality",

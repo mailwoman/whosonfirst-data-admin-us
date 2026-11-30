@@ -30,6 +30,12 @@
     "lbl:longitude":-112.02387,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85917365 name=CTW language=eng privateuse=variant: \"IATA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":34.734356,
     "mps:longitude":-112.02387,
     "mz:hierarchy_label":1,
@@ -70,9 +76,6 @@
     ],
     "name:eng_x_preferred":[
         "Cottonwood"
-    ],
-    "name:eng_x_variant":[
-        "CTW"
     ],
     "name:eus_x_preferred":[
         "Cottonwood"
@@ -257,7 +260,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116395,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cottonwood",
     "wof:parent_id":102081535,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-90.20925,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125804801 name=Woodstock Plantation language=und privateuse=variant: \"Plantation named differently from Money; no second settlement record exists to support other_place.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -51,9 +57,6 @@
     ],
     "name:swe_x_preferred":[
         "Money"
-    ],
-    "name:und_x_variant":[
-        "Woodstock Plantation"
     ],
     "name:vol_x_preferred":[
         "Money"
@@ -110,7 +113,7 @@
         }
     ],
     "wof:id":1125804801,
-    "wof:lastmodified":1690891752,
+    "wof:lastmodified":1796066469,
     "wof:name":"Money",
     "wof:parent_id":102083773,
     "wof:placetype":"locality",

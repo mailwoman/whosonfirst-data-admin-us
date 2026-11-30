@@ -14,6 +14,12 @@
     "lbl:longitude":-83.569111,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101712089 name=Hale language=und privateuse=variant: \"Only namesake is the adjoining civil township record (no concordance); no second settlement found.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":40.512148,
     "mps:longitude":-83.569111,
     "mz:hierarchy_label":1,
@@ -79,7 +85,7 @@
     "name:ukr_x_preferred":[
         "\u0420\u0438\u0434\u0436\u0432\u0435\u0439"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Hale"
     ],
     "name:vie_x_preferred":[
@@ -168,7 +174,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116288,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ridgeway",
     "wof:parent_id":404525173,
     "wof:placetype":"locality",

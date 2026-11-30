@@ -14,6 +14,12 @@
     "lbl:longitude":-86.220132,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85951001 name=Grand Haven Twp language=eng privateuse=variant: \"Grand Haven Charter Township is a separate municipality bordering the city.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":43.060214,
     "mps:longitude":-86.220132,
     "mz:hierarchy_label":1,
@@ -53,7 +59,6 @@
         "Grand Haven"
     ],
     "name:eng_x_variant":[
-        "Grand Haven Twp",
         "Grand Hvn",
         "Grandhaven"
     ],
@@ -239,7 +244,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116033,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grand Haven",
     "wof:parent_id":404508437,
     "wof:placetype":"locality",

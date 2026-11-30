@@ -14,6 +14,16 @@
     "lbl:longitude":-82.899493,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1108960985 name=Helena language=eng privateuse=variant: \"Helena was a separate city merged with McRae in 2015; nearest namesake is an unrelated South Carolina locality.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1108960985 name=McRae language=eng privateuse=variant: \"McRae was a separate city merged with Helena in 2015; nearest namesake is an unrelated Florida locality.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.064633,
     "mps:longitude":-82.899493,
     "mz:hierarchy_label":1,
@@ -23,9 +33,7 @@
         "McRae-Helena"
     ],
     "name:eng_x_variant":[
-        "McRae Helena",
-        "Helena",
-        "McRae"
+        "McRae Helena"
     ],
     "src:geom":"mz",
     "src:geom_alt":[],
@@ -53,7 +61,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1566624167,
+    "wof:lastmodified":1796066469,
     "wof:name":"McRae-Helena",
     "wof:parent_id":102083631,
     "wof:placetype":"locality",

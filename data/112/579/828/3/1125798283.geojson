@@ -18,15 +18,18 @@
     "lbl:longitude":-77.64638,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125798283 name=Boonsboro Junction language=und privateuse=variant: \"A trolley junction named for Boonsboro, not for the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "Wagners Crossroads"
-    ],
-    "name:und_x_variant":[
-        "Boonsboro Junction"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -79,7 +82,7 @@
         }
     ],
     "wof:id":1125798283,
-    "wof:lastmodified":1566638999,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wagners Crossroads",
     "wof:parent_id":102082189,
     "wof:placetype":"locality",

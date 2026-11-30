@@ -18,6 +18,12 @@
     "lbl:longitude":-122.37308,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85923853 name=Project City language=und privateuse=variant: \"1125958719 is the Project City community 2.1 km away, one of the settlements absorbed into the city of Shasta Lake in 1993.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":40.672997,
     "mps:longitude":-122.37308,
     "mz:hierarchy_label":1,
@@ -169,9 +175,6 @@
     "name:ukr_x_variant":[
         "\u0428\u0430\u0441\u0442\u0430-\u041b\u0435\u0439\u043a"
     ],
-    "name:und_x_variant":[
-        "Project City"
-    ],
     "name:urd_x_preferred":[
         "\u0634\u0627\u0633\u062a\u06c1 \u062c\u06be\u06cc\u0644"
     ],
@@ -256,7 +259,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shasta Lake",
     "wof:parent_id":102083577,
     "wof:placetype":"locality",

@@ -29,17 +29,28 @@
     "lbl:bbox":"-81.40928,40.56451,-81.36928,40.60451",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1193156593 name=Zoar language=und privateuse=variant: \"Zoar is a separate incorporated village with census concordances 3.9 km away in Lawrence Township.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1193156593 name=Zoarville Station language=und privateuse=variant: \"'<holder> Station' form of the holder's own name, the community's earlier railroad-era name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Zoarville"
     ],
+    "name:und_x_historical":[
+        "Zoarville Station"
+    ],
     "name:und_x_variant":[
         "Valley City",
-        "New Zoarville",
-        "Zoarville Station",
-        "Zoar"
+        "New Zoarville"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -66,7 +77,7 @@
         }
     ],
     "wof:id":1193156593,
-    "wof:lastmodified":1613719105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zoarville",
     "wof:parent_id":404524319,
     "wof:placetype":"locality",

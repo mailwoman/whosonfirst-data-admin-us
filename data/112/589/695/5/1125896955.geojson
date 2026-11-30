@@ -18,6 +18,12 @@
     "lbl:longitude":-92.52546,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125896955 name=Brittmount language=und privateuse=variant: \"Brittmount has its own GNIS locality 6.4 km away in Mountain Iron.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,9 +45,6 @@
     ],
     "name:jpn_x_preferred":[
         "\u30d6\u30ea\u30c3\u30c8"
-    ],
-    "name:und_x_variant":[
-        "Brittmount"
     ],
     "name:vol_x_preferred":[
         "Britt"
@@ -98,7 +101,7 @@
         }
     ],
     "wof:id":1125896955,
-    "wof:lastmodified":1690891630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Britt",
     "wof:parent_id":404510723,
     "wof:placetype":"locality",

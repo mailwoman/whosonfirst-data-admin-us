@@ -29,6 +29,12 @@
     "lbl:bbox":"-91.01597,37.81949,-90.97597,37.85949",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293216747 name=Harmony language=und privateuse=variant: \"Nearest is the Harmony Township centroid record (no concordance) containing Palmer; Harmony is Palmer's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -113,9 +119,11 @@
     "name:ukr_x_preferred":[
         "\u041f\u0430\u043b\u043c\u0435\u0440"
     ],
-    "name:und_x_variant":[
-        "Webster",
+    "name:und_x_historical":[
         "Harmony"
+    ],
+    "name:und_x_variant":[
+        "Webster"
     ],
     "name:urd_x_preferred":[
         "\u067e\u0627\u0645\u0631"
@@ -148,7 +156,7 @@
         }
     ],
     "wof:id":1293216747,
-    "wof:lastmodified":1636498382,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palmer",
     "wof:parent_id":404516023,
     "wof:placetype":"locality",

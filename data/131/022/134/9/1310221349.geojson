@@ -28,14 +28,22 @@
     "lbl:bbox":"-87.12194,37.4431,-87.08194,37.4831",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310221349 name=Jimtown Junction language=und privateuse=variant: \"Holder also carries the name Jimtown; Jimtown Junction is the junction form of that former name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Coffman"
     ],
+    "name:und_x_historical":[
+        "Jimtown Junction"
+    ],
     "name:und_x_variant":[
-        "Jimtown Junction",
         "Jimtown"
     ],
     "src:geom":"geonames",
@@ -62,7 +70,7 @@
         }
     ],
     "wof:id":1310221349,
-    "wof:lastmodified":1566624303,
+    "wof:lastmodified":1796066469,
     "wof:name":"Coffman",
     "wof:parent_id":102084555,
     "wof:placetype":"locality",

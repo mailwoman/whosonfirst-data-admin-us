@@ -18,6 +18,12 @@
     "lbl:longitude":-121.551667,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85928597 name=Hat Creek language=und privateuse=variant: \"Hat Creek is a separate Shasta County CDP 14 km away with census and Wikipedia concordances.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":40.921419,
     "mps:longitude":-121.551667,
     "mz:hierarchy_label":1,
@@ -89,9 +95,6 @@
     "name:ukr_x_preferred":[
         "\u041a\u0430\u0441\u0441\u0435\u043b"
     ],
-    "name:und_x_variant":[
-        "Hat Creek"
-    ],
     "name:vol_x_preferred":[
         "Cassel"
     ],
@@ -158,7 +161,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cassel",
     "wof:parent_id":102083577,
     "wof:placetype":"locality",

@@ -19,6 +19,12 @@
     "lbl:longitude":-166.131558,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915507 name=SHH language=eng privateuse=variant: \"Three-letter airport location code carried as an English variant, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":66.232137,
     "mps:longitude":-166.131558,
     "mz:hierarchy_label":1,
@@ -62,9 +68,6 @@
     ],
     "name:eng_x_preferred":[
         "Shishmaref"
-    ],
-    "name:eng_x_variant":[
-        "SHH"
     ],
     "name:eus_x_preferred":[
         "Shishmaref"
@@ -351,7 +354,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116394,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shishmaref",
     "wof:parent_id":102081401,
     "wof:placetype":"locality",

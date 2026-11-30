@@ -18,6 +18,12 @@
     "lbl:longitude":-116.286189,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85937843 name=Whites Mail Station language=und privateuse=variant: \"A mail station named differently from the holder; no evidence it was the settlement's name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":44.970506,
     "mps:longitude":-116.286189,
     "mz:hierarchy_label":1,
@@ -134,9 +140,6 @@
     "name:ukr_x_preferred":[
         "\u041d\u044c\u044e-\u041c\u0435\u0434\u043e\u0432\u0441"
     ],
-    "name:und_x_variant":[
-        "Whites Mail Station"
-    ],
     "name:uzb_x_preferred":[
         "New Meadows"
     ],
@@ -204,7 +207,7 @@
         }
     ],
     "wof:id":85937843,
-    "wof:lastmodified":1722116065,
+    "wof:lastmodified":1796066469,
     "wof:name":"New Meadows",
     "wof:parent_id":102086067,
     "wof:placetype":"locality",

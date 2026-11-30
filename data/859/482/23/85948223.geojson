@@ -14,6 +14,12 @@
     "lbl:longitude":-92.151944,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85948223 name=Trenton language=und privateuse=variant: \"Trenton was the older river town absorbed by West Monroe; the nearest namesake 160 km away in De Soto Parish is unrelated.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":32.518347,
     "mps:longitude":-92.151944,
     "mz:hierarchy_label":1,
@@ -112,9 +118,6 @@
     "name:ukr_x_preferred":[
         "\u0412\u0435\u0441\u0442-\u041c\u043e\u043d\u0440\u043e"
     ],
-    "name:und_x_variant":[
-        "Trenton"
-    ],
     "name:uzb_x_preferred":[
         "West Monroe"
     ],
@@ -186,7 +189,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115975,
+    "wof:lastmodified":1796066469,
     "wof:name":"West Monroe",
     "wof:parent_id":102081027,
     "wof:placetype":"locality",

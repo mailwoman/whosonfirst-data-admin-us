@@ -28,15 +28,27 @@
     "lbl:bbox":"-85.95636,33.52927,-85.91636,33.56927",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209439407 name=Alabama Furnace language=und privateuse=variant: \"Jenifer's post office and community were named Alabama Furnace before the rename.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1209439407 name=Cheaha Creek Foundry language=und privateuse=variant: \"A foundry, never the settlement's name.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1209439407 name=Salt Creek Iron Works language=und privateuse=variant: \"The ironworks that preceded Alabama Furnace, an industrial site rather than the settlement's name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Jenifer"
     ],
-    "name:und_x_variant":[
-        "Cheaha Creek Foundry",
-        "Salt Creek Iron Works",
+    "name:und_x_historical":[
         "Alabama Furnace"
     ],
     "src:geom":"geonames",
@@ -56,7 +68,7 @@
         }
     ],
     "wof:id":1209439407,
-    "wof:lastmodified":1566623033,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jenifer",
     "wof:parent_id":85633793,
     "wof:placetype":"locality",

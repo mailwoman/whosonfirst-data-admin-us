@@ -28,6 +28,12 @@
     "lbl:bbox":"-90.22758,29.228,-90.18758,29.268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343882675 name=Fort Guion language=und privateuse=variant: \"Fort Guion was a Civil War fort on Bayou Lafourche, not a settlement name\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,9 +42,6 @@
     ],
     "name:eng_x_preferred":[
         "Leeville"
-    ],
-    "name:und_x_variant":[
-        "Fort Guion"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +66,7 @@
         }
     ],
     "wof:id":1343882675,
-    "wof:lastmodified":1566611242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leeville",
     "wof:parent_id":102084879,
     "wof:placetype":"locality",

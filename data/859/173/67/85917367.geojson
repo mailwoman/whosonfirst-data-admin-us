@@ -18,6 +18,12 @@
     "lbl:longitude":-112.234459,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85917367 name=Humboldt language=und privateuse=variant: \"1125960299 is the Humboldt community, one of the two merged into the town of Dewey-Humboldt.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":34.506803,
     "mps:longitude":-112.234459,
     "mz:hierarchy_label":1,
@@ -110,9 +116,6 @@
     "name:ukr_x_preferred":[
         "\u0414'\u044e\u0457-\u0413\u0430\u043c\u0431\u043e\u043b\u0434\u0442"
     ],
-    "name:und_x_variant":[
-        "Humboldt"
-    ],
     "name:vol_x_preferred":[
         "Dewey-Humboldt"
     ],
@@ -178,7 +181,7 @@
         }
     ],
     "wof:id":85917367,
-    "wof:lastmodified":1722116037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dewey-Humboldt",
     "wof:parent_id":102081535,
     "wof:placetype":"locality",

@@ -18,6 +18,20 @@
     "lbl:longitude":-152.409416,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915867 name=ADQ language=eng privateuse=variant: \"Three-letter airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85915867 name=Kodiak Sta language=eng privateuse=variant: \"Abbreviation of Kodiak Station, the Coast Guard base CDP 85917059 (census geoid 0241210) 10.5 km from Kodiak city.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85915867 name=Kodiak Station language=eng privateuse=variant: \"85917059 is the Kodiak Station CDP (census geoid 0241210, Wikidata Q2232774) under Kodiak Island, a separate Coast Guard base community.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":57.790855,
     "mps:longitude":-152.409416,
     "mz:hierarchy_label":1,
@@ -79,9 +93,6 @@
         "Kodiak"
     ],
     "name:eng_x_variant":[
-        "ADQ",
-        "Kodiak Sta",
-        "Kodiak Station",
         "Saint Paul Harbor",
         "Saint Paul"
     ],
@@ -381,7 +392,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115906,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Kodiak",
     "wof:parent_id":102081005,

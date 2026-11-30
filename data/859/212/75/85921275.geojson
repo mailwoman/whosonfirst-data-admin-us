@@ -18,6 +18,12 @@
     "lbl:longitude":-92.126456,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85921275 name=LRF language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":34.882975,
     "mps:longitude":-92.126456,
     "mz:hierarchy_label":1,
@@ -67,9 +73,6 @@
     ],
     "name:eng_x_unknown":[
         "Jax"
-    ],
-    "name:eng_x_variant":[
-        "LRF"
     ],
     "name:eus_x_preferred":[
         "Jacksonville"
@@ -248,7 +251,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jacksonville",
     "wof:parent_id":102082497,
     "wof:placetype":"locality",

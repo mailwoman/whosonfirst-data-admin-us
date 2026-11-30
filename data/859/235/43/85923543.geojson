@@ -18,6 +18,12 @@
     "lbl:longitude":-117.948463,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85923543 name=Hillgrove language=und privateuse=variant: \"1125839791 is a separate GNIS community (gn 5357065, wd Q5763137) 3.5 km away in Los Angeles County.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":34.033564,
     "mps:longitude":-117.948463,
     "mz:hierarchy_label":1,
@@ -149,9 +155,6 @@
     "name:ukr_x_preferred":[
         "\u041b\u0430-\u041f\u0443\u0435\u043d\u0442\u0435"
     ],
-    "name:und_x_variant":[
-        "Hillgrove"
-    ],
     "name:urd_x_preferred":[
         "\u0644\u0627 \u067e\u06cc\u0648\u0646\u062a\u06d2\u060c \u06a9\u06cc\u0644\u06cc\u0641\u0648\u0631\u0646\u06cc\u0627"
     ],
@@ -233,7 +236,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115908,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Puente",
     "wof:parent_id":102086957,
     "wof:placetype":"locality",

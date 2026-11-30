@@ -18,6 +18,12 @@
     "lbl:longitude":-82.043562,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85932101 name=PGD language=eng privateuse=variant: \"Airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":26.862534,
     "mps:longitude":-82.043562,
     "mz:hierarchy_label":1,
@@ -66,7 +72,6 @@
         "Punta Gorda"
     ],
     "name:eng_x_variant":[
-        "PGD",
         "Pta Gorda",
         "Pta. Gorda",
         "Puntagorda"
@@ -282,7 +287,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116213,
+    "wof:lastmodified":1796066469,
     "wof:name":"Punta Gorda",
     "wof:parent_id":102085809,
     "wof:placetype":"locality",

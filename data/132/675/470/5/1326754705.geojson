@@ -28,6 +28,12 @@
     "lbl:bbox":"-84.18436,35.67758,-84.14436,35.71758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1326754705 name=Meadow Station language=und privateuse=variant: \"Meadow Station is a railroad or store form of the holder's own name Meadow, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -199,7 +205,7 @@
     "name:ukr_x_preferred":[
         "\u041b\u0443\u043a\u0430"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Meadow Station"
     ],
     "src:geom":"geonames",
@@ -225,7 +231,7 @@
         }
     ],
     "wof:id":1326754705,
-    "wof:lastmodified":1566607310,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meadow",
     "wof:parent_id":102086315,
     "wof:placetype":"locality",

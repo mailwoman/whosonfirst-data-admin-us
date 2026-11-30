@@ -18,6 +18,12 @@
     "lbl:longitude":-164.525619,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915661 name=KVL language=eng privateuse=variant: \"Three-letter airport location code carried as an English variant, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":67.732935,
     "mps:longitude":-164.525619,
     "mz:hierarchy_label":1,
@@ -66,8 +72,7 @@
         "Kivalina"
     ],
     "name:eng_x_variant":[
-        "Kivalena",
-        "KVL"
+        "Kivalena"
     ],
     "name:eus_x_preferred":[
         "Kivalina"
@@ -352,7 +357,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115961,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kivalina",
     "wof:parent_id":102081009,
     "wof:placetype":"locality",

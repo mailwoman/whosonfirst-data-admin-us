@@ -28,15 +28,23 @@
     "lbl:bbox":"-83.51712,36.31564,-83.47712,36.35564",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226564833 name=Dotsons Camp Ground language=und privateuse=variant: \"Dotsons Camp Ground is a railroad or store form of the holder's own name Dotson, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Dotson"
     ],
-    "name:und_x_variant":[
-        "Red Hill",
+    "name:und_x_historical":[
         "Dotsons Camp Ground"
+    ],
+    "name:und_x_variant":[
+        "Red Hill"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":1226564833,
-    "wof:lastmodified":1566642079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dotson",
     "wof:parent_id":102087173,
     "wof:placetype":"locality",

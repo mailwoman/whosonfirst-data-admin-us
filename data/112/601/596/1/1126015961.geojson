@@ -18,6 +18,12 @@
     "lbl:longitude":-111.31319,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1126015961 name=Tontobasin language=und privateuse=variant: \"Run-together form of Tonto Basin, the census place 85917847 about 4 km away that contains Punkin Center.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -30,9 +36,6 @@
     ],
     "name:tur_x_preferred":[
         "Punkin Center"
-    ],
-    "name:und_x_variant":[
-        "Tontobasin"
     ],
     "name:zho_x_preferred":[
         "\u6f58\u91d1\u68ee\u7279"
@@ -89,7 +92,7 @@
         }
     ],
     "wof:id":1126015961,
-    "wof:lastmodified":1690892273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Punkin Center",
     "wof:parent_id":102081525,
     "wof:placetype":"locality",

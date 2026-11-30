@@ -14,6 +14,12 @@
     "lbl:longitude":-96.191799,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85946279 name=Columbia language=und privateuse=variant: \"Columbia was a separate early townsite near Emporia, now extinct; the nearest record is an unrelated township 190 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":38.410394,
     "mps:longitude":-96.191799,
     "mz:hierarchy_label":1,
@@ -162,9 +168,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0415\u043c\u043f\u043e\u0440\u0456\u044f"
-    ],
-    "name:und_x_variant":[
-        "Columbia"
     ],
     "name:urd_x_preferred":[
         "\u0627\u06cc\u0645\u067e\u0648\u0631\u06cc\u0627\u060c \u06a9\u0646\u0633\u0627\u0633"
@@ -362,7 +365,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116031,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Emporia",
     "wof:parent_id":404504585,

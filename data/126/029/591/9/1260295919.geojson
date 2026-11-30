@@ -28,14 +28,17 @@
     "lbl:bbox":"-81.62313,29.55358,-81.58313,29.59358",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1260295919 name=Horse Landing language=und privateuse=variant: \"A St. Johns River landing named differently from the holder; the listed namesake is in South Carolina.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Sutherlands Still"
-    ],
-    "name:und_x_variant":[
-        "Horse Landing"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -60,7 +63,7 @@
         }
     ],
     "wof:id":1260295919,
-    "wof:lastmodified":1566623756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sutherlands Still",
     "wof:parent_id":102085849,
     "wof:placetype":"locality",

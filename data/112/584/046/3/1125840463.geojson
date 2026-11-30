@@ -18,6 +18,12 @@
     "lbl:longitude":-91.31594,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125840463 name=Boudrequx Spur language=und privateuse=variant: \"Railroad spur named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,9 +66,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041a\u0435\u0440\u0456"
-    ],
-    "name:und_x_variant":[
-        "Boudrequx Spur"
     ],
     "name:vol_x_preferred":[
         "Carey"
@@ -118,7 +121,7 @@
         }
     ],
     "wof:id":1125840463,
-    "wof:lastmodified":1566639178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Carey",
     "wof:parent_id":102086695,
     "wof:placetype":"locality",

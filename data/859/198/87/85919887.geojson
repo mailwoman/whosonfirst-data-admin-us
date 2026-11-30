@@ -18,6 +18,12 @@
     "lbl:longitude":-90.94602,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85919887 name=ARG language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":36.089125,
     "mps:longitude":-90.94602,
     "mz:hierarchy_label":1,
@@ -54,7 +60,6 @@
         "Walnut Ridge"
     ],
     "name:eng_x_variant":[
-        "ARG",
         "Walnut Rdg"
     ],
     "name:eus_x_preferred":[
@@ -216,7 +221,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116074,
+    "wof:lastmodified":1796066469,
     "wof:name":"Walnut Ridge",
     "wof:parent_id":102082525,
     "wof:placetype":"locality",

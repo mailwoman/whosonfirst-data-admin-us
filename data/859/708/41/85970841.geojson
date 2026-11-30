@@ -18,6 +18,12 @@
     "lbl:longitude":-93.300245,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85970841 name=Wyreka language=und privateuse=variant: \"Wyreka is its own GeoNames locality 3.7 km away in the same township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":40.549567,
     "mps:longitude":-93.300245,
     "mz:hierarchy_label":1,
@@ -85,9 +91,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041f\u0430\u0443\u0435\u0440\u0441\u0432\u0456\u043b\u043b"
-    ],
-    "name:und_x_variant":[
-        "Wyreka"
     ],
     "name:vol_x_preferred":[
         "Powersville"
@@ -176,7 +179,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Powersville",
     "wof:parent_id":404517775,
     "wof:placetype":"locality",

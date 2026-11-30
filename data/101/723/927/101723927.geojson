@@ -14,6 +14,12 @@
     "lbl:longitude":-98.221376,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101723927 name=SEP language=eng privateuse=variant: \"SEP is the airport code for Stephenville, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.216295,
     "mps:longitude":-98.221376,
     "mz:hierarchy_label":1,
@@ -51,9 +57,6 @@
     ],
     "name:eng_x_preferred":[
         "Stephenville"
-    ],
-    "name:eng_x_variant":[
-        "SEP"
     ],
     "name:epo_x_preferred":[
         "Stephenville"
@@ -230,7 +233,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116304,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stephenville",
     "wof:parent_id":102085001,
     "wof:placetype":"locality",

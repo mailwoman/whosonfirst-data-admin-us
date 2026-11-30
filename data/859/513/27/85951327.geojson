@@ -14,6 +14,16 @@
     "lbl:longitude":-83.929559,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85951327 name=Howell Township language=eng privateuse=variant: \"Holder is a city with its own localadmin; the same-named township is a separate adjacent municipality that excludes the city, with no locality record of its own.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85951327 name=Howell Twp language=eng privateuse=variant: \"Holder is a city with its own localadmin; the same-named township is a separate adjacent municipality that excludes the city, with no locality record of its own.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.611523,
     "mps:longitude":-83.929559,
     "mz:hierarchy_label":1,
@@ -51,10 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Howell"
-    ],
-    "name:eng_x_variant":[
-        "Howell Township",
-        "Howell Twp"
     ],
     "name:eus_x_preferred":[
         "Howell"
@@ -220,7 +226,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116198,
+    "wof:lastmodified":1796066469,
     "wof:name":"Howell",
     "wof:parent_id":404507299,
     "wof:placetype":"locality",

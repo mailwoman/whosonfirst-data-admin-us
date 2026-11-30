@@ -29,15 +29,23 @@
     "lbl:bbox":"-84.78023,39.76783,-84.74023,39.80783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276134727 name=Florence Station language=und privateuse=variant: \"Holder also carries the bare name Florence; the only namesake record is in New Jersey 851 km away, so this is Campbellstown's own station-era name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Campbellstown"
     ],
-    "name:und_x_variant":[
-        "Florence",
+    "name:und_x_historical":[
         "Florence Station"
+    ],
+    "name:und_x_variant":[
+        "Florence"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -65,7 +73,7 @@
         }
     ],
     "wof:id":1276134727,
-    "wof:lastmodified":1613714229,
+    "wof:lastmodified":1796066469,
     "wof:name":"Campbellstown",
     "wof:parent_id":404525815,
     "wof:placetype":"locality",

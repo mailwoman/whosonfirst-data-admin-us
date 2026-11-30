@@ -16,6 +16,12 @@
     "lbl:longitude":-78.152627,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101719673 name=Roulette Twp language=eng privateuse=variant: \"Township that contains the holder and shares its name; no second settlement, so the township name is the holder's own.\"",
+            "property":"name:eng_x_historical"
+        }
+    ],
     "mps:latitude":41.77392,
     "mps:longitude":-78.152627,
     "mz:hierarchy_label":1,
@@ -54,11 +60,11 @@
     "name:ell_x_preferred":[
         "\u03a1\u03bf\u03c5\u03bb\u03ad\u03c4\u03b1"
     ],
+    "name:eng_x_historical":[
+        "Roulette Twp"
+    ],
     "name:eng_x_preferred":[
         "Roulette"
-    ],
-    "name:eng_x_variant":[
-        "Roulette Twp"
     ],
     "name:epo_x_preferred":[
         "Ruleto"
@@ -256,7 +262,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116330,
+    "wof:lastmodified":1796066469,
     "wof:name":"Roulette",
     "wof:parent_id":404488149,
     "wof:placetype":"locality",

@@ -16,6 +16,16 @@
     "lbl:longitude":-89.396584,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101732721 name=MSN language=eng privateuse=variant: \"Three-letter airport code, never the settlement name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101732721 name=Madison, Town of language=eng privateuse=variant: \"The Town of Madison was a separate municipality from the City of Madison and has its own records (localadmin 404493261, locality 1729458597) at 43.0457,-89.3797, so this row is another place's name in inverted index form.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":43.081817,
     "mps:longitude":-89.396584,
     "mz:hierarchy_label":1,
@@ -104,10 +114,6 @@
     ],
     "name:eng_x_preferred":[
         "Madison"
-    ],
-    "name:eng_x_variant":[
-        "MSN",
-        "Madison, Town of"
     ],
     "name:epo_x_preferred":[
         "Madison"
@@ -593,7 +599,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116323,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Madison",
     "wof:parent_id":404491669,

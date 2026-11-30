@@ -28,6 +28,12 @@
     "lbl:bbox":"-85.20828,33.51261,-85.16828,33.55261",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343869265 name=High School language=und privateuse=variant: \"Fragment of the school name the community is named for, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,8 +41,7 @@
         "Farmers High"
     ],
     "name:und_x_variant":[
-        "Farmers Hill",
-        "High School"
+        "Farmers Hill"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -61,7 +66,7 @@
         }
     ],
     "wof:id":1343869265,
-    "wof:lastmodified":1566611230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Farmers High",
     "wof:parent_id":102081719,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-81.769733,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85932821 name=EYW language=eng privateuse=variant: \"IATA or FAA code of the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":24.560722,
     "mps:longitude":-81.769733,
     "mz:hierarchy_label":1,
@@ -90,7 +96,6 @@
         "Key West"
     ],
     "name:eng_x_variant":[
-        "EYW",
         "Keywest",
         "Ky Wst"
     ],
@@ -453,7 +458,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116207,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Key West",
     "wof:parent_id":102084751,

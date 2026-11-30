@@ -28,6 +28,12 @@
     "lbl:bbox":"-81.42511,31.77549,-81.38511,31.81549",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1326749875 name=Dorchester Station language=und privateuse=variant: \"Station/siding form of the holder's own name; the community's earlier railroad name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -91,9 +97,11 @@
     "name:ukr_x_preferred":[
         "\u0414\u043e\u0440\u0447\u0435\u0441\u0442\u0435\u0440"
     ],
-    "name:und_x_variant":[
-        "Arcadia",
+    "name:und_x_historical":[
         "Dorchester Station"
+    ],
+    "name:und_x_variant":[
+        "Arcadia"
     ],
     "name:vol_x_preferred":[
         "Dorchester"
@@ -121,7 +129,7 @@
         }
     ],
     "wof:id":1326749875,
-    "wof:lastmodified":1566607490,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dorchester",
     "wof:parent_id":102082901,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-117.59492,47.09489,-117.55492,47.13489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276789091 name=Juno Station language=und privateuse=variant: \"Holder's own name with a rail or trade suffix (Station); the community's earlier name form.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -145,7 +151,7 @@
     "name:ukr_x_preferred":[
         "\u042e\u043d\u043e\u043d\u0430"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Juno Station"
     ],
     "src:geom":"geonames",
@@ -171,7 +177,7 @@
         }
     ],
     "wof:id":1276789091,
-    "wof:lastmodified":1566621459,
+    "wof:lastmodified":1796066469,
     "wof:name":"Juno",
     "wof:parent_id":102085369,
     "wof:placetype":"locality",

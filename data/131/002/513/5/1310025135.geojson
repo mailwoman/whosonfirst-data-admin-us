@@ -28,6 +28,12 @@
     "lbl:bbox":"-80.2823,33.79211,-80.2423,33.83211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310025135 name=Brogden Siding language=und privateuse=variant: \"Siding form of the holder name in a variant spelling.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,9 +43,11 @@
     "name:rus_x_preferred":[
         "\u0411\u0440\u043e\u0433\u0434\u043e\u043d"
     ],
-    "name:und_x_variant":[
-        "Brogden",
+    "name:und_x_historical":[
         "Brogden Siding"
+    ],
+    "name:und_x_variant":[
+        "Brogden"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +72,7 @@
         }
     ],
     "wof:id":1310025135,
-    "wof:lastmodified":1566624959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brogdon",
     "wof:parent_id":102085745,
     "wof:placetype":"locality",

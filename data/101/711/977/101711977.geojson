@@ -14,6 +14,12 @@
     "lbl:longitude":-84.359435,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101711977 name=DFI language=eng privateuse=variant: \"IATA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.279705,
     "mps:longitude":-84.359435,
     "mz:hierarchy_label":1,
@@ -57,9 +63,6 @@
     ],
     "name:eng_x_preferred":[
         "Defiance"
-    ],
-    "name:eng_x_variant":[
-        "DFI"
     ],
     "name:eus_x_preferred":[
         "Defiance"
@@ -249,7 +252,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116358,
+    "wof:lastmodified":1796066469,
     "wof:name":"Defiance",
     "wof:parent_id":404524351,
     "wof:placetype":"locality",

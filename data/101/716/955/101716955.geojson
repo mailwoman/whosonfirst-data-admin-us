@@ -16,6 +16,37 @@
     "lbl:longitude":-75.875995,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 5219488: \"Wilkes-Barre\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/5219488"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101716955 name=AVP language=eng privateuse=variant: \"IATA airport code for the airport serving the holder.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101716955 name=Barr Township language=eng privateuse=variant: \"Truncated postal form of Wilkes-Barre Township, localadmin 404487085, a separate municipality from the city.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101716955 name=Wilkes Barre Township language=eng privateuse=variant: \"Names the civil township, localadmin 404487085, a separate Pennsylvania municipality; the holder sits under its own same-named localadmin, not inside the township.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101716955 name=Wilkes Barre Twp language=eng privateuse=variant: \"Names the civil township, localadmin 404487085, a separate Pennsylvania municipality; the holder sits under its own same-named localadmin, not inside the township.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101716955 name=Wilkes-Barre Twp language=eng privateuse=variant: \"Names the civil township, localadmin 404487085, a separate Pennsylvania municipality; the holder sits under its own same-named localadmin, not inside the township.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101716955 name=Wlks Barr Twp language=eng privateuse=variant: \"Names the civil township, localadmin 404487085, a separate Pennsylvania municipality; the holder sits under its own same-named localadmin, not inside the township.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.243069,
     "mps:longitude":-75.875995,
     "mz:hierarchy_label":1,
@@ -82,13 +113,7 @@
         "Wilkes-Barre"
     ],
     "name:eng_x_variant":[
-        "AVP",
-        "Wilkes Barre",
-        "Wilkes Barre Township",
-        "Wilkes Barre Twp",
-        "Wilkes-Barre Twp",
-        "Wlks Barr Twp",
-        "Barr Township"
+        "Wilkes Barre"
     ],
     "name:epo_x_preferred":[
         "Wilkes-Barre"
@@ -420,7 +445,7 @@
     "wof:concordances":{
         "fct:id":"08ce87ea-8f76-11e1-848f-cfd5bf3ef515",
         "fips:code":"4285152",
-        "gn:id":5179116,
+        "gn:id":5219488,
         "gp:id":28744770,
         "loc:id":"n79063066",
         "qs_pg:id":274619,
@@ -452,7 +477,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116360,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Wilkes-Barre",
     "wof:parent_id":404487083,

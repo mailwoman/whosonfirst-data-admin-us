@@ -18,6 +18,12 @@
     "lbl:longitude":-120.01905,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125903165 name=Madera Station language=und privateuse=variant: \"The Santa Fe and later Amtrak station for Madera, sited at Storey; a station named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -30,9 +36,6 @@
     ],
     "name:tur_x_preferred":[
         "Storey"
-    ],
-    "name:und_x_variant":[
-        "Madera Station"
     ],
     "name:zho_x_preferred":[
         "\u65af\u6258\u91cc"
@@ -89,7 +92,7 @@
         }
     ],
     "wof:id":1125903165,
-    "wof:lastmodified":1690891987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Storey",
     "wof:parent_id":102082891,
     "wof:placetype":"locality",

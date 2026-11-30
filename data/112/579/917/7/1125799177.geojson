@@ -18,6 +18,12 @@
     "lbl:longitude":-119.3878,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125799177 name=Hanford Works language=und privateuse=variant: \"Hanford Works is the nuclear production site, not the name of the depopulated town.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -76,9 +82,6 @@
     "name:ukr_x_variant":[
         "\u0413\u0435\u043d\u0444\u043e\u0440\u0434"
     ],
-    "name:und_x_variant":[
-        "Hanford Works"
-    ],
     "name:zho_x_preferred":[
         "\u6c49\u798f\u5fb7"
     ],
@@ -132,7 +135,7 @@
         }
     ],
     "wof:id":1125799177,
-    "wof:lastmodified":1690892799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hanford",
     "wof:parent_id":102085367,
     "wof:placetype":"locality",

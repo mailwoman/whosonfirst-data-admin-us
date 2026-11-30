@@ -16,6 +16,12 @@
     "lbl:longitude":-104.026646,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101723825 name=MRF language=eng privateuse=variant: \"MRF is the airport code for Marfa, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":30.311352,
     "mps:longitude":-104.026646,
     "mz:hierarchy_label":1,
@@ -62,9 +68,6 @@
     ],
     "name:eng_x_preferred":[
         "Marfa"
-    ],
-    "name:eng_x_variant":[
-        "MRF"
     ],
     "name:eus_x_preferred":[
         "Marfa"
@@ -234,7 +237,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116303,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marfa",
     "wof:parent_id":102083189,
     "wof:placetype":"locality",

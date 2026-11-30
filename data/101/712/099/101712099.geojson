@@ -14,6 +14,12 @@
     "lbl:longitude":-84.777061,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101712099 name=Recovery language=und privateuse=variant: \"Short form of the holder's name, the name of the plat merged into Fort Recovery; namesake is a township record.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":40.413153,
     "mps:longitude":-84.777061,
     "mz:hierarchy_label":1,
@@ -89,7 +95,7 @@
     "name:ukr_x_preferred":[
         "\u0424\u043e\u0440\u0442-\u0420\u0456\u043a\u0430\u0432\u0435\u0440\u0456"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Recovery"
     ],
     "name:vie_x_preferred":[
@@ -181,7 +187,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fort Recovery",
     "wof:parent_id":404524047,
     "wof:placetype":"locality",

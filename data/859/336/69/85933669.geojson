@@ -18,6 +18,12 @@
     "lbl:longitude":-80.210268,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85933669 name=Little Havana language=eng privateuse=colloquial: \"Little Havana is a neighbourhood inside Miami, not a name of the city.\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":25.766368,
     "mps:longitude":-80.210268,
     "mz:hierarchy_label":1,
@@ -150,8 +156,7 @@
         "Capital of Latin America",
         "The Magic City",
         "The Gateway to the Americas",
-        "Little Cuba",
-        "Little Havana"
+        "Little Cuba"
     ],
     "name:eng_x_preferred":[
         "Miami"
@@ -747,7 +752,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115924,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Miami",
     "wof:parent_id":102085771,

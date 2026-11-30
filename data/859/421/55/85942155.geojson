@@ -18,6 +18,12 @@
     "lbl:longitude":-85.026081,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85942155 name=Cedarville language=und privateuse=variant: \"1125774275 is Cedarville, one of the two communities merged into Leo-Cedarville in 1996.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.21875,
     "mps:longitude":-85.026081,
     "mz:hierarchy_label":1,
@@ -94,9 +100,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041b\u0435\u043e-\u0421\u0456\u0434\u0430\u0440\u0432\u0456\u043b\u043b"
-    ],
-    "name:und_x_variant":[
-        "Cedarville"
     ],
     "name:uzb_x_preferred":[
         "Leo-Cedarville"
@@ -183,7 +186,7 @@
         }
     ],
     "wof:id":85942155,
-    "wof:lastmodified":1722116116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leo-Cedarville",
     "wof:parent_id":404500119,
     "wof:placetype":"locality",

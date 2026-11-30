@@ -14,6 +14,12 @@
     "lbl:longitude":-74.157719,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85978207 name=Matthews Field language=und privateuse=variant: \"Mathewsfield was the early name of the settlement that became Washingtonville.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":41.428761,
     "mps:longitude":-74.157719,
     "mz:hierarchy_label":1,
@@ -73,7 +79,7 @@
     "name:ukr_x_preferred":[
         "\u0412\u0430\u0448\u0438\u043d\u0433\u0442\u043e\u043d\u0432\u0456\u043b\u043b"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Matthews Field"
     ],
     "name:vol_x_preferred":[
@@ -161,7 +167,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Washingtonville",
     "wof:parent_id":404522799,
     "wof:placetype":"locality",

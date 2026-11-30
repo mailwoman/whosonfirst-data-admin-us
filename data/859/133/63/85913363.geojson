@@ -14,6 +14,12 @@
     "lbl:longitude":-85.922256,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85913363 name=ALX language=eng privateuse=variant: \"Airport code.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.955941,
     "mps:longitude":-85.922256,
     "mz:hierarchy_label":1,
@@ -53,7 +59,6 @@
         "Alexander City"
     ],
     "name:eng_x_variant":[
-        "ALX",
         "Alex City",
         "Alex Cty",
         "Alexander Cty"
@@ -212,7 +217,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115947,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alexander City",
     "wof:parent_id":102085567,
     "wof:placetype":"locality",

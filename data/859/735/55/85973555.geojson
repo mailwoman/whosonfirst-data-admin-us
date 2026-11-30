@@ -20,6 +20,17 @@
     "lbl:longitude":-96.669266,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 5072006: \"Lincoln\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/5072006"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85973555 name=LNK language=eng privateuse=variant: \"IATA airport code, not a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.817753,
     "mps:longitude":-96.669266,
     "mz:hierarchy_label":1,
@@ -121,9 +132,6 @@
     ],
     "name:eng_x_preferred":[
         "Lincoln"
-    ],
-    "name:eng_x_variant":[
-        "LNK"
     ],
     "name:epo_x_preferred":[
         "Lincoln"
@@ -587,7 +595,7 @@
     "wof:concordances":{
         "fct:id":"08c6b3da-8f76-11e1-848f-cfd5bf3ef515",
         "fips:code":"3128000",
-        "gn:id":4274450,
+        "gn:id":5072006,
         "gp:id":2439482,
         "loc:id":"n80043499",
         "qs_pg:id":152675,
@@ -620,7 +628,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116098,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Lincoln",
     "wof:parent_id":404521111,

@@ -16,6 +16,12 @@
     "lbl:longitude":-112.756391,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101728205 name=DPG language=eng privateuse=variant: \"IATA/FAA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.229475,
     "mps:longitude":-112.756391,
     "mz:hierarchy_label":1,
@@ -38,9 +44,6 @@
     ],
     "name:eng_x_preferred":[
         "Dugway"
-    ],
-    "name:eng_x_variant":[
-        "DPG"
     ],
     "name:eus_x_preferred":[
         "Dugway"
@@ -156,7 +159,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dugway",
     "wof:parent_id":102086945,
     "wof:placetype":"locality",

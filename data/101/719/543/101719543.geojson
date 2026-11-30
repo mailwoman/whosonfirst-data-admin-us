@@ -16,6 +16,20 @@
     "lbl:longitude":-75.238819,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101719543 name=Montgomery language=eng privateuse=variant: \"Nearest is the Montgomery Township stand-in (id 1729..., no concordance) for the township that contains Montgomeryville.\"",
+            "property":"name:eng_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101719543 name=Montgomery Township language=eng privateuse=variant: \"Montgomery Township contains Montgomeryville and is its parent localadmin; no second settlement.\"",
+            "property":"name:eng_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101719543 name=Montgomery Twp language=eng privateuse=variant: \"Montgomery Township contains Montgomeryville and is its parent localadmin; no second settlement.\"",
+            "property":"name:eng_x_historical"
+        }
+    ],
     "mps:latitude":40.254773,
     "mps:longitude":-75.238819,
     "mz:hierarchy_label":1,
@@ -33,13 +47,15 @@
     "name:deu_x_preferred":[
         "Montgomeryville"
     ],
+    "name:eng_x_historical":[
+        "Montgomery",
+        "Montgomery Township",
+        "Montgomery Twp"
+    ],
     "name:eng_x_preferred":[
         "Montgomeryville"
     ],
     "name:eng_x_variant":[
-        "Montgomery",
-        "Montgomery Township",
-        "Montgomery Twp",
         "Montgomeryvle"
     ],
     "name:fas_x_preferred":[
@@ -188,7 +204,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116332,
+    "wof:lastmodified":1796066469,
     "wof:name":"Montgomeryville",
     "wof:parent_id":404485581,
     "wof:placetype":"locality",

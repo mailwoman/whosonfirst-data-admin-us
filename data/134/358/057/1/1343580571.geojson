@@ -29,6 +29,12 @@
     "lbl:bbox":"-83.30492,41.17672,-83.26492,41.21672",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343580571 name=Angus Station language=und privateuse=variant: \"Holder's own name with Station.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -98,7 +104,7 @@
     "name:ukr_x_preferred":[
         "\u0410\u043d\u0433\u0443\u0441"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Angus Station"
     ],
     "name:vie_x_preferred":[
@@ -129,7 +135,7 @@
         }
     ],
     "wof:id":1343580571,
-    "wof:lastmodified":1636497866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Angus",
     "wof:parent_id":404524247,
     "wof:placetype":"locality",

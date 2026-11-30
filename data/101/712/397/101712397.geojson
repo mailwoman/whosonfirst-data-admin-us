@@ -16,6 +16,12 @@
     "lbl:longitude":-83.170045,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101712397 name=Darby language=und privateuse=variant: \"Harrisburg's post office was Darby Cross Roads before the 1836 plat; the namesake is the Pickaway County Darby Township record, not a settlement.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":39.81044,
     "mps:longitude":-83.170045,
     "mz:hierarchy_label":1,
@@ -90,7 +96,7 @@
     "name:ukr_x_preferred":[
         "\u0413\u0430\u0440\u0440\u0456\u0441\u0431\u0443\u0440\u0433"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Darby"
     ],
     "name:urd_x_preferred":[
@@ -185,7 +191,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harrisburg",
     "wof:parent_id":404524643,
     "wof:placetype":"locality",

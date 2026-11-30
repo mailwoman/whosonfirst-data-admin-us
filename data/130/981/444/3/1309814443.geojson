@@ -29,15 +29,23 @@
     "lbl:bbox":"-74.15291,43.12452,-74.11291,43.16452",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1309814443 name=Northampton language=und privateuse=variant: \"Nearest is the no-concordance Town of Northampton record; Fish House was also known as Northampton.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Fish House"
     ],
-    "name:und_x_variant":[
-        "Fishhouse",
+    "name:und_x_historical":[
         "Northampton"
+    ],
+    "name:und_x_variant":[
+        "Fishhouse"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +72,7 @@
         }
     ],
     "wof:id":1309814443,
-    "wof:lastmodified":1613724965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fish House",
     "wof:parent_id":404522443,
     "wof:placetype":"locality",

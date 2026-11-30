@@ -29,6 +29,16 @@
     "lbl:bbox":"-81.75541,40.93255,-81.71541,40.97255",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343474637 name=Doylestown Station language=und privateuse=variant: \"Station named for the separate village of Doylestown.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1343474637 name=Easton Station language=und privateuse=variant: \"Holder's own name with Station; the namesake locality is in Maine, 1276 km away.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -92,11 +102,12 @@
     "name:ukr_x_preferred":[
         "\u0406\u0441\u0442\u043e\u043d"
     ],
+    "name:und_x_historical":[
+        "Easton Station"
+    ],
     "name:und_x_variant":[
         "Slankerville",
-        "Slangerville",
-        "Doylestown Station",
-        "Easton Station"
+        "Slangerville"
     ],
     "name:vol_x_preferred":[
         "Easton"
@@ -126,7 +137,7 @@
         }
     ],
     "wof:id":1343474637,
-    "wof:lastmodified":1613706807,
+    "wof:lastmodified":1796066469,
     "wof:name":"Easton",
     "wof:parent_id":404526497,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-100.445404,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85982221 name=Oak Creek language=und privateuse=variant: \"Bottineau was founded as Oak Creek; namesake is a township record 16.7 km off.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":48.825889,
     "mps:longitude":-100.445404,
     "mz:hierarchy_label":1,
@@ -146,7 +152,7 @@
     "name:ukr_x_preferred":[
         "\u0411\u043e\u0442\u0442\u0456\u043d\u043e"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Oak Creek"
     ],
     "name:urd_x_preferred":[
@@ -250,7 +256,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bottineau",
     "wof:parent_id":404480411,
     "wof:placetype":"locality",

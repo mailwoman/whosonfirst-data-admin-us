@@ -16,6 +16,12 @@
     "lbl:longitude":-81.507859,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101731657 name=Bigfour language=und privateuse=variant: \"Big Four is a separate coal community beside Kimball in McDowell County; no gazetteer record nearby to check.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":37.426762,
     "mps:longitude":-81.507859,
     "mz:hierarchy_label":1,
@@ -99,9 +105,6 @@
     "name:ukr_x_preferred":[
         "\u041a\u0456\u043c\u0431\u043e\u043b\u043b"
     ],
-    "name:und_x_variant":[
-        "Bigfour"
-    ],
     "name:vol_x_preferred":[
         "Kimball"
     ],
@@ -165,7 +168,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116240,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kimball",
     "wof:parent_id":102083405,
     "wof:placetype":"locality",

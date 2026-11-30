@@ -18,6 +18,12 @@
     "lbl:longitude":-87.900893,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85940869 name=Maine language=und privateuse=variant: \"Nearest namesake is the no-concordance record of Maine Township, which contains the holder; the variant is the holder's own earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":42.032843,
     "mps:longitude":-87.900893,
     "mz:hierarchy_label":1,
@@ -164,7 +170,7 @@
     "name:ukr_x_preferred":[
         "\u0414\u0435\u0441-\u041f\u043b\u0435\u0439\u043d\u0441"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Maine"
     ],
     "name:urd_x_preferred":[
@@ -271,7 +277,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Des Plaines",
     "wof:parent_id":404497631,
     "wof:placetype":"locality",

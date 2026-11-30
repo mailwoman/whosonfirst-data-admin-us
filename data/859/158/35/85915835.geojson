@@ -18,6 +18,12 @@
     "lbl:longitude":-158.741567,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915835 name=KAL language=eng privateuse=variant: \"Three-letter airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":64.325413,
     "mps:longitude":-158.741567,
     "mz:hierarchy_label":1,
@@ -61,9 +67,6 @@
     ],
     "name:eng_x_preferred":[
         "Kaltag"
-    ],
-    "name:eng_x_variant":[
-        "KAL"
     ],
     "name:eus_x_preferred":[
         "Kaltag"
@@ -339,7 +342,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115953,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaltag",
     "wof:parent_id":102081905,
     "wof:placetype":"locality",

@@ -18,6 +18,16 @@
     "lbl:longitude":-92.355844,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85921265 name=LIT language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85921265 name=Poca Roca language=spa privateuse=variant: \"Machine translation of the English words; the Spanish name of the city is Little Rock.\"",
+            "property":"name:spa_x_variant"
+        }
+    ],
     "mps:latitude":34.713561,
     "mps:longitude":-92.355844,
     "mz:hierarchy_label":1,
@@ -123,7 +133,6 @@
         "Little Rock"
     ],
     "name:eng_x_variant":[
-        "LIT",
         "Littlerock"
     ],
     "name:epo_x_preferred":[
@@ -378,9 +387,6 @@
     "name:spa_x_preferred":[
         "Little Rock"
     ],
-    "name:spa_x_variant":[
-        "Poca Roca"
-    ],
     "name:sqi_x_preferred":[
         "Little Rock"
     ],
@@ -625,7 +631,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116121,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Little Rock",
     "wof:parent_id":102082497,

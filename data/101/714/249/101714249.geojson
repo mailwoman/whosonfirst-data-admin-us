@@ -16,6 +16,12 @@
     "lbl:longitude":-97.439283,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101714249 name=GOK language=eng privateuse=variant: \"Airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":35.812653,
     "mps:longitude":-97.439283,
     "mz:hierarchy_label":1,
@@ -56,9 +62,6 @@
     ],
     "name:eng_x_preferred":[
         "Guthrie"
-    ],
-    "name:eng_x_variant":[
-        "GOK"
     ],
     "name:eus_x_preferred":[
         "Guthrie"
@@ -237,7 +240,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guthrie",
     "wof:parent_id":102083945,
     "wof:placetype":"locality",

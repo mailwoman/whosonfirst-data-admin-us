@@ -16,6 +16,12 @@
     "lbl:longitude":-72.302079,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101728477 name=Olcott Falls language=und privateuse=variant: \"Olcott Falls is the former name of Wilder in Hartford town, a different village from Norwich.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":43.719052,
     "mps:longitude":-72.302079,
     "mz:hierarchy_label":1,
@@ -110,9 +116,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041d\u043e\u0440\u0432\u0456\u0447"
-    ],
-    "name:und_x_variant":[
-        "Olcott Falls"
     ],
     "name:urd_x_preferred":[
         "\u0646\u0627\u0631\u0648\u06cc\u0686\u060c \u0648\u0631\u0645\u0648\u0646\u0679"
@@ -209,7 +212,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norwich",
     "wof:parent_id":404527367,
     "wof:placetype":"locality",

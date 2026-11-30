@@ -18,15 +18,18 @@
     "lbl:longitude":-81.33705,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1126020659 name=Trap Hill language=und privateuse=variant: \"Trap Hill has its own GeoNames record in Raleigh County 0.7 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "Glen Daniel"
-    ],
-    "name:und_x_variant":[
-        "Trap Hill"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -77,7 +80,7 @@
         }
     ],
     "wof:id":1126020659,
-    "wof:lastmodified":1566634944,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glen Daniel",
     "wof:parent_id":102083349,
     "wof:placetype":"locality",

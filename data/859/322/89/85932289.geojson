@@ -18,6 +18,16 @@
     "lbl:longitude":-80.130316,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85932289 name=Hillsboro Bch language=eng privateuse=variant: \"Abbreviation of Hillsboro Beach, a separate incorporated town (record 85932385).\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85932289 name=Hillsboro Beach language=eng privateuse=variant: \"Hillsboro Beach is a separate incorporated town 6.8 km away.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":26.243162,
     "mps:longitude":-80.130316,
     "mz:hierarchy_label":1,
@@ -69,8 +79,6 @@
         "Pompano Beach"
     ],
     "name:eng_x_variant":[
-        "Hillsboro Bch",
-        "Hillsboro Beach",
         "Pompano Bch",
         "Pompanobeach"
     ],
@@ -298,7 +306,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pompano Beach",
     "wof:parent_id":102084727,
     "wof:placetype":"locality",

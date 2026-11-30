@@ -31,6 +31,12 @@
     "lbl:longitude":-71.962053,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85931297 name=Woodstock language=eng privateuse=variant: \"Nearest record is the Woodstock town centroid; the name came with the town concordance, and the village called Woodstock (Woodstock Hill) is a separate settlement north of South Woodstock.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.928014,
     "mps:longitude":-71.962053,
     "mz:hierarchy_label":1,
@@ -58,8 +64,7 @@
         "South Woodstock"
     ],
     "name:eng_x_variant":[
-        "S Woodstock",
-        "Woodstock"
+        "S Woodstock"
     ],
     "name:eus_x_preferred":[
         "South Woodstock"
@@ -218,7 +223,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116397,
+    "wof:lastmodified":1796066469,
     "wof:name":"South Woodstock",
     "wof:parent_id":404495735,
     "wof:placetype":"locality",

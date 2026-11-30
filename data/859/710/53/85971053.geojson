@@ -14,6 +14,12 @@
     "lbl:longitude":-90.630061,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85971053 name=Wilsonville language=und privateuse=variant: \"Wilsonville is its own GeoNames locality 0.8 km from Ironton.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":37.596544,
     "mps:longitude":-90.630061,
     "mz:hierarchy_label":1,
@@ -121,9 +127,6 @@
     "name:ukr_x_preferred":[
         "\u0410\u0439\u0440\u043e\u043d\u0442\u043e\u043d"
     ],
-    "name:und_x_variant":[
-        "Wilsonville"
-    ],
     "name:uzb_x_preferred":[
         "Ironton"
     ],
@@ -220,7 +223,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ironton",
     "wof:parent_id":404517991,
     "wof:placetype":"locality",

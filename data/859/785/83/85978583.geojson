@@ -18,6 +18,12 @@
     "lbl:longitude":-76.126708,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85978583 name=Richland language=und privateuse=variant: \"Richland is a separate hamlet 6.4 km east with GeoNames and Wikidata ids.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":43.565616,
     "mps:longitude":-76.126708,
     "mz:hierarchy_label":1,
@@ -100,9 +106,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041f\u0443\u043b\u0430\u0441\u043a\u0456"
-    ],
-    "name:und_x_variant":[
-        "Richland"
     ],
     "name:vol_x_preferred":[
         "Pulaski"
@@ -190,7 +193,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulaski",
     "wof:parent_id":404522871,
     "wof:placetype":"locality",

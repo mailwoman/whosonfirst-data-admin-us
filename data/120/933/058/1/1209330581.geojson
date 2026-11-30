@@ -29,6 +29,12 @@
     "lbl:bbox":"-88.59201,39.69753,-88.55201,39.73753",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209330581 name=Williamsburg Station language=und privateuse=variant: \"'Williamsburg Station' form of the holder's own name, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -95,9 +101,11 @@
     "name:swe_x_preferred":[
         "Williamsburg"
     ],
-    "name:und_x_variant":[
-        "Williamsburgh",
+    "name:und_x_historical":[
         "Williamsburg Station"
+    ],
+    "name:und_x_variant":[
+        "Williamsburgh"
     ],
     "name:urd_x_preferred":[
         "\u0648\u06cc\u0644\u0645\u0632\u0628\u0631\u06af"
@@ -133,7 +141,7 @@
         }
     ],
     "wof:id":1209330581,
-    "wof:lastmodified":1613717943,
+    "wof:lastmodified":1796066469,
     "wof:name":"Williamsburg",
     "wof:parent_id":404499531,
     "wof:placetype":"locality",

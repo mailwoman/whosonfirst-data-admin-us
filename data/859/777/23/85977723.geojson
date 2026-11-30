@@ -18,6 +18,12 @@
     "lbl:longitude":-73.729445,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85977723 name=Long Beach language=und privateuse=variant: \"Long Beach is a separate city 5.5 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":40.58681,
     "mps:longitude":-73.729445,
     "mz:hierarchy_label":1,
@@ -94,9 +100,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0410\u0442\u043b\u0430\u043d\u0442\u0438\u043a-\u0411\u0456\u0447"
-    ],
-    "name:und_x_variant":[
-        "Long Beach"
     ],
     "name:vol_x_preferred":[
         "Atlantic Beach"
@@ -187,7 +190,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Atlantic Beach",
     "wof:parent_id":404521473,
     "wof:placetype":"locality",

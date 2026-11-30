@@ -18,6 +18,12 @@
     "lbl:longitude":-71.33071,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85950673 name=Seekonk language=eng privateuse=variant: \"Names the containing town, whose centre is 7.7 km south of North Seekonk; the namesake is a township record with no concordance.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.888527,
     "mps:longitude":-71.33071,
     "mz:hierarchy_label":1,
@@ -40,9 +46,6 @@
     ],
     "name:eng_x_preferred":[
         "North Seekonk"
-    ],
-    "name:eng_x_variant":[
-        "Seekonk"
     ],
     "name:fas_x_preferred":[
         "\u0633\u06cc\u06a9\u0627\u0646\u06a9\u060c \u0645\u0627\u0633\u0627\u0686\u0648\u0633\u062a"
@@ -162,7 +165,7 @@
         }
     ],
     "wof:id":85950673,
-    "wof:lastmodified":1722116081,
+    "wof:lastmodified":1796066469,
     "wof:name":"North Seekonk",
     "wof:parent_id":404476141,
     "wof:placetype":"locality",

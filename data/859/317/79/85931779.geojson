@@ -17,6 +17,13 @@
     "lbl:longitude":-77.01712,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 4140963: \"D.C.\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/4140963"
+        }
+    ],
     "mps:latitude":38.912167,
     "mps:longitude":-77.014681,
     "mz:categories":[],
@@ -769,7 +776,8 @@
         "\u0412\u0430\u0448\u0438\u043d\u0433\u0442\u043e\u043d"
     ],
     "name:und_x_variant":[
-        "Ranatakari\u00e1hshne"
+        "Ranatakari\u00e1hshne",
+        "D.C."
     ],
     "name:urd_x_preferred":[
         "\u0648\u0627\u0634\u0646\u06af\u0679\u0646 \u0688\u06cc \u0633\u06cc"
@@ -992,7 +1000,7 @@
         }
     ],
     "wof:id":85931779,
-    "wof:lastmodified":1722116208,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Washington",
     "wof:parent_id":1377370667,

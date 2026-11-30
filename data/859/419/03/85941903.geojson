@@ -18,6 +18,12 @@
     "lbl:longitude":-86.909256,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85941903 name=New Durham language=und privateuse=variant: \"Nearest is the township record, but the village of New Durham is the separate locality Pinhook (1360301555, gn:id), which also carries the name, 4.5 km from Westville.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.530098,
     "mps:longitude":-86.909256,
     "mz:hierarchy_label":1,
@@ -94,9 +100,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0412\u0435\u0441\u0442\u0432\u0456\u043b\u043b"
-    ],
-    "name:und_x_variant":[
-        "New Durham"
     ],
     "name:uzb_x_preferred":[
         "Westville"
@@ -183,7 +186,7 @@
         }
     ],
     "wof:id":85941903,
-    "wof:lastmodified":1722116113,
+    "wof:lastmodified":1796066469,
     "wof:name":"Westville",
     "wof:parent_id":404500441,
     "wof:placetype":"locality",

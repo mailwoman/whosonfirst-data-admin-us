@@ -28,14 +28,17 @@
     "lbl:bbox":"-80.91955,38.9337,-80.87955,38.9737",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226466727 name=Revel language=und privateuse=variant: \"Nearest is a separate locality Revel in Gilmer County with its own concordances, 1.7 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Kanawha Drive"
-    ],
-    "name:und_x_variant":[
-        "Revel"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -60,7 +63,7 @@
         }
     ],
     "wof:id":1226466727,
-    "wof:lastmodified":1566642651,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kanawha Drive",
     "wof:parent_id":102082643,
     "wof:placetype":"locality",

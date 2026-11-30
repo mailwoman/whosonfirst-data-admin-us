@@ -14,6 +14,12 @@
     "lbl:longitude":-90.497446,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85972241 name=Meramec language=und privateuse=variant: \"Valley Park was earlier Meramec / Meramec Station, from my own knowledge; the namesake is only the Meramec Township centroid record.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":38.552549,
     "mps:longitude":-90.497446,
     "mz:hierarchy_label":1,
@@ -118,7 +124,7 @@
     "name:ukr_x_preferred":[
         "\u0412\u0435\u043b\u043b\u0456-\u041f\u0430\u0440\u043a"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Meramec"
     ],
     "name:urd_x_preferred":[
@@ -217,7 +223,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116034,
+    "wof:lastmodified":1796066469,
     "wof:name":"Valley Park",
     "wof:parent_id":404517461,
     "wof:placetype":"locality",

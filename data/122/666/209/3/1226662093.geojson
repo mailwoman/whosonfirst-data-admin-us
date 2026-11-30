@@ -28,6 +28,12 @@
     "lbl:bbox":"-84.77911,37.43258,-84.73911,37.47258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226662093 name=Montgomery Fort language=und privateuse=variant: \"A pioneer fort near McKinney, not the settlement's name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,6 @@
     ],
     "name:und_x_variant":[
         "McKinneys Fort",
-        "Montgomery Fort",
         "McKinneys Station"
     ],
     "src:geom":"geonames",
@@ -63,7 +68,7 @@
         }
     ],
     "wof:id":1226662093,
-    "wof:lastmodified":1566642241,
+    "wof:lastmodified":1796066469,
     "wof:name":"McKinney",
     "wof:parent_id":102084433,
     "wof:placetype":"locality",

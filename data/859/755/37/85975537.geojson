@@ -18,6 +18,20 @@
     "lbl:longitude":-74.849847,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975537 name=Burlington Township language=eng privateuse=variant: \"Separate New Jersey township municipality beside the borough or city holder, not a name of the holder.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85975537 name=Burlington Twp language=eng privateuse=variant: \"Separate New Jersey township municipality beside the borough or city holder, not a name of the holder.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85975537 name=Burlngtn Twp language=eng privateuse=variant: \"Separate New Jersey township municipality beside the borough or city holder, not a name of the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.077342,
     "mps:longitude":-74.849847,
     "mz:hierarchy_label":1,
@@ -74,11 +88,8 @@
     "name:eng_x_variant":[
         "Burlington City",
         "Burlington Cty",
-        "Burlington Township",
-        "Burlington Twp",
         "Burlngtn City",
-        "Burlngtn Cty",
-        "Burlngtn Twp"
+        "Burlngtn Cty"
     ],
     "name:eus_x_preferred":[
         "Burlington"
@@ -270,7 +281,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burlington",
     "wof:parent_id":404477761,
     "wof:placetype":"locality",

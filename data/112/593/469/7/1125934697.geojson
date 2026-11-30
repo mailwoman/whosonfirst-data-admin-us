@@ -16,24 +16,29 @@
     "lbl:longitude":-121.922407,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125934697 name=Crescent Lake language=deu privateuse=preferred: \"Crescent Lake is the separate railroad community 2.8 km from the highway junction settlement\"",
+            "property":"name:deu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125934697 name=Crescent Lake language=eng privateuse=variant: \"Crescent Lake is the separate railroad community 2.8 km from the highway junction settlement\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125934697 name=Crescent Lake language=hat privateuse=preferred: \"Crescent Lake is the separate railroad community 2.8 km from the highway junction settlement\"",
+            "property":"name:hat_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
-    "name:deu_x_preferred":[
-        "Crescent Lake"
-    ],
     "name:eng_x_preferred":[
         "Crescent Lake Junction"
     ],
-    "name:eng_x_variant":[
-        "Crescent Lake"
-    ],
     "name:fra_x_preferred":[
         "Crescent Lake Junction"
-    ],
-    "name:hat_x_preferred":[
-        "Crescent Lake"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":null,
@@ -83,7 +88,7 @@
         }
     ],
     "wof:id":1125934697,
-    "wof:lastmodified":1690891028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Crescent Lake Junction",
     "wof:parent_id":102082231,
     "wof:placetype":"locality",

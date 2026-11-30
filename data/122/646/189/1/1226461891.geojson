@@ -29,6 +29,12 @@
     "lbl:bbox":"-77.83389,40.91478,-77.79389,40.95478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226461891 name=Snowshoe Intersection language=und privateuse=variant: \"Snow Shoe Intersection was the railroad and post office name of the community before Wingate.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,7 +71,7 @@
     "name:srp_x_preferred":[
         "\u0412\u0438\u043d\u0433\u0435\u0458\u0442"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Snowshoe Intersection"
     ],
     "name:vol_x_preferred":[
@@ -96,7 +102,7 @@
         }
     ],
     "wof:id":1226461891,
-    "wof:lastmodified":1613745818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wingate",
     "wof:parent_id":404485735,
     "wof:placetype":"locality",

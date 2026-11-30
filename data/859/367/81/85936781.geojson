@@ -18,6 +18,12 @@
     "lbl:longitude":-83.782874,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85936781 name=MGR language=eng privateuse=variant: \"IATA or FAA code of the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":31.178165,
     "mps:longitude":-83.782874,
     "mz:hierarchy_label":1,
@@ -55,9 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Moultrie"
-    ],
-    "name:eng_x_variant":[
-        "MGR"
     ],
     "name:eus_x_preferred":[
         "Moultrie"
@@ -214,7 +217,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moultrie",
     "wof:parent_id":102084501,
     "wof:placetype":"locality",

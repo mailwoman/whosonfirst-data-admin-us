@@ -28,6 +28,12 @@
     "lbl:bbox":"-98.81365,30.20465,-98.77365,30.24465",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293702423 name=Zodiac language=und privateuse=variant: \"Zodiac was the abandoned 1847 Mormon colony on the Pedernales near this site; the namesake record is in Missouri.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,9 +51,6 @@
     ],
     "name:pol_x_preferred":[
         "Rocky Hill"
-    ],
-    "name:und_x_variant":[
-        "Zodiac"
     ],
     "name:vol_x_preferred":[
         "Rocky Hill"
@@ -78,7 +81,7 @@
         }
     ],
     "wof:id":1293702423,
-    "wof:lastmodified":1566619759,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rocky Hill",
     "wof:parent_id":102081937,
     "wof:placetype":"locality",

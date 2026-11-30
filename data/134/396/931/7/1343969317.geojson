@@ -29,6 +29,12 @@
     "lbl:bbox":"-75.29157,39.94539,-75.25157,39.98539",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343969317 name=Upper Darby language=und privateuse=variant: \"Upper Darby 1125803019 is the separate, larger community 4.1 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -89,9 +95,6 @@
     "name:ukr_x_preferred":[
         "\u0413\u0430\u0439\u043b\u0435\u043d\u0434-\u041f\u0430\u0440\u043a"
     ],
-    "name:und_x_variant":[
-        "Upper Darby"
-    ],
     "name:vol_x_preferred":[
         "Highland Park"
     ],
@@ -120,7 +123,7 @@
         }
     ],
     "wof:id":1343969317,
-    "wof:lastmodified":1613705471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Highland Park",
     "wof:parent_id":404486697,
     "wof:placetype":"locality",

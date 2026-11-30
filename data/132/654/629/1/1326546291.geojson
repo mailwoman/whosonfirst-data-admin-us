@@ -29,6 +29,12 @@
     "lbl:bbox":"-84.06993,39.26478,-84.02993,39.30478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1326546291 name=Level Station language=und privateuse=variant: \"Holder also carries bare Level, so Level Station is the hamlet's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -162,8 +168,10 @@
     "name:ukr_x_preferred":[
         "\u0412\u0456\u043d\u0434\u0437\u043e\u0440"
     ],
+    "name:und_x_historical":[
+        "Level Station"
+    ],
     "name:und_x_variant":[
-        "Level Station",
         "Level"
     ],
     "name:urd_x_preferred":[
@@ -209,7 +217,7 @@
         }
     ],
     "wof:id":1326546291,
-    "wof:lastmodified":1636497706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Windsor",
     "wof:parent_id":404526205,
     "wof:placetype":"locality",

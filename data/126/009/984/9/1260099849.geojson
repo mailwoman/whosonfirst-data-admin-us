@@ -28,6 +28,12 @@
     "lbl:bbox":"-78.56416,37.12154,-78.52416,37.16154",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1260099849 name=County Line Cross Roads language=und privateuse=variant: \"County Line Cross Roads is its own locality record (gn:4754261) 1.4 km away in Charlotte County.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,8 +44,7 @@
         "Old Abilene",
         "Shattersburg",
         "Shatlersburgh",
-        "Shadowsburg",
-        "County Line Cross Roads"
+        "Shadowsburg"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -65,7 +70,7 @@
         }
     ],
     "wof:id":1260099849,
-    "wof:lastmodified":1566623540,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abilene",
     "wof:parent_id":102085971,
     "wof:placetype":"locality",

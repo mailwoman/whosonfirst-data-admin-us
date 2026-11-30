@@ -18,6 +18,12 @@
     "lbl:longitude":-96.7328,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85982593 name=Fort Abercrombie language=und privateuse=variant: \"Fort form of the holder's own name; the post office and settlement began as Fort Abercrombie.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":46.447367,
     "mps:longitude":-96.7328,
     "mz:hierarchy_label":1,
@@ -107,7 +113,7 @@
     "name:srp_x_preferred":[
         "\u0410\u0431\u0435\u0440\u043a\u043e\u043c\u0431\u0438"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Fort Abercrombie"
     ],
     "name:uzb_x_preferred":[
@@ -202,7 +208,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abercrombie",
     "wof:parent_id":404481629,
     "wof:placetype":"locality",

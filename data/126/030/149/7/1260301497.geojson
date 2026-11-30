@@ -28,6 +28,12 @@
     "lbl:bbox":"-84.7452,32.72263,-84.7052,32.76263",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1260301497 name=Oak Mountain Station language=und privateuse=variant: \"Station/siding form of the holder's own name; the community's earlier railroad name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,11 +46,13 @@
     "name:swe_x_preferred":[
         "Oak Mountain"
     ],
+    "name:und_x_historical":[
+        "Oak Mountain Station"
+    ],
     "name:und_x_variant":[
         "Cleola",
         "Crossroads",
-        "Hannahs Crossroads",
-        "Oak Mountain Station"
+        "Hannahs Crossroads"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -69,7 +77,7 @@
         }
     ],
     "wof:id":1260301497,
-    "wof:lastmodified":1566623676,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oak Mountain",
     "wof:parent_id":102084477,
     "wof:placetype":"locality",

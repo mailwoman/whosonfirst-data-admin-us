@@ -14,6 +14,12 @@
     "lbl:longitude":-74.852966,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101716861 name=Bristol Twp language=eng privateuse=variant: \"names the separate civil township (localadmin 404484801), a distinct municipality from the borough\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.102828,
     "mps:longitude":-74.852966,
     "mz:hierarchy_label":1,
@@ -54,9 +60,6 @@
     ],
     "name:eng_x_preferred":[
         "Bristol"
-    ],
-    "name:eng_x_variant":[
-        "Bristol Twp"
     ],
     "name:eus_x_preferred":[
         "Bristol"
@@ -228,7 +231,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bristol",
     "wof:parent_id":404484799,
     "wof:placetype":"locality",

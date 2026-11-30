@@ -18,6 +18,12 @@
     "lbl:longitude":-150.024897,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85916669 name=RMP language=eng privateuse=variant: \"Three-letter airport code for the holder's airstrip, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":65.395358,
     "mps:longitude":-150.024897,
     "mz:hierarchy_label":1,
@@ -37,9 +43,6 @@
     ],
     "name:eng_x_preferred":[
         "Rampart"
-    ],
-    "name:eng_x_variant":[
-        "RMP"
     ],
     "name:fas_x_preferred":[
         "\u0631\u0645\u067e\u0627\u0631\u062a\u060c \u0622\u0644\u0627\u0633\u06a9\u0627"
@@ -167,7 +170,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rampart",
     "wof:parent_id":102081905,
     "wof:placetype":"locality",

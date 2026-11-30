@@ -28,6 +28,12 @@
     "lbl:bbox":"-107.20476,34.93505,-107.16476,34.97505",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1344193243 name=Suwanee language=und privateuse=variant: \"Suwanee has its own locality record 4.9 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,8 +41,7 @@
         "Correo"
     ],
     "name:und_x_variant":[
-        "San Jose",
-        "Suwanee"
+        "San Jose"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -61,7 +66,7 @@
         }
     ],
     "wof:id":1344193243,
-    "wof:lastmodified":1566610878,
+    "wof:lastmodified":1796066469,
     "wof:name":"Correo",
     "wof:parent_id":102081561,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-77.657467,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101718141 name=Howard Twp language=eng privateuse=variant: \"Name of the same-named civil township adjoining the borough; its only locality record is a no-concordance township centroid.\"",
+            "property":"name:eng_x_historical"
+        }
+    ],
     "mps:latitude":41.012528,
     "mps:longitude":-77.657467,
     "mz:hierarchy_label":1,
@@ -37,11 +43,11 @@
     "name:deu_x_preferred":[
         "Howard"
     ],
+    "name:eng_x_historical":[
+        "Howard Twp"
+    ],
     "name:eng_x_preferred":[
         "Howard"
-    ],
-    "name:eng_x_variant":[
-        "Howard Twp"
     ],
     "name:eus_x_preferred":[
         "Howard"
@@ -172,7 +178,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Howard",
     "wof:parent_id":404488057,
     "wof:placetype":"locality",

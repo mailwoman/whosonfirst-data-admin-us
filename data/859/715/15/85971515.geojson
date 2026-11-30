@@ -18,6 +18,12 @@
     "lbl:longitude":-93.524123,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85971515 name=Lineville language=und privateuse=variant: \"Lineville is the separate Iowa city 0.9 km north across the state line, with its own census GEOID.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":40.578542,
     "mps:longitude":-93.524123,
     "mz:hierarchy_label":1,
@@ -79,9 +85,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0421\u0430\u0443\u0442-\u041b\u0430\u0439\u043d\u0432\u0456\u043b\u043b"
-    ],
-    "name:und_x_variant":[
-        "Lineville"
     ],
     "name:uzb_x_preferred":[
         "South Lineville"
@@ -169,7 +172,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116054,
+    "wof:lastmodified":1796066469,
     "wof:name":"South Lineville",
     "wof:parent_id":404516903,
     "wof:placetype":"locality",

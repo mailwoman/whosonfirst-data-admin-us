@@ -14,6 +14,12 @@
     "lbl:longitude":-83.759291,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101712995 name=Liberty language=und privateuse=variant: \"Short form of West Liberty; the namesake is the Liberty Township record containing the holder.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":40.254385,
     "mps:longitude":-83.759291,
     "mz:hierarchy_label":1,
@@ -94,7 +100,7 @@
     "name:ukr_x_preferred":[
         "\u0412\u0435\u0441\u0442-\u041b\u0456\u0431\u0435\u0440\u0442\u0456"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Liberty"
     ],
     "name:vie_x_preferred":[
@@ -185,7 +191,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116287,
+    "wof:lastmodified":1796066469,
     "wof:name":"West Liberty",
     "wof:parent_id":404523727,
     "wof:placetype":"locality",

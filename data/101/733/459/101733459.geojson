@@ -16,6 +16,16 @@
     "lbl:longitude":-88.561028,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101733459 name=Algoma language=und privateuse=variant: \"Nearest record is the Town of Algoma township centroid, but Algoma was a separate platted village on the west side absorbed into Oshkosh in the 1850s.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101733459 name=OSH language=eng privateuse=variant: \"Three-letter airport code, never the settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":44.017678,
     "mps:longitude":-88.561028,
     "mz:hierarchy_label":1,
@@ -73,7 +83,6 @@
         "Oshkosh"
     ],
     "name:eng_x_variant":[
-        "OSH",
         "Oshkosh, Town of"
     ],
     "name:est_x_preferred":[
@@ -211,9 +220,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041e\u0448\u043a\u043e\u0448"
-    ],
-    "name:und_x_variant":[
-        "Algoma"
     ],
     "name:urd_x_preferred":[
         "\u0627\u0648\u0634\u06a9\u0648\u0634\u060c \u0648\u0633\u06a9\u0648\u0646\u0633\u0646"
@@ -415,7 +421,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116314,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Oshkosh",
     "wof:parent_id":404492557,

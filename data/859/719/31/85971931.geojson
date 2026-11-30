@@ -14,6 +14,12 @@
     "lbl:longitude":-93.723114,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85971931 name=SZL language=eng privateuse=variant: \"IATA code of Whiteman Air Force Base, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":38.762679,
     "mps:longitude":-93.723114,
     "mz:hierarchy_label":1,
@@ -60,9 +66,6 @@
     ],
     "name:eng_x_preferred":[
         "Warrensburg"
-    ],
-    "name:eng_x_variant":[
-        "SZL"
     ],
     "name:eus_x_preferred":[
         "Warrensburg"
@@ -253,7 +256,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116196,
+    "wof:lastmodified":1796066469,
     "wof:name":"Warrensburg",
     "wof:parent_id":404518309,
     "wof:placetype":"locality",

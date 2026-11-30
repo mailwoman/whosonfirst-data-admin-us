@@ -18,6 +18,12 @@
     "lbl:longitude":-84.45189,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125907183 name=Rialto Mill language=und privateuse=variant: \"'<holder> Mill' form of the holder's own name; the community is named for the mill.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -70,7 +76,7 @@
     "name:spa_x_preferred":[
         "Rialto"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Rialto Mill"
     ],
     "name:vec_x_preferred":[
@@ -132,7 +138,7 @@
         }
     ],
     "wof:id":1125907183,
-    "wof:lastmodified":1613731353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rialto",
     "wof:parent_id":404524949,
     "wof:placetype":"locality",

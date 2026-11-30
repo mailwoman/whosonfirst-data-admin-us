@@ -29,6 +29,12 @@
     "lbl:bbox":"-86.83027,38.03867,-86.79027,38.07867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310612021 name=Huff language=und privateuse=variant: \"1729474333 is the unconcorded Huff Township record; the township contains New Boston, so Huff is the holder's own post-office name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,7 +71,7 @@
     "name:swe_x_preferred":[
         "New Boston"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Huff"
     ],
     "name:vol_x_preferred":[
@@ -96,7 +102,7 @@
         }
     ],
     "wof:id":1310612021,
-    "wof:lastmodified":1613722546,
+    "wof:lastmodified":1796066469,
     "wof:name":"New Boston",
     "wof:parent_id":404501567,
     "wof:placetype":"locality",

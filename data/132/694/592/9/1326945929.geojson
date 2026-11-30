@@ -28,14 +28,17 @@
     "lbl:bbox":"-79.04253,37.69458,-79.00253,37.73458",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1326945929 name=Piney River language=und privateuse=variant: \"Piney River is its own community record (gn:4779244) 1.1 km away in Nelson County.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Shady Lane"
-    ],
-    "name:und_x_variant":[
-        "Piney River"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -61,7 +64,7 @@
         }
     ],
     "wof:id":1326945929,
-    "wof:lastmodified":1566607521,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shady Lane",
     "wof:parent_id":102084977,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-94.511359,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85970893 name=JLN language=eng privateuse=variant: \"Airport/location code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":37.077971,
     "mps:longitude":-94.511359,
     "mz:hierarchy_label":1,
@@ -69,9 +75,6 @@
     ],
     "name:eng_x_preferred":[
         "Joplin"
-    ],
-    "name:eng_x_variant":[
-        "JLN"
     ],
     "name:epo_x_preferred":[
         "Joplin"
@@ -423,7 +426,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115939,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Joplin",
     "wof:parent_id":404518215,

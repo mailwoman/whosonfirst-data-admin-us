@@ -28,6 +28,12 @@
     "lbl:bbox":"-113.92113,42.30241,-113.88113,42.34241",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1259393795 name=Trout Siding language=und privateuse=variant: \"Siding form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -166,7 +172,7 @@
     "name:ukr_x_preferred":[
         "\u041f\u0441\u0442\u0440\u0443\u0433"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Trout Siding"
     ],
     "name:uzb_x_preferred":[
@@ -195,7 +201,7 @@
         }
     ],
     "wof:id":1259393795,
-    "wof:lastmodified":1566641009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trout",
     "wof:parent_id":102086095,
     "wof:placetype":"locality",

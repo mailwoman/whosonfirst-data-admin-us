@@ -14,6 +14,12 @@
     "lbl:longitude":-79.800897,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101718193 name=Cherry Township language=eng privateuse=variant: \"Cherry Township in Butler County is a different municipality about 15 km southwest of Cherry Valley borough.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.159748,
     "mps:longitude":-79.800897,
     "mz:hierarchy_label":1,
@@ -32,8 +38,7 @@
         "Cherry Valley"
     ],
     "name:eng_x_variant":[
-        "Cherry Vly",
-        "Cherry Township"
+        "Cherry Vly"
     ],
     "name:eus_x_preferred":[
         "Cherry Valley"
@@ -172,7 +177,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cherry Valley",
     "wof:parent_id":404485063,
     "wof:placetype":"locality",

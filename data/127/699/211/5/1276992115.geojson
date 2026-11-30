@@ -28,17 +28,32 @@
     "lbl:bbox":"-89.71145,29.82132,-89.67145,29.86132",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276992115 name=Alluvial Junction language=und privateuse=variant: \"Junction form of the holder's own name (holder also carries Alluvial)\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1276992115 name=Alluvian Junction language=und privateuse=variant: \"misspelled Alluvial Junction, a form of the holder's own name\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1276992115 name=Yscloskey language=und privateuse=variant: \"1125824389 is Yscloskey (gn, gp), the adjoining fishing community 0.3 km away\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Alluvial City"
     ],
-    "name:und_x_variant":[
-        "Alluvial",
+    "name:und_x_historical":[
         "Alluvial Junction",
-        "Alluvian Junction",
-        "Yscloskey"
+        "Alluvian Junction"
+    ],
+    "name:und_x_variant":[
+        "Alluvial"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +78,7 @@
         }
     ],
     "wof:id":1276992115,
-    "wof:lastmodified":1566621784,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alluvial City",
     "wof:parent_id":102082447,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"-79.89894,41.10534,-79.85894,41.14534",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1344272785 name=Goff Station language=und privateuse=variant: \"Holder also carries Goff; Goff Station is the station form of the earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,9 +47,11 @@
     "name:fra_x_preferred":[
         "Deegan"
     ],
-    "name:und_x_variant":[
-        "Goff",
+    "name:und_x_historical":[
         "Goff Station"
+    ],
+    "name:und_x_variant":[
+        "Goff"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -70,7 +78,7 @@
         }
     ],
     "wof:id":1344272785,
-    "wof:lastmodified":1613708181,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deegan",
     "wof:parent_id":404485015,
     "wof:placetype":"locality",

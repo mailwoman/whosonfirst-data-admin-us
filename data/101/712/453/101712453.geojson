@@ -16,6 +16,12 @@
     "lbl:longitude":-83.825518,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101712453 name=ILN language=eng privateuse=variant: \"ILN is the IATA code of Wilmington Air Park.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":39.448403,
     "mps:longitude":-83.825518,
     "mz:hierarchy_label":1,
@@ -56,9 +62,6 @@
     ],
     "name:eng_x_preferred":[
         "Wilmington"
-    ],
-    "name:eng_x_variant":[
-        "ILN"
     ],
     "name:eus_x_preferred":[
         "Wilmington"
@@ -248,7 +251,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wilmington",
     "wof:parent_id":404524939,
     "wof:placetype":"locality",

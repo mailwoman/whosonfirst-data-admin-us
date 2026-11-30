@@ -18,6 +18,12 @@
     "lbl:longitude":-92.839659,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85921237 name=CDH language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":33.567931,
     "mps:longitude":-92.839659,
     "mz:hierarchy_label":1,
@@ -58,9 +64,6 @@
     ],
     "name:eng_x_preferred":[
         "Camden"
-    ],
-    "name:eng_x_variant":[
-        "CDH"
     ],
     "name:eus_x_preferred":[
         "Camden"
@@ -240,7 +243,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Camden",
     "wof:parent_id":102083253,
     "wof:placetype":"locality",

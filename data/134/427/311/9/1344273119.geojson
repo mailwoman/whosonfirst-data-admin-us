@@ -29,6 +29,12 @@
     "lbl:bbox":"-82.67294,38.81341,-82.63294,38.85341",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1344273119 name=Lime Switch Station language=und privateuse=variant: \"Railroad station named differently from the holder; no evidence it was the settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,6 @@
     ],
     "name:und_x_variant":[
         "Eifort Switch",
-        "Lime Switch Station",
         "Lifort"
     ],
     "src:geom":"geonames",
@@ -65,7 +70,7 @@
         }
     ],
     "wof:id":1344273119,
-    "wof:lastmodified":1613708191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eifort",
     "wof:parent_id":404526875,
     "wof:placetype":"locality",

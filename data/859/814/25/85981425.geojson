@@ -18,6 +18,12 @@
     "lbl:longitude":-78.735686,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85981425 name=Averasboro language=und privateuse=variant: \"Averasboro is a separate vanished town on the Cape Fear in Harnett County, not Wade; no record to check.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":35.163759,
     "mps:longitude":-78.735686,
     "mz:hierarchy_label":1,
@@ -101,9 +107,6 @@
     "name:ukr_x_preferred":[
         "\u0412\u0435\u0439\u0434"
     ],
-    "name:und_x_variant":[
-        "Averasboro"
-    ],
     "name:urd_x_preferred":[
         "\u0648\u06cc\u0688"
     ],
@@ -173,7 +176,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116140,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wade",
     "wof:parent_id":102080897,
     "wof:placetype":"locality",

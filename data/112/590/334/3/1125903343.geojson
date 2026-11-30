@@ -18,6 +18,12 @@
     "lbl:longitude":-122.89206,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125903343 name=Ostrander Creek language=und privateuse=variant: \"The creek the community sits on, a water feature and not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -36,9 +42,6 @@
     ],
     "name:nld_x_preferred":[
         "Ostrander"
-    ],
-    "name:und_x_variant":[
-        "Ostrander Creek"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -92,7 +95,7 @@
         }
     ],
     "wof:id":1125903343,
-    "wof:lastmodified":1690891968,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostrander",
     "wof:parent_id":102085351,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-117.728719,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85974797 name=Winnemucca Colony language=eng privateuse=variant: \"The Winnemucca Indian Colony is a distinct reservation community beside Winnemucca.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.974389,
     "mps:longitude":-117.728719,
     "mz:hierarchy_label":1,
@@ -67,9 +73,6 @@
     ],
     "name:eng_x_preferred":[
         "Winnemucca"
-    ],
-    "name:eng_x_variant":[
-        "Winnemucca Colony"
     ],
     "name:eus_x_preferred":[
         "Winnemucca"
@@ -346,7 +349,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116048,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Winnemucca",
     "wof:parent_id":102081523,

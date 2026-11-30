@@ -18,6 +18,12 @@
     "lbl:longitude":-117.005803,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85937743 name=LWS language=eng privateuse=variant: \"IATA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":46.395817,
     "mps:longitude":-117.005803,
     "mz:hierarchy_label":1,
@@ -70,9 +76,6 @@
     ],
     "name:eng_x_preferred":[
         "Lewiston"
-    ],
-    "name:eng_x_variant":[
-        "LWS"
     ],
     "name:eus_x_preferred":[
         "Lewiston"
@@ -388,7 +391,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116039,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Lewiston",
     "wof:parent_id":102086039,

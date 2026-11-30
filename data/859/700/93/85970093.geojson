@@ -14,6 +14,12 @@
     "lbl:longitude":-90.569902,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85970093 name=CKM language=eng privateuse=variant: \"Airport code for the airport serving Clarksdale.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":34.200637,
     "mps:longitude":-90.569902,
     "mz:hierarchy_label":1,
@@ -69,9 +75,6 @@
     ],
     "name:eng_x_preferred":[
         "Clarksdale"
-    ],
-    "name:eng_x_variant":[
-        "CKM"
     ],
     "name:epo_x_preferred":[
         "Clarksdale"
@@ -269,7 +272,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Clarksdale",
     "wof:parent_id":102080633,
     "wof:placetype":"locality",

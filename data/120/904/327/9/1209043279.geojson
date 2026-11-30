@@ -28,13 +28,19 @@
     "lbl:bbox":"-111.33078,44.26631,-111.29078,44.30631",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209043279 name=Pineview Siding language=und privateuse=variant: \"'<holder> Siding' is a form of the holder's own name, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Pineview"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Pineview Siding"
     ],
     "src:geom":"geonames",
@@ -54,7 +60,7 @@
         }
     ],
     "wof:id":1209043279,
-    "wof:lastmodified":1566622584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pineview",
     "wof:parent_id":85633793,
     "wof:placetype":"locality",

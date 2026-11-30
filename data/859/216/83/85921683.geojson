@@ -18,6 +18,12 @@
     "lbl:longitude":-92.228621,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85921683 name=Genevia language=und privateuse=variant: \"Genevia has its own record (gp 2409513) in Pulaski County 6.4 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":34.709072,
     "mps:longitude":-92.228621,
     "mz:hierarchy_label":1,
@@ -101,9 +107,6 @@
     "name:ukr_x_preferred":[
         "\u041a\u043e\u043b\u043b\u0435\u0434\u0436-\u0421\u0442\u0435\u0439\u0448\u0435\u043d"
     ],
-    "name:und_x_variant":[
-        "Genevia"
-    ],
     "name:uzb_x_preferred":[
         "College City"
     ],
@@ -173,7 +176,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115965,
+    "wof:lastmodified":1796066469,
     "wof:name":"College Station",
     "wof:parent_id":102082497,
     "wof:placetype":"locality",

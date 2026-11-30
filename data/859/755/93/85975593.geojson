@@ -18,6 +18,12 @@
     "lbl:longitude":-74.738314,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975593 name=Seven Mile Beach language=und privateuse=variant: \"Seven Mile Beach is the barrier island shared by Avalon and Stone Harbor.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":39.085605,
     "mps:longitude":-74.738314,
     "mz:hierarchy_label":1,
@@ -100,9 +106,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0410\u0432\u0430\u043b\u043e\u043d"
-    ],
-    "name:und_x_variant":[
-        "Seven Mile Beach"
     ],
     "name:urd_x_preferred":[
         "\u0627\u06cc\u0648\u0627\u0644\u0648\u0646\u060c \u0646\u06cc\u0648 \u062c\u0631\u0633\u06cc"
@@ -195,7 +198,7 @@
         }
     ],
     "wof:id":85975593,
-    "wof:lastmodified":1722115927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avalon",
     "wof:parent_id":404477941,
     "wof:placetype":"locality",

@@ -14,6 +14,16 @@
     "lbl:longitude":-77.264446,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85950257 name=Clarksburg Heights language=eng privateuse=variant: \"Clarksburg Heights is a separate subdivision locality 0.5 km away with its own GeoNames id.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85950257 name=Clarksburg Hts language=eng privateuse=variant: \"Abbreviation of Clarksburg Heights, the separate subdivision locality 1360304569 (looked up for the previous row).\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":39.22804,
     "mps:longitude":-77.264446,
     "mz:hierarchy_label":1,
@@ -42,10 +52,6 @@
     ],
     "name:eng_x_preferred":[
         "Clarksburg"
-    ],
-    "name:eng_x_variant":[
-        "Clarksburg Heights",
-        "Clarksburg Hts"
     ],
     "name:eus_x_preferred":[
         "Clarksburg"
@@ -182,7 +188,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Clarksburg",
     "wof:parent_id":102082719,
     "wof:placetype":"locality",

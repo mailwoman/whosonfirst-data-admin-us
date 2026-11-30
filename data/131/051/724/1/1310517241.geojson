@@ -28,6 +28,12 @@
     "lbl:bbox":"-85.39245,32.68958,-85.35245,32.72958",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310517241 name=Rough and Ready Station language=und privateuse=variant: \"Station named differently from the holder; nothing in the record shows it was the settlement's name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,9 +58,6 @@
     "name:rus_x_preferred":[
         "\u0414\u0436\u0435\u0444\u0444\u0435\u0440\u0441\u043e\u043d"
     ],
-    "name:und_x_variant":[
-        "Rough and Ready Station"
-    ],
     "src:geom":"geonames",
     "wof:belongsto":[
         102191575,
@@ -78,7 +81,7 @@
         }
     ],
     "wof:id":1310517241,
-    "wof:lastmodified":1566624988,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mount Jefferson",
     "wof:parent_id":102085751,
     "wof:placetype":"locality",

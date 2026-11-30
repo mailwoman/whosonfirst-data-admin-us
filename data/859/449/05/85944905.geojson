@@ -18,6 +18,12 @@
     "lbl:longitude":-96.173688,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85944905 name=LRJ language=eng privateuse=variant: \"Airport code for the holder's airport, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.786871,
     "mps:longitude":-96.173688,
     "mz:hierarchy_label":1,
@@ -60,7 +66,6 @@
         "Le Mars"
     ],
     "name:eng_x_variant":[
-        "LRJ",
         "Lemars"
     ],
     "name:eus_x_preferred":[
@@ -234,7 +239,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Le Mars",
     "wof:parent_id":102086519,
     "wof:placetype":"locality",

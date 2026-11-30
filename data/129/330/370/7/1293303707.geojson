@@ -28,6 +28,12 @@
     "lbl:bbox":"-85.79358,33.8326,-85.75358,33.8726",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293303707 name=Tredegar Junction language=und privateuse=variant: \"Holder's own name plus a railroad suffix; the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -91,7 +97,7 @@
     "name:ukr_x_preferred":[
         "\u0422\u0440\u0435\u0434\u0435\u0433\u0430\u0440"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Tredegar Junction"
     ],
     "name:zho_x_preferred":[
@@ -120,7 +126,7 @@
         }
     ],
     "wof:id":1293303707,
-    "wof:lastmodified":1566619483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tredegar",
     "wof:parent_id":102085603,
     "wof:placetype":"locality",

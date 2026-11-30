@@ -14,6 +14,12 @@
     "lbl:longitude":-82.260556,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101713245 name=Buckeye language=und privateuse=variant: \"Buckeye City was the adjoining village merged into Danville in 1923 and has its own record (1360100751) beside the holder; the listed nearest is an unrelated Muskingum County locality.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":40.446409,
     "mps:longitude":-82.260556,
     "mz:hierarchy_label":1,
@@ -87,9 +93,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0414\u0430\u043d\u0432\u0456\u043b\u043b"
-    ],
-    "name:und_x_variant":[
-        "Buckeye"
     ],
     "name:vie_x_preferred":[
         "Danville"
@@ -177,7 +180,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Danville",
     "wof:parent_id":404526899,
     "wof:placetype":"locality",

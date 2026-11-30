@@ -18,6 +18,12 @@
     "lbl:longitude":-104.237413,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85976665 name=CNM language=eng privateuse=variant: \"IATA airport code for the holder's airport, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.424781,
     "mps:longitude":-104.237413,
     "mz:hierarchy_label":1,
@@ -67,9 +73,6 @@
     ],
     "name:eng_x_preferred":[
         "Carlsbad"
-    ],
-    "name:eng_x_variant":[
-        "CNM"
     ],
     "name:epo_x_preferred":[
         "Carlsbad"
@@ -349,7 +352,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116111,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Carlsbad",
     "wof:parent_id":102081185,

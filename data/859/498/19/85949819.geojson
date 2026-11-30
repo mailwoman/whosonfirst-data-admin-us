@@ -17,6 +17,12 @@
     "lbl:longitude":-76.491706,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85949819 name=Brick Meeting House language=und privateuse=variant: \"Brick Meeting House is the old name of Calvert in Cecil County, attached here through the holder's stray alias Calvert; not a name of Calvert Beach.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":38.474451,
     "mps:longitude":-76.491706,
     "mz:hierarchy_label":1,
@@ -69,9 +75,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041a\u0430\u043b\u0432\u0435\u0440\u0442-\u0411\u0456\u0447"
-    ],
-    "name:und_x_variant":[
-        "Brick Meeting House"
     ],
     "qs:a0":"United States",
     "qs:a1":"*Maryland",
@@ -154,7 +157,7 @@
         }
     ],
     "wof:id":85949819,
-    "wof:lastmodified":1722116025,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calvert Beach",
     "wof:parent_id":102084241,
     "wof:placetype":"locality",

@@ -14,6 +14,17 @@
     "lbl:longitude":-75.213888,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 5142056: \"Utica\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/5142056"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85978353 name=UCA language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":43.098752,
     "mps:longitude":-75.213888,
     "mz:hierarchy_label":1,
@@ -69,9 +80,6 @@
     ],
     "name:eng_x_preferred":[
         "Utica"
-    ],
-    "name:eng_x_variant":[
-        "UCA"
     ],
     "name:epo_x_preferred":[
         "Utica"
@@ -394,7 +402,7 @@
     "wof:concordances":{
         "fct:id":"08cd899e-8f76-11e1-848f-cfd5bf3ef515",
         "fips:code":"3676540",
-        "gn:id":4914586,
+        "gn:id":5142056,
         "gp:id":2510530,
         "loc:id":"n80019525",
         "qs_pg:id":832147,
@@ -426,7 +434,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116067,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Utica",
     "wof:parent_id":404522807,

@@ -29,14 +29,22 @@
     "lbl:bbox":"-103.15323,43.97916,-103.11323,44.01916",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293414167 name=Siding Eleven language=und privateuse=variant: \"Railroad siding designation of this same site, recorded beside Brennan as its earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Warbonnet"
     ],
+    "name:und_x_historical":[
+        "Siding Eleven"
+    ],
     "name:und_x_variant":[
-        "Siding Eleven",
         "Brennan"
     ],
     "src:geom":"geonames",
@@ -64,7 +72,7 @@
         }
     ],
     "wof:id":1293414167,
-    "wof:lastmodified":1613709820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Warbonnet",
     "wof:parent_id":404490889,
     "wof:placetype":"locality",

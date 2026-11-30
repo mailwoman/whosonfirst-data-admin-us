@@ -18,6 +18,12 @@
     "lbl:longitude":-87.96086,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125834671 name=Boyds Landing language=und privateuse=variant: \"Canton was founded as Boyd's Landing, the settlement's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -28,7 +34,7 @@
     "name:fra_x_preferred":[
         "Canton"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Boyds Landing"
     ],
     "name:zho_x_preferred":[
@@ -86,7 +92,7 @@
         }
     ],
     "wof:id":1125834671,
-    "wof:lastmodified":1690893066,
+    "wof:lastmodified":1796066469,
     "wof:name":"Canton",
     "wof:parent_id":102085575,
     "wof:placetype":"locality",

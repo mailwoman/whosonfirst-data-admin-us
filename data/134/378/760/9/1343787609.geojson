@@ -28,14 +28,22 @@
     "lbl:bbox":"-86.36469,32.56402,-86.32469,32.60402",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343787609 name=Speigners Station language=und privateuse=variant: \"Possessive form of the holder's own name with Station.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Speigner"
     ],
+    "name:und_x_historical":[
+        "Speigners Station"
+    ],
     "name:und_x_variant":[
-        "Speigners Station",
         "Spigners",
         "Speigener"
     ],
@@ -62,7 +70,7 @@
         }
     ],
     "wof:id":1343787609,
-    "wof:lastmodified":1566610623,
+    "wof:lastmodified":1796066469,
     "wof:name":"Speigner",
     "wof:parent_id":102085631,
     "wof:placetype":"locality",

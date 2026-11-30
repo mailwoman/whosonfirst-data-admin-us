@@ -18,6 +18,12 @@
     "lbl:longitude":-86.98306,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125968417 name=Pleasant Grove language=und privateuse=variant: \"Nearest is locality Pleasant Grove (gn:4649971) 0.8 km away with its own GNIS record, the old village beside Culleoka.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -30,9 +36,6 @@
     ],
     "name:fra_x_preferred":[
         "Culleoka"
-    ],
-    "name:und_x_variant":[
-        "Pleasant Grove"
     ],
     "name:vol_x_preferred":[
         "Culleoka"
@@ -89,7 +92,7 @@
         }
     ],
     "wof:id":1125968417,
-    "wof:lastmodified":1690892097,
+    "wof:lastmodified":1796066469,
     "wof:name":"Culleoka",
     "wof:parent_id":102087107,
     "wof:placetype":"locality",

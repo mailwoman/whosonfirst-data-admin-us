@@ -29,6 +29,16 @@
     "lbl:bbox":"-92.51793,33.11569,-92.47793,33.15569",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1360204259 name=Boonsboro language=und privateuse=variant: \"Boonsboro is a former name of Canehill in Washington County, attached here by conflation; the nearest namesake is in Virginia and unrelated.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1360204259 name=Cane Hill language=und privateuse=variant: \"Cane Hill is the Washington County community once called Hillsboro, not this Union County place; the nearest namesake is in Missouri and unrelated.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -81,9 +91,7 @@
         "Hillsboro"
     ],
     "name:und_x_variant":[
-        "Hillsborough",
-        "Boonsboro",
-        "Cane Hill"
+        "Hillsborough"
     ],
     "name:vol_x_preferred":[
         "Hillsboro"
@@ -111,7 +119,7 @@
         }
     ],
     "wof:id":1360204259,
-    "wof:lastmodified":1566625215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hillsboro",
     "wof:parent_id":102082501,
     "wof:placetype":"locality",

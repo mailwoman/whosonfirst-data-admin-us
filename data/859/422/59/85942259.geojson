@@ -18,6 +18,12 @@
     "lbl:longitude":-85.963992,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85942259 name=EKI language=eng privateuse=variant: \"IATA airport code for the holder's airport, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.680906,
     "mps:longitude":-85.963992,
     "mz:hierarchy_label":1,
@@ -65,9 +71,6 @@
     ],
     "name:eng_x_preferred":[
         "Elkhart"
-    ],
-    "name:eng_x_variant":[
-        "EKI"
     ],
     "name:eus_x_preferred":[
         "Elkhart"
@@ -363,7 +366,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115978,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Elkhart",
     "wof:parent_id":404500585,

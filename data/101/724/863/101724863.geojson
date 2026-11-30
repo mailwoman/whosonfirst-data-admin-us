@@ -16,6 +16,12 @@
     "lbl:longitude":-106.488793,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101724863 name=Magoffinsville language=und privateuse=variant: \"Magoffinsville was one of the separate 1850s settlements later absorbed into El Paso.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":31.818409,
     "mps:longitude":-106.488793,
     "mz:hierarchy_label":1,
@@ -330,9 +336,6 @@
     "name:ukr_x_preferred":[
         "\u0415\u043b\u044c-\u041f\u0430\u0441\u043e"
     ],
-    "name:und_x_variant":[
-        "Magoffinsville"
-    ],
     "name:urd_x_preferred":[
         "\u0627\u06cc\u0644 \u067e\u0627\u0633\u0648"
     ],
@@ -533,7 +536,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116297,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"El Paso",
     "wof:parent_id":102085989,

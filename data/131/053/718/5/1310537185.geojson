@@ -28,6 +28,12 @@
     "lbl:bbox":"-117.77163,48.086,-117.73163,48.126",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310537185 name=Grays Siding language=und privateuse=variant: \"Holder's own name with a rail or trade suffix (Siding); the community's earlier name form.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -94,8 +100,10 @@
     "name:tat_x_preferred":[
         "\u0413\u0440\u0435\u0439\u0441"
     ],
+    "name:und_x_historical":[
+        "Grays Siding"
+    ],
     "name:und_x_variant":[
-        "Grays Siding",
         "Gray"
     ],
     "name:vol_x_preferred":[
@@ -127,7 +135,7 @@
         }
     ],
     "wof:id":1310537185,
-    "wof:lastmodified":1566624487,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grays",
     "wof:parent_id":102085373,
     "wof:placetype":"locality",

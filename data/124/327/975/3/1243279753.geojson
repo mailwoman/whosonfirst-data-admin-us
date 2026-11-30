@@ -29,13 +29,19 @@
     "lbl:bbox":"-93.43324,36.39951,-93.39324,36.43951",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1243279753 name=Yoachum Creek language=und privateuse=variant: \"Older spelling of the holder's name with Creek appended, recorded as the settlement's variant; judged from the names alone.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Yocum"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Yoachum Creek"
     ],
     "src:geom":"geonames",
@@ -61,7 +67,7 @@
         }
     ],
     "wof:id":1243279753,
-    "wof:lastmodified":1566640826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yocum",
     "wof:parent_id":102082047,
     "wof:placetype":"locality",

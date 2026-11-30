@@ -18,6 +18,12 @@
     "lbl:longitude":-100.013255,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85945409 name=Appleton language=und privateuse=variant: \"Appleton was a separate Clark County townsite whose residents moved to Minneola when the railroad bypassed it; nearest is the township centroid.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":37.442111,
     "mps:longitude":-100.013255,
     "mz:hierarchy_label":1,
@@ -116,9 +122,6 @@
     "name:ukr_x_preferred":[
         "\u041c\u0456\u043d\u043d\u0435\u043e\u043b\u0430"
     ],
-    "name:und_x_variant":[
-        "Appleton"
-    ],
     "name:uzb_x_preferred":[
         "Minneola"
     ],
@@ -214,7 +217,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Minneola",
     "wof:parent_id":404502517,
     "wof:placetype":"locality",

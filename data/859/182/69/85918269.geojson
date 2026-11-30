@@ -14,6 +14,12 @@
     "lbl:longitude":-111.738952,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85918269 name=Santan language=eng privateuse=variant: \"1293135445 Santan is a distinct community 7.2 km away with its own GeoNames and Wikipedia identity.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":33.111383,
     "mps:longitude":-111.738952,
     "mz:hierarchy_label":1,
@@ -21,9 +27,6 @@
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Upper Santan Village"
-    ],
-    "name:eng_x_variant":[
-        "Santan"
     ],
     "name:und_x_variant":[
         "Santa Ana"
@@ -80,7 +83,7 @@
         }
     ],
     "wof:id":85918269,
-    "wof:lastmodified":1722115904,
+    "wof:lastmodified":1796066469,
     "wof:name":"Upper Santan Village",
     "wof:parent_id":102081547,
     "wof:placetype":"locality",

@@ -29,14 +29,22 @@
     "lbl:bbox":"-84.91162,39.48838,-84.87162,39.52838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293608905 name=Bath language=und privateuse=variant: \"1729454213 sits exactly on the Bath Township centroid with no concordance; Old Bath is the original Bath, renamed when the name moved to the railroad village.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Old Bath"
     ],
+    "name:und_x_historical":[
+        "Bath"
+    ],
     "name:und_x_variant":[
-        "Bath",
         "Colter's Corner",
         "Coulters Corner"
     ],
@@ -66,7 +74,7 @@
         }
     ],
     "wof:id":1293608905,
-    "wof:lastmodified":1613711171,
+    "wof:lastmodified":1796066469,
     "wof:name":"Old Bath",
     "wof:parent_id":404500699,
     "wof:placetype":"locality",

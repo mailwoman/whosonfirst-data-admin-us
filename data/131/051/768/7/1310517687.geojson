@@ -28,6 +28,12 @@
     "lbl:bbox":"-85.64411,32.14376,-85.60411,32.18376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310517687 name=Number Seven Station language=und privateuse=variant: \"Numbered railroad station named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,6 @@
         "Peachburg"
     ],
     "name:und_x_variant":[
-        "Number Seven Station",
         "Flora"
     ],
     "src:geom":"geonames",
@@ -61,7 +66,7 @@
         }
     ],
     "wof:id":1310517687,
-    "wof:lastmodified":1566624996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peachburg",
     "wof:parent_id":102085655,
     "wof:placetype":"locality",

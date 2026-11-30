@@ -15,6 +15,56 @@
     "lbl:longitude":-169.599811,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101734465 name=Ofu-Olosega language=ast privateuse=preferred: \"Ofu-Olosega is the island pair, not a name of Olosega village; the record conflates island and village names.\"",
+            "property":"name:ast_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734465 name=Ofu-Olosega language=deu privateuse=preferred: \"Ofu-Olosega is the island pair, not a name of Olosega village; the record conflates island and village names.\"",
+            "property":"name:deu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734465 name=Ofu-Olosega language=eng privateuse=variant: \"Ofu-Olosega is the island pair, not a name of Olosega village; the record conflates island and village names.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734465 name=Ofu-Olosega language=fra privateuse=preferred: \"Ofu-Olosega is the island pair, not a name of Olosega village; the record conflates island and village names.\"",
+            "property":"name:fra_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734465 name=Ofu-Olosega language=glg privateuse=variant: \"Ofu-Olosega is the island pair, not a name of Olosega village; the record conflates island and village names.\"",
+            "property":"name:glg_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734465 name=Ofu-Olosega language=ita privateuse=preferred: \"Ofu-Olosega is the island pair, not a name of Olosega village; the record conflates island and village names.\"",
+            "property":"name:ita_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734465 name=Ofu-Olosega language=nld privateuse=preferred: \"Ofu-Olosega is the island pair, not a name of Olosega village; the record conflates island and village names.\"",
+            "property":"name:nld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734465 name=Ofu-Olosega language=slk privateuse=preferred: \"Ofu-Olosega is the island pair, not a name of Olosega village; the record conflates island and village names.\"",
+            "property":"name:slk_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734465 name=Ofu-Olosega language=sqi privateuse=preferred: \"Ofu-Olosega is the island pair, not a name of Olosega village; the record conflates island and village names.\"",
+            "property":"name:sqi_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734465 name=Ofu-Olosega language=swe privateuse=variant: \"Ofu-Olosega is the island pair, not a name of Olosega village; the record conflates island and village names.\"",
+            "property":"name:swe_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734465 name=Ofu-Olosega language=tur privateuse=preferred: \"Ofu-Olosega is the island pair, not a name of Olosega village; the record conflates island and village names.\"",
+            "property":"name:tur_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101734465 name=Ofu-Olosega language=vie privateuse=preferred: \"Ofu-Olosega is the island pair, not a name of Olosega village; the record conflates island and village names.\"",
+            "property":"name:vie_x_preferred"
+        }
+    ],
     "mps:latitude":-14.202921,
     "mps:longitude":-169.599811,
     "mz:hierarchy_label":1,
@@ -23,38 +73,20 @@
     "name:ara_x_preferred":[
         "\u0627\u0648\u0641\u0648-\u0627\u0648\u0644\u0648\u0633\u064a\u063a\u0627"
     ],
-    "name:ast_x_preferred":[
-        "Ofu-Olosega"
-    ],
-    "name:deu_x_preferred":[
-        "Ofu-Olosega"
-    ],
     "name:eng_x_preferred":[
         "Olosega"
-    ],
-    "name:eng_x_variant":[
-        "Ofu-Olosega"
     ],
     "name:fas_x_preferred":[
         "\u0627\u0648\u0641\u0648-\u0627\u0648\u0644\u0648\u0633\u06af\u0627"
     ],
-    "name:fra_x_preferred":[
-        "Ofu-Olosega"
-    ],
     "name:glg_x_preferred":[
         "Ofu"
-    ],
-    "name:glg_x_variant":[
-        "Ofu-Olosega"
     ],
     "name:hbs_x_preferred":[
         "Ofu Olosega"
     ],
     "name:heb_x_preferred":[
         "\u05d0\u05d5\u05e4\u05d5-\u05d0\u05d5\u05dc\u05d5\u05e1\u05d2\u05d4"
-    ],
-    "name:ita_x_preferred":[
-        "Ofu-Olosega"
     ],
     "name:jpn_x_preferred":[
         "\u30aa\u30d5\uff1d\u30aa\u30ed\u30bb\u30ac\u5cf6"
@@ -65,9 +97,6 @@
     "name:msa_x_preferred":[
         "Gunung Berapi Ofu-Olosega"
     ],
-    "name:nld_x_preferred":[
-        "Ofu-Olosega"
-    ],
     "name:por_x_preferred":[
         "Ilhas Ofu-Olosega"
     ],
@@ -77,17 +106,11 @@
     "name:rus_x_variant":[
         "\u041e\u0444\u0443-\u041e\u043b\u043e\u0441\u0435\u0433\u0430"
     ],
-    "name:slk_x_preferred":[
-        "Ofu-Olosega"
-    ],
     "name:smo_x_preferred":[
         "'Ofu"
     ],
     "name:spa_x_preferred":[
         "Ofu y Olosega"
-    ],
-    "name:sqi_x_preferred":[
-        "Ofu-Olosega"
     ],
     "name:srp_x_preferred":[
         "\u041e\u0444\u0443-\u041e\u043b\u043e\u0441\u0435\u0433\u0430"
@@ -95,20 +118,11 @@
     "name:swe_x_preferred":[
         "Olosega"
     ],
-    "name:swe_x_variant":[
-        "Ofu-Olosega"
-    ],
-    "name:tur_x_preferred":[
-        "Ofu-Olosega"
-    ],
     "name:und_x_variant":[
         "Olosega Village"
     ],
     "name:urd_x_preferred":[
         "\u0627\u0648\u0641\u0648 \u0627\u0648\u0644\u0648\u0633\u06cc\u06af\u0627"
-    ],
-    "name:vie_x_preferred":[
-        "Ofu-Olosega"
     ],
     "name:zho_x_preferred":[
         "Ofu\u5cf6"
@@ -155,7 +169,7 @@
         }
     ],
     "wof:id":101734465,
-    "wof:lastmodified":1722115914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olosega",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-86.087466,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85942579 name=Beech Grove Farm language=und privateuse=variant: \"The farm the city was named after, not a name of the settlement.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":39.716094,
     "mps:longitude":-86.087466,
     "mz:hierarchy_label":1,
@@ -124,9 +130,6 @@
     "name:ukr_x_preferred":[
         "\u0411\u0456\u0447-\u0413\u0440\u043e\u0443\u0432"
     ],
-    "name:und_x_variant":[
-        "Beech Grove Farm"
-    ],
     "name:urd_x_preferred":[
         "\u0628\u06cc\u0686 \u06af\u0631\u0648\u0648\u060c \u0627\u0646\u0688\u06cc\u0627\u0646\u0627"
     ],
@@ -225,7 +228,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beech Grove",
     "wof:parent_id":404501891,
     "wof:placetype":"locality",

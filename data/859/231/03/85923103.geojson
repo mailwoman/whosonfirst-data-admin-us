@@ -30,6 +30,17 @@
     "lbl:longitude":-117.671374,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 5364514: \"Lake Forest\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/5364514"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85923103 name=El Toro language=und privateuse=variant: \"El Toro was the community's name until it incorporated as Lake Forest in 1991; 1125807783 is the old El Toro point 2.2 km away, not a second settlement.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":33.663538,
     "mps:longitude":-117.671374,
     "mz:hierarchy_label":1,
@@ -191,7 +202,7 @@
     "name:ukr_x_preferred":[
         "\u041b\u0435\u0439\u043a-\u0424\u043e\u0440\u0435\u0441\u0442"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "El Toro"
     ],
     "name:urd_x_preferred":[
@@ -253,7 +264,7 @@
     "wof:concordances":{
         "fct:id":"08c6398c-8f76-11e1-848f-cfd5bf3ef515",
         "fips:code":"0639496",
-        "gn:id":5349936,
+        "gn:id":5364514,
         "gp:id":2405280,
         "qs_pg:id":158767,
         "uscensus:geoid":"0639496",
@@ -290,7 +301,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116395,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lake Forest",
     "wof:parent_id":102080847,
     "wof:placetype":"locality",

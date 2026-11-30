@@ -18,6 +18,12 @@
     "lbl:longitude":-75.23407,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125816647 name=Cynwyd language=und privateuse=variant: \"Cynwyd is one of the two communities joined in Bala-Cynwyd, with its own record 0.5 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":11.0,
@@ -69,9 +75,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0411\u0430\u043b\u0430 \u0421\u0456\u043d\u0432\u0430\u0439\u0434"
-    ],
-    "name:und_x_variant":[
-        "Cynwyd"
     ],
     "name:zho_x_preferred":[
         "\u5df4\u62c9\u8f9b\u5a01\u5fb7"
@@ -134,7 +137,7 @@
         }
     ],
     "wof:id":1125816647,
-    "wof:lastmodified":1690891489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bala-Cynwyd",
     "wof:parent_id":404485475,
     "wof:placetype":"locality",

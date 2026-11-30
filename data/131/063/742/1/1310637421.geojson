@@ -28,6 +28,12 @@
     "lbl:bbox":"-118.30247,46.99071,-118.26247,47.03071",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310637421 name=Hillcrest Siding language=und privateuse=variant: \"Holder's own name with a rail or trade suffix (Siding); the community's earlier name form.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,7 +70,7 @@
     "name:ukr_x_preferred":[
         "\u0413\u0456\u043b\u043b\u043a\u0440\u0435\u0441\u0442"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Hillcrest Siding"
     ],
     "name:vol_x_preferred":[
@@ -93,7 +99,7 @@
         }
     ],
     "wof:id":1310637421,
-    "wof:lastmodified":1566624571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hillcrest",
     "wof:parent_id":102086921,
     "wof:placetype":"locality",

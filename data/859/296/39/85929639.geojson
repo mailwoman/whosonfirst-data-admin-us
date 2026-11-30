@@ -18,6 +18,12 @@
     "lbl:longitude":-105.783309,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85929639 name=QWP language=eng privateuse=variant: \"IATA airport code for the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":39.873946,
     "mps:longitude":-105.783309,
     "mz:hierarchy_label":1,
@@ -51,7 +57,6 @@
         "Winter Park"
     ],
     "name:eng_x_variant":[
-        "QWP",
         "Winterpark"
     ],
     "name:eus_x_preferred":[
@@ -189,7 +194,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Winter Park",
     "wof:parent_id":102085239,
     "wof:placetype":"locality",

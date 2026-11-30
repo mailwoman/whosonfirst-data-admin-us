@@ -18,6 +18,12 @@
     "lbl:longitude":-96.360831,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85973489 name=Platte Valley language=und privateuse=variant: \"Nearest is the Platte Valley precinct centroid record (no concordance) that is also Valley's parent; Platte Valley is Valley's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":41.322273,
     "mps:longitude":-96.360831,
     "mz:hierarchy_label":1,
@@ -125,7 +131,7 @@
     "name:ukr_x_preferred":[
         "\u0412\u0435\u043b\u043b\u0456"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Platte Valley"
     ],
     "name:urd_x_preferred":[
@@ -224,7 +230,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Valley",
     "wof:parent_id":404519991,
     "wof:placetype":"locality",

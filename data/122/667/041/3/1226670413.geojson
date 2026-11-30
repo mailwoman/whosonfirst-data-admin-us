@@ -28,15 +28,23 @@
     "lbl:bbox":"-81.46983,38.04761,-81.42983,38.08761",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226670413 name=Cherokee Station language=und privateuse=variant: \"Bare Cherokee is also a variant of Leewood, so the station form is the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Leewood"
     ],
+    "name:und_x_historical":[
+        "Cherokee Station"
+    ],
     "name:und_x_variant":[
         "Hutton",
-        "Cherokee Station",
         "Cherokee"
     ],
     "src:geom":"geonames",
@@ -63,7 +71,7 @@
         }
     ],
     "wof:id":1226670413,
-    "wof:lastmodified":1566642115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leewood",
     "wof:parent_id":102083335,
     "wof:placetype":"locality",

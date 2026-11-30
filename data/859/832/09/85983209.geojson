@@ -14,6 +14,16 @@
     "lbl:longitude":-82.712823,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85983209 name=Fort Stephenson language=und privateuse=variant: \"A fort, and one that stood at Fremont (Lower Sandusky), not a name of this city.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85983209 name=SKY language=eng privateuse=variant: \"IATA airport code; the namesake Sky is an unrelated Missouri locality 806 km away.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.458946,
     "mps:longitude":-82.712823,
     "mz:hierarchy_label":1,
@@ -66,9 +76,6 @@
     ],
     "name:eng_x_preferred":[
         "Sandusky"
-    ],
-    "name:eng_x_variant":[
-        "SKY"
     ],
     "name:eus_x_preferred":[
         "Sandusky"
@@ -196,9 +203,6 @@
     "name:ukr_x_preferred":[
         "\u0421\u0435\u043d\u0434\u0430\u0441\u043a\u0456"
     ],
-    "name:und_x_variant":[
-        "Fort Stephenson"
-    ],
     "name:urd_x_preferred":[
         "\u0633\u0627\u0646\u062f\u0648\u0633\u06a9\u06cc"
     ],
@@ -303,7 +307,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116014,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sandusky",
     "wof:parent_id":404524561,
     "wof:placetype":"locality",

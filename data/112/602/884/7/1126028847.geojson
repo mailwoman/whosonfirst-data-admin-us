@@ -18,6 +18,12 @@
     "lbl:longitude":-160.06028,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1126028847 name=Kii Landing language=und privateuse=variant: \"Landing form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,7 @@
     "name:swe_x_preferred":[
         "Kii"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Kii Landing"
     ],
     "qs_pg:aaroncc":"US",
@@ -109,7 +115,7 @@
         }
     ],
     "wof:id":1126028847,
-    "wof:lastmodified":1566634976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kii",
     "wof:parent_id":102085457,
     "wof:placetype":"locality",

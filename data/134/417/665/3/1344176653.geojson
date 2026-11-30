@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.70159,38.2404,-75.66159,38.2804",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1344176653 name=Loretto Station language=und privateuse=variant: \"Station form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -70,8 +76,10 @@
     "name:ukr_x_preferred":[
         "\u041b\u043e\u0440\u0435\u0442\u0442\u043e"
     ],
+    "name:und_x_historical":[
+        "Loretto Station"
+    ],
     "name:und_x_variant":[
-        "Loretto Station",
         "Loretta"
     ],
     "name:vol_x_preferred":[
@@ -100,7 +108,7 @@
         }
     ],
     "wof:id":1344176653,
-    "wof:lastmodified":1566610948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loretto",
     "wof:parent_id":102082187,
     "wof:placetype":"locality",

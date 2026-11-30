@@ -29,6 +29,16 @@
     "lbl:bbox":"-81.43317,39.95646,-81.39317,39.99646",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343874477 name=Gibson Station language=und privateuse=variant: \"Station form of the holder's own name; the namesake is an unrelated Virginia locality 420 km away.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1343874477 name=Gibsons Station language=und privateuse=variant: \"Station form of the holder's own name, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -83,10 +93,12 @@
     "name:ukr_x_preferred":[
         "Gibson"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Gibson Station",
-        "Gibsons",
         "Gibsons Station"
+    ],
+    "name:und_x_variant":[
+        "Gibsons"
     ],
     "name:zho_x_preferred":[
         "\u5409\u666e\u68ee\u54c1\u724c"
@@ -116,7 +128,7 @@
         }
     ],
     "wof:id":1343874477,
-    "wof:lastmodified":1613708401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gibson",
     "wof:parent_id":404525417,
     "wof:placetype":"locality",

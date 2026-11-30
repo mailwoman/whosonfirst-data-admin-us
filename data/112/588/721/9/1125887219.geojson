@@ -18,6 +18,12 @@
     "lbl:longitude":-106.67697,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125887219 name=Isleta Indian Reservation language=und privateuse=variant: \"Name of the reservation, not the settlement.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -51,9 +57,6 @@
     ],
     "name:spa_x_preferred":[
         "Pueblo de Isleta"
-    ],
-    "name:und_x_variant":[
-        "Isleta Indian Reservation"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -107,7 +110,7 @@
         }
     ],
     "wof:id":1125887219,
-    "wof:lastmodified":1566635647,
+    "wof:lastmodified":1796066469,
     "wof:name":"Isleta Pueblo",
     "wof:parent_id":102081561,
     "wof:placetype":"locality",

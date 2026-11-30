@@ -28,6 +28,16 @@
     "lbl:bbox":"-81.13538,37.96928,-81.09538,38.00928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1225864227 name=Bowlin language=und privateuse=variant: \"Bowlin is a separate locality in Fayette County 1.0 km away with GeoNames and Wikipedia concordances.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1225864227 name=Bowling language=und privateuse=variant: \"Spelling of the neighbouring Bowlin (1209739775, 1.0 km); the listed nearest is an unrelated Tennessee locality 409 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -146,10 +156,8 @@
         "\u0421\u0435\u0439\u043b\u0435\u043c"
     ],
     "name:und_x_variant":[
-        "Bowlin",
         "Oneal",
-        "New Salem",
-        "Bowling"
+        "New Salem"
     ],
     "name:urd_x_preferred":[
         "\u0633\u06cc\u0644\u0645"
@@ -189,7 +197,7 @@
         }
     ],
     "wof:id":1225864227,
-    "wof:lastmodified":1636499779,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salem",
     "wof:parent_id":102083359,
     "wof:placetype":"locality",

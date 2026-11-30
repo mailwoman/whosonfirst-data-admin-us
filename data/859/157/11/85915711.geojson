@@ -18,6 +18,12 @@
     "lbl:longitude":-165.792862,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915711 name=KQA language=eng privateuse=variant: \"Three-letter airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":54.128954,
     "mps:longitude":-165.792862,
     "mz:hierarchy_label":1,
@@ -46,9 +52,6 @@
     ],
     "name:eng_x_preferred":[
         "Akutan"
-    ],
-    "name:eng_x_variant":[
-        "KQA"
     ],
     "name:eus_x_preferred":[
         "Akutan"
@@ -209,7 +212,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akutan",
     "wof:parent_id":102080625,
     "wof:placetype":"locality",

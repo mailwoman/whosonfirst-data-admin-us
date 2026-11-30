@@ -18,15 +18,18 @@
     "lbl:longitude":-88.61199,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125804205 name=Forest Station language=und privateuse=variant: \"A station named differently from the holder; no evidence it was the settlement's name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "Freemont"
-    ],
-    "name:und_x_variant":[
-        "Forest Station"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -77,7 +80,7 @@
         }
     ],
     "wof:id":1125804205,
-    "wof:lastmodified":1566636038,
+    "wof:lastmodified":1796066469,
     "wof:name":"Freemont",
     "wof:parent_id":102084607,
     "wof:placetype":"locality",

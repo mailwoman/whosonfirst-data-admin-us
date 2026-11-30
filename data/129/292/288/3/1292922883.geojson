@@ -29,14 +29,17 @@
     "lbl:bbox":"-75.35323,40.34844,-75.31323,40.38844",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1292922883 name=Indianfield Church language=und privateuse=variant: \"A church named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Schlichter"
-    ],
-    "name:und_x_variant":[
-        "Indianfield Church"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +66,7 @@
         }
     ],
     "wof:id":1292922883,
-    "wof:lastmodified":1613709551,
+    "wof:lastmodified":1796066469,
     "wof:name":"Schlichter",
     "wof:parent_id":404485045,
     "wof:placetype":"locality",

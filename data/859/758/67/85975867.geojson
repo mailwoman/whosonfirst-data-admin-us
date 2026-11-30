@@ -18,6 +18,12 @@
     "lbl:longitude":-74.208345,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975867 name=Campgaw language=und privateuse=variant: \"Campgaw has its own GeoNames/Wikipedia record 1.8 km away inside Franklin Lakes borough, a distinct section.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.008539,
     "mps:longitude":-74.208345,
     "mz:hierarchy_label":1,
@@ -119,9 +125,6 @@
     "name:ukr_x_preferred":[
         "\u0424\u0440\u0430\u043d\u043a\u043b\u0456\u043d-\u041b\u0435\u0439\u043a\u0441"
     ],
-    "name:und_x_variant":[
-        "Campgaw"
-    ],
     "name:uzb_x_preferred":[
         "Franklin Lakes"
     ],
@@ -208,7 +211,7 @@
         }
     ],
     "wof:id":85975867,
-    "wof:lastmodified":1722116087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Franklin Lakes",
     "wof:parent_id":404477287,
     "wof:placetype":"locality",

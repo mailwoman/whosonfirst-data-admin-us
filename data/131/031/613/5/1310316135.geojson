@@ -29,6 +29,12 @@
     "lbl:bbox":"-78.30002,40.90756,-78.26002,40.94756",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310316135 name=Decatur language=und privateuse=variant: \"Short form of West Decatur, the holder's other name; the namesake is the Decatur Township centroid record.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,9 +44,11 @@
     "name:eng_x_preferred":[
         "Blue Ball"
     ],
-    "name:und_x_variant":[
-        "West Decatur",
+    "name:und_x_historical":[
         "Decatur"
+    ],
+    "name:und_x_variant":[
+        "West Decatur"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -67,7 +75,7 @@
         }
     ],
     "wof:id":1310316135,
-    "wof:lastmodified":1613721606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blue Ball",
     "wof:parent_id":404486785,
     "wof:placetype":"locality",

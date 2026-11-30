@@ -18,6 +18,12 @@
     "lbl:longitude":-141.851715,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85916515 name=CKX language=eng privateuse=variant: \"Three-letter airport code for the holder's airstrip, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":64.116394,
     "mps:longitude":-141.851715,
     "mz:hierarchy_label":1,
@@ -37,9 +43,6 @@
     ],
     "name:eng_x_preferred":[
         "Chicken"
-    ],
-    "name:eng_x_variant":[
-        "CKX"
     ],
     "name:fas_x_preferred":[
         "\u0686\u06cc\u06a9\u0646\u060c \u0622\u0644\u0627\u0633\u06a9\u0627"
@@ -167,7 +170,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chicken",
     "wof:parent_id":102080993,
     "wof:placetype":"locality",

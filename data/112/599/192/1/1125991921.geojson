@@ -18,6 +18,12 @@
     "lbl:longitude":-80.60618,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125991921 name=Springfield language=und privateuse=variant: \"New Springfield was earlier Springfield; the namesake is the Springfield Township record containing it.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -34,7 +40,7 @@
     "name:lld_x_preferred":[
         "New Springfield"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Springfield"
     ],
     "name:vol_x_preferred":[
@@ -94,7 +100,7 @@
         }
     ],
     "wof:id":1125991921,
-    "wof:lastmodified":1690891870,
+    "wof:lastmodified":1796066469,
     "wof:name":"New Springfield",
     "wof:parent_id":404526187,
     "wof:placetype":"locality",

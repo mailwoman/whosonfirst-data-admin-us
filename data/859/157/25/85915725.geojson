@@ -18,6 +18,16 @@
     "lbl:longitude":-162.296086,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915725 name=King Cove Cannery language=und privateuse=variant: \"Holder name plus Cannery: King Cove began as the cannery settlement and this is the form the community was first recorded under.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85915725 name=KVC language=eng privateuse=variant: \"Three-letter airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":55.079157,
     "mps:longitude":-162.296086,
     "mz:hierarchy_label":1,
@@ -60,7 +70,6 @@
         "King Cove"
     ],
     "name:eng_x_variant":[
-        "KVC",
         "King Cv",
         "King's Cove"
     ],
@@ -136,7 +145,7 @@
     "name:ukr_x_preferred":[
         "\u041a\u0456\u043d\u0433-\u041a\u043e\u0443\u0432"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "King Cove Cannery"
     ],
     "name:uzb_x_preferred":[
@@ -210,7 +219,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115931,
+    "wof:lastmodified":1796066469,
     "wof:name":"King Cove",
     "wof:parent_id":102080625,
     "wof:placetype":"locality",

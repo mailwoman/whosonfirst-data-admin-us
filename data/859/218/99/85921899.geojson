@@ -18,6 +18,12 @@
     "lbl:longitude":-121.944821,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85921899 name=Centreville language=und privateuse=variant: \"Centerville was one of the five towns merged into Fremont in 1956; the nearest namesake is an unrelated Illinois record with no concordance.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":37.51377,
     "mps:longitude":-121.944821,
     "mz:hierarchy_label":1,
@@ -254,9 +260,6 @@
     "name:ukr_x_preferred":[
         "\u0424\u0440\u0435\u043c\u043e\u043d\u0442"
     ],
-    "name:und_x_variant":[
-        "Centreville"
-    ],
     "name:urd_x_preferred":[
         "\u0641\u0631\u06cc\u0645\u0648\u0646\u0679\u060c \u06a9\u06cc\u0644\u06cc\u0641\u0648\u0631\u0646\u06cc\u0627"
     ],
@@ -347,7 +350,7 @@
         }
     ],
     "wof:id":85921899,
-    "wof:lastmodified":1722115973,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fremont",
     "wof:parent_id":102086959,
     "wof:placetype":"locality",

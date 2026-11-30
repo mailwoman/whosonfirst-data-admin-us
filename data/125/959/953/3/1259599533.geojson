@@ -29,6 +29,16 @@
     "lbl:bbox":"-97.25002,38.66417,-97.21002,38.70417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1259599533 name=Banner language=und privateuse=variant: \"Elmo was earlier called Banner City and lies in Banner Township, whose centroid is the nearest record.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1259599533 name=Banner City language=und privateuse=variant: \"Earlier name of Elmo, which lies in Banner Township.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +51,7 @@
     "name:fas_x_preferred":[
         "\u0627\u0644\u0645\u0648"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Banner",
         "Banner City"
     ],
@@ -74,7 +84,7 @@
         }
     ],
     "wof:id":1259599533,
-    "wof:lastmodified":1613742650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elmo",
     "wof:parent_id":404502271,
     "wof:placetype":"locality",

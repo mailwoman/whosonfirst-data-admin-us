@@ -29,15 +29,27 @@
     "lbl:bbox":"-81.27955,40.36868,-81.23955,40.40868",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276779549 name=Philadelphia Crossings Station language=und privateuse=variant: \"The holder is itself the station point and also carries Philadelphia Crossing; this is its earlier name.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1276779549 name=Philadelphia Road Station language=und privateuse=variant: \"The holder is itself the station point and also carries Philadelphia Crossing; this is its earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Station 15"
     ],
-    "name:und_x_variant":[
-        "Philadelphia Road Station",
+    "name:und_x_historical":[
         "Philadelphia Crossings Station",
+        "Philadelphia Road Station"
+    ],
+    "name:und_x_variant":[
         "Philadelphia Crossing"
     ],
     "src:geom":"geonames",
@@ -65,7 +77,7 @@
         }
     ],
     "wof:id":1276779549,
-    "wof:lastmodified":1613715035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Station 15",
     "wof:parent_id":404525577,
     "wof:placetype":"locality",

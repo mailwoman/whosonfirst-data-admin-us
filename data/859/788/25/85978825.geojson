@@ -18,6 +18,12 @@
     "lbl:longitude":-79.236634,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85978825 name=JHW language=eng privateuse=variant: \"Airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.097498,
     "mps:longitude":-79.236634,
     "mz:hierarchy_label":1,
@@ -76,9 +82,6 @@
     ],
     "name:eng_x_preferred":[
         "Jamestown"
-    ],
-    "name:eng_x_variant":[
-        "JHW"
     ],
     "name:est_x_preferred":[
         "Jamestown"
@@ -390,7 +393,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116187,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Jamestown",
     "wof:parent_id":404522081,

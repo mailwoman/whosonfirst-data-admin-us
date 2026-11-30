@@ -28,14 +28,17 @@
     "lbl:bbox":"-80.57592,33.86599,-80.53592,33.90599",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1259398171 name=Camden Junction language=und privateuse=variant: \"A rail junction named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Foxville"
-    ],
-    "name:und_x_variant":[
-        "Camden Junction"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -60,7 +63,7 @@
         }
     ],
     "wof:id":1259398171,
-    "wof:lastmodified":1566640998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Foxville",
     "wof:parent_id":102085745,
     "wof:placetype":"locality",

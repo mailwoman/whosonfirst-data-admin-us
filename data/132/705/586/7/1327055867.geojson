@@ -29,13 +29,19 @@
     "lbl:bbox":"-88.99646,38.17838,-88.95646,38.21838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1327055867 name=Elk Prairie language=und privateuse=variant: \"Nearest is the concordance-less record of Elk Prairie Township, which contains Dareville; no second settlement exists.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Dareville"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Elk Prairie"
     ],
     "src:geom":"geonames",
@@ -64,7 +70,7 @@
         }
     ],
     "wof:id":1327055867,
-    "wof:lastmodified":1613703464,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dareville",
     "wof:parent_id":404496503,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-88.98785,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125822507 name=Wrays Store language=und privateuse=variant: \"A store, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -33,9 +39,6 @@
     ],
     "name:fra_x_preferred":[
         "Monkeys Eyebrow"
-    ],
-    "name:und_x_variant":[
-        "Wrays Store"
     ],
     "name:vol_x_preferred":[
         "Monkeys Eyebrow"
@@ -93,7 +96,7 @@
         }
     ],
     "wof:id":1125822507,
-    "wof:lastmodified":1690892396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monkeys Eyebrow",
     "wof:parent_id":102084567,
     "wof:placetype":"locality",

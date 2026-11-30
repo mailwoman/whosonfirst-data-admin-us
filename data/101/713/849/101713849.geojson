@@ -14,6 +14,12 @@
     "lbl:longitude":-80.763517,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101713849 name=Wethersfield language=und privateuse=variant: \"Spelling of Weathersfield, the township containing Mineral Ridge, used as its early post office name; the nearest namesake is an unrelated New York locality.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":41.137597,
     "mps:longitude":-80.763517,
     "mz:hierarchy_label":1,
@@ -91,7 +97,7 @@
     "name:ukr_x_preferred":[
         "\u041c\u0456\u043d\u0435\u0440\u0430\u043b-\u0420\u0438\u0434\u0436"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Wethersfield"
     ],
     "name:vol_x_preferred":[
@@ -177,7 +183,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116265,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mineral Ridge",
     "wof:parent_id":404526225,
     "wof:placetype":"locality",

@@ -29,6 +29,16 @@
     "lbl:bbox":"-94.88718,39.34805,-94.84718,39.38805",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1260199067 name=Beverly Junction language=und privateuse=variant: \"Junction form of the holder's own name; the only namesake is in Kittitas County, Washington.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1260199067 name=Beverly Station language=und privateuse=variant: \"'<holder> Station' form of the holder's own name, the community's earlier railroad-era name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -92,9 +102,9 @@
     "name:ukr_x_preferred":[
         "\u0411\u0435\u0432\u0435\u0440\u043b\u0456"
     ],
-    "name:und_x_variant":[
-        "Beverly Station",
-        "Beverly Junction"
+    "name:und_x_historical":[
+        "Beverly Junction",
+        "Beverly Station"
     ],
     "name:urd_x_preferred":[
         "\u0628\u06cc\u0648\u0631\u0644\u06cc"
@@ -127,7 +137,7 @@
         }
     ],
     "wof:id":1260199067,
-    "wof:lastmodified":1613720533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beverly",
     "wof:parent_id":404517505,
     "wof:placetype":"locality",

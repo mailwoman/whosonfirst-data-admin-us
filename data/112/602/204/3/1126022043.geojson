@@ -18,6 +18,12 @@
     "lbl:longitude":-71.76896,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1126022043 name=Mason Village language=und privateuse=variant: \"Mason Village was the mill village set off from Mason in 1872 as the town of Greenville.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":42.744826,
     "mps:longitude":-71.744791,
     "mz:hierarchy_label":1,
@@ -93,9 +99,6 @@
     "name:ukr_x_preferred":[
         "\u041c\u0435\u0439\u0441\u043e\u043d"
     ],
-    "name:und_x_variant":[
-        "Mason Village"
-    ],
     "name:urd_x_preferred":[
         "\u0645\u06cc\u0633\u0646\u060c \u0646\u06cc\u0648 \u06c1\u06cc\u0645\u067e\u0634\u0627\u0626\u0631"
     ],
@@ -167,7 +170,7 @@
         }
     ],
     "wof:id":1126022043,
-    "wof:lastmodified":1706241075,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mason",
     "wof:parent_id":404476917,
     "wof:placetype":"locality",

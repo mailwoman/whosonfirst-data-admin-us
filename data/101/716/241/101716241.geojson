@@ -16,6 +16,12 @@
     "lbl:longitude":-117.070882,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101716241 name=Riverview language=und privateuse=variant: \"Riverview was the earlier townsite across the Snake River whose post office moved to Adrian; own locality record 1.2 km away\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":43.740707,
     "mps:longitude":-117.070882,
     "mz:hierarchy_label":1,
@@ -126,9 +132,6 @@
     "name:ukr_x_preferred":[
         "\u0415\u0434\u0440\u0456\u0430\u043d"
     ],
-    "name:und_x_variant":[
-        "Riverview"
-    ],
     "name:urd_x_preferred":[
         "\u0627\u06cc\u0688\u0631\u06cc\u0646\u060c \u0627\u0648\u0631\u06cc\u06af\u0648\u0646"
     ],
@@ -203,7 +206,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116363,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adrian",
     "wof:parent_id":102081633,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"-81.40456,40.56451,-81.36456,40.60451",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209634781 name=Zoarville language=und privateuse=variant: \"Nearest is a separate Zoarville locality record (GeoNames 5177735) 0.4 km away in the same township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,8 +42,7 @@
         "Valley Junction"
     ],
     "name:und_x_variant":[
-        "Valley City",
-        "Zoarville"
+        "Valley City"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +69,7 @@
         }
     ],
     "wof:id":1209634781,
-    "wof:lastmodified":1613715871,
+    "wof:lastmodified":1796066469,
     "wof:name":"Valley Junction",
     "wof:parent_id":404524319,
     "wof:placetype":"locality",

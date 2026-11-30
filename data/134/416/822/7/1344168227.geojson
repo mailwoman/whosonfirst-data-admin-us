@@ -29,14 +29,17 @@
     "lbl:bbox":"-68.44947,45.87922,-68.40947,45.91922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1344168227 name=Sherman language=und privateuse=variant: \"Nearest is the 1729 record of Sherman town, but the holder sits in Stacyville localadmin; Sherman is the neighbouring town, a different place.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Sherman Station"
-    ],
-    "name:und_x_variant":[
-        "Sherman"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +66,7 @@
         }
     ],
     "wof:id":1344168227,
-    "wof:lastmodified":1613708036,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sherman Station",
     "wof:parent_id":404474749,
     "wof:placetype":"locality",

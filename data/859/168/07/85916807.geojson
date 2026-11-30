@@ -18,6 +18,12 @@
     "lbl:longitude":-164.021081,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85916807 name=KPN language=eng privateuse=variant: \"Three-letter airport code for the holder's airstrip, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":59.933999,
     "mps:longitude":-164.021081,
     "mz:hierarchy_label":1,
@@ -43,9 +49,6 @@
     ],
     "name:eng_x_preferred":[
         "Kipnuk"
-    ],
-    "name:eng_x_variant":[
-        "KPN"
     ],
     "name:fas_x_preferred":[
         "\u06a9\u06cc\u067e\u0646\u0648\u06a9\u060c \u0622\u0644\u0627\u0633\u06a9\u0627"
@@ -170,7 +173,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115928,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kipnuk",
     "wof:parent_id":102085877,
     "wof:placetype":"locality",

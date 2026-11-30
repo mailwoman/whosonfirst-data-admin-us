@@ -29,16 +29,24 @@
     "lbl:bbox":"-103.54408,43.90304,-103.50408,43.94304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293035687 name=Addie Spur language=und privateuse=variant: \"Rail-spur form of Addie Camp, another name of this same ghost town (holder also carries Addie Camp).\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Kennedyville"
     ],
+    "name:und_x_historical":[
+        "Addie Spur"
+    ],
     "name:und_x_variant":[
         "Addie Camp",
-        "Canadaville",
-        "Addie Spur"
+        "Canadaville"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -65,7 +73,7 @@
         }
     ],
     "wof:id":1293035687,
-    "wof:lastmodified":1613710864,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kennedyville",
     "wof:parent_id":404490901,
     "wof:placetype":"locality",

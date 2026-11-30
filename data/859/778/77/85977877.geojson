@@ -18,6 +18,12 @@
     "lbl:longitude":-73.810885,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85977877 name=Esperanza language=und privateuse=variant: \"Esperanza was a separate planned village absorbed into Athens; the namesake 1598 km away is unrelated.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":42.268304,
     "mps:longitude":-73.810885,
     "mz:hierarchy_label":1,
@@ -55,9 +61,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0415\u0439\u0442\u0435\u043d\u0437"
-    ],
-    "name:und_x_variant":[
-        "Esperanza"
     ],
     "name:urd_x_preferred":[
         "\u0627\u06cc\u062a\u06be\u0646\u0632"
@@ -144,7 +147,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Athens",
     "wof:parent_id":404522477,
     "wof:placetype":"locality",

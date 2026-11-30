@@ -16,6 +16,12 @@
     "lbl:longitude":-88.183529,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101732991 name=ETB language=eng privateuse=variant: \"Three-letter airport code, never the settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":43.420635,
     "mps:longitude":-88.183529,
     "mz:hierarchy_label":1,
@@ -64,7 +70,6 @@
         "West Bend"
     ],
     "name:eng_x_variant":[
-        "ETB",
         "W Bend",
         "W Bnd",
         "West Bend, Town of",
@@ -350,7 +355,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116316,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"West Bend",
     "wof:parent_id":404495617,

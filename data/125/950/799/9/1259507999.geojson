@@ -28,6 +28,12 @@
     "lbl:bbox":"-85.92832,36.30644,-85.88832,36.34644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1259507999 name=Edgefield language=und privateuse=variant: \"Edgefield (gn 4620396) is a separate Smith County locality record 0.6 km from Defeated.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,8 +41,7 @@
         "Defeated"
     ],
     "name:und_x_variant":[
-        "Hoggtown",
-        "Edgefield"
+        "Hoggtown"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -62,7 +67,7 @@
         }
     ],
     "wof:id":1259507999,
-    "wof:lastmodified":1566641424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Defeated",
     "wof:parent_id":102086345,
     "wof:placetype":"locality",

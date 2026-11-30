@@ -29,6 +29,12 @@
     "lbl:bbox":"-84.8119,39.98977,-84.7719,40.02977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1327358175 name=Hollansburgh Station language=und privateuse=variant: \"Station named for the separate village of Hollansburg; no evidence it was the settlement's name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,8 +42,7 @@
         "Glen Karn"
     ],
     "name:und_x_variant":[
-        "Glenkarn",
-        "Hollansburgh Station"
+        "Glenkarn"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +69,7 @@
         }
     ],
     "wof:id":1327358175,
-    "wof:lastmodified":1613703698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glen Karn",
     "wof:parent_id":404523439,
     "wof:placetype":"locality",

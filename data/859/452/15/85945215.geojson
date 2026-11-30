@@ -18,6 +18,16 @@
     "lbl:longitude":-100.017902,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85945215 name=DDC language=eng privateuse=variant: \"Airport code for the holder's airport, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85945215 name=Fort Dodge language=und privateuse=variant: \"85946543 is a census-recognised locality (pop 97, full concordances) 7.8 km east in Grandview Township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":37.76008,
     "mps:longitude":-100.017902,
     "mz:hierarchy_label":1,
@@ -66,7 +76,6 @@
         "Dodge City"
     ],
     "name:eng_x_variant":[
-        "DDC",
         "Dodge Cty"
     ],
     "name:eus_x_preferred":[
@@ -179,9 +188,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0414\u043e\u0434\u0436-\u0421\u0456\u0442\u0456"
-    ],
-    "name:und_x_variant":[
-        "Fort Dodge"
     ],
     "name:urd_x_preferred":[
         "\u0688\u0627\u062c \u0633\u0679\u06cc\u060c \u06a9\u0646\u0633\u0627\u0633"
@@ -384,7 +390,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116014,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Dodge City",
     "wof:parent_id":404503629,

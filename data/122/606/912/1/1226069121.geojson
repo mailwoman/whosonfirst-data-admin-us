@@ -29,6 +29,12 @@
     "lbl:bbox":"-89.69397,36.582,-89.65397,36.622",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226069121 name=Sky language=und privateuse=variant: \"Nearest is a GeoNames-concorded locality (gn 4408921) 2.8 km away in the same Lewis Township, a separate community.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,6 @@
     ],
     "name:und_x_variant":[
         "Warrington",
-        "Sky",
         "Dodds Spur"
     ],
     "src:geom":"geonames",
@@ -83,7 +88,7 @@
         }
     ],
     "wof:id":1226069121,
-    "wof:lastmodified":1613746307,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dodds",
     "wof:parent_id":404517013,
     "wof:placetype":"locality",

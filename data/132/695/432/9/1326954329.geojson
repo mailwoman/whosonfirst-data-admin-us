@@ -28,14 +28,17 @@
     "lbl:bbox":"-85.18524,35.77035,-85.14524,35.81035",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1326954329 name=Winesap language=und privateuse=variant: \"Winesap (gn 4668394) is a separate locality 2.5 km away across the line in Bledsoe County; Old Winesap is the earlier site.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Old Winesap"
-    ],
-    "name:und_x_variant":[
-        "Winesap"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -60,7 +63,7 @@
         }
     ],
     "wof:id":1326954329,
-    "wof:lastmodified":1566607646,
+    "wof:lastmodified":1796066469,
     "wof:name":"Old Winesap",
     "wof:parent_id":102086961,
     "wof:placetype":"locality",

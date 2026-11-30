@@ -29,14 +29,17 @@
     "lbl:bbox":"-78.11113,43.22478,-78.07113,43.26478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1210031975 name=Murray language=und privateuse=variant: \"Nearest Murray record is the hamlet of Murray (variant Sandy Creek) 4.9 km away, a separate settlement from Fancher.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Fancher"
-    ],
-    "name:und_x_variant":[
-        "Murray"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +66,7 @@
         }
     ],
     "wof:id":1210031975,
-    "wof:lastmodified":1613718756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fancher",
     "wof:parent_id":404522939,
     "wof:placetype":"locality",

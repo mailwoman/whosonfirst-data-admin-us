@@ -18,6 +18,12 @@
     "lbl:longitude":-95.10747,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125836671 name=Winthrop Station language=und privateuse=variant: \"'<holder> Station' form of the holder's own name, the community's earlier railroad-era name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -28,7 +34,7 @@
     "name:jpn_x_preferred":[
         "\u30a6\u30a3\u30f3\u30b9\u30ed\u30c3\u30d7"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Winthrop Station"
     ],
     "qs_pg:aaroncc":"US",
@@ -85,7 +91,7 @@
         }
     ],
     "wof:id":1125836671,
-    "wof:lastmodified":1690892999,
+    "wof:lastmodified":1796066469,
     "wof:name":"Winthrop",
     "wof:parent_id":404516443,
     "wof:placetype":"locality",

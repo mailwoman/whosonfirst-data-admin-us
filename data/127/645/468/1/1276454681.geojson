@@ -29,16 +29,25 @@
     "lbl:bbox":"-77.75081,35.48183,-77.71081,35.52183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276454681 name=Great Contentnea Creek language=und privateuse=variant: \"Stream name, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1276454681 name=Great Cotecktney Creek language=und privateuse=variant: \"Stream name, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1276454681 name=Quotankney Creeek language=und privateuse=variant: \"Stream name, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Contentnea"
-    ],
-    "name:und_x_variant":[
-        "Great Cotecktney Creek",
-        "Quotankney Creeek",
-        "Great Contentnea Creek"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +72,7 @@
         }
     ],
     "wof:id":1276454681,
-    "wof:lastmodified":1566620912,
+    "wof:lastmodified":1796066469,
     "wof:name":"Contentnea",
     "wof:parent_id":102080915,
     "wof:placetype":"locality",

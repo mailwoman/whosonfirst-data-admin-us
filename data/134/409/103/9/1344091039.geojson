@@ -29,6 +29,20 @@
     "lbl:bbox":"-84.93163,41.53977,-84.89163,41.57977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1344091039 name=A Bucher Ditch language=und privateuse=variant: \"A drainage ditch name.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1344091039 name=Bucher Ditch language=und privateuse=variant: \"A drainage ditch name.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1344091039 name=Chippewanuck Ditch language=und privateuse=variant: \"A drainage ditch name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,11 +51,6 @@
     ],
     "name:eng_x_preferred":[
         "Clarks Landing"
-    ],
-    "name:und_x_variant":[
-        "Chippewanuck Ditch",
-        "Bucher Ditch",
-        "A Bucher Ditch"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -68,7 +77,7 @@
         }
     ],
     "wof:id":1344091039,
-    "wof:lastmodified":1613706249,
+    "wof:lastmodified":1796066469,
     "wof:name":"Clarks Landing",
     "wof:parent_id":404501509,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-84.71077,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1126042793 name=Altoona Lake language=und privateuse=variant: \"Reservoir name (Allatoona Lake), not a settlement.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -30,9 +36,6 @@
     ],
     "name:eng_x_preferred":[
         "Happy Hollow"
-    ],
-    "name:und_x_variant":[
-        "Altoona Lake"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -85,7 +88,7 @@
         }
     ],
     "wof:id":1126042793,
-    "wof:lastmodified":1566635117,
+    "wof:lastmodified":1796066469,
     "wof:name":"Happy Hollow",
     "wof:parent_id":102082937,
     "wof:placetype":"locality",

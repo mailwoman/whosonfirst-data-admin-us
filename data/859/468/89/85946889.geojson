@@ -14,6 +14,12 @@
     "lbl:longitude":-88.314452,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85946889 name=CEY language=eng privateuse=variant: \"Airport code serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":36.614611,
     "mps:longitude":-88.314452,
     "mz:hierarchy_label":1,
@@ -57,9 +63,6 @@
     ],
     "name:eng_x_preferred":[
         "Murray"
-    ],
-    "name:eng_x_variant":[
-        "CEY"
     ],
     "name:eus_x_preferred":[
         "Murray"
@@ -242,7 +245,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116170,
+    "wof:lastmodified":1796066469,
     "wof:name":"Murray",
     "wof:parent_id":102084395,
     "wof:placetype":"locality",

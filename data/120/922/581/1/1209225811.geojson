@@ -28,14 +28,17 @@
     "lbl:bbox":"-92.78432,31.67239,-92.74432,31.71239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209225811 name=Verda language=und privateuse=variant: \"Verda (also Old Verda) is its own locality in Grant Parish 1.2 km away with a Wikipedia page.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "New Verda"
-    ],
-    "name:und_x_variant":[
-        "Verda"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -54,7 +57,7 @@
         }
     ],
     "wof:id":1209225811,
-    "wof:lastmodified":1566622465,
+    "wof:lastmodified":1796066469,
     "wof:name":"New Verda",
     "wof:parent_id":85633793,
     "wof:placetype":"locality",

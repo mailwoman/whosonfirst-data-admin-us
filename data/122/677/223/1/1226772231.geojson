@@ -28,13 +28,19 @@
     "lbl:bbox":"-78.77557,37.78125,-78.73557,37.82125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226772231 name=Rockfish Depot language=und privateuse=variant: \"Holder's own name with a rail or wharf suffix, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Rockfish"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Rockfish Depot"
     ],
     "src:geom":"geonames",
@@ -61,7 +67,7 @@
         }
     ],
     "wof:id":1226772231,
-    "wof:lastmodified":1566642730,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rockfish",
     "wof:parent_id":102084977,
     "wof:placetype":"locality",

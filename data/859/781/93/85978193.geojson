@@ -18,6 +18,12 @@
     "lbl:longitude":-74.019962,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85978193 name=SWF language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.504619,
     "mps:longitude":-74.019962,
     "mz:hierarchy_label":1,
@@ -63,8 +69,7 @@
         "Newburgh"
     ],
     "name:eng_x_variant":[
-        "Newburgh, Town of",
-        "SWF"
+        "Newburgh, Town of"
     ],
     "name:epo_x_preferred":[
         "Novburgo"
@@ -275,7 +280,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116190,
+    "wof:lastmodified":1796066469,
     "wof:name":"Newburgh",
     "wof:parent_id":404522911,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-92.650814,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85971161 name=Mercyville language=und privateuse=variant: \"Mercyville is its own GeoNames locality 1.8 km away in Easley Township, the older village Elmer succeeded.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":39.957017,
     "mps:longitude":-92.650814,
     "mz:hierarchy_label":1,
@@ -99,9 +105,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0415\u043b\u043c\u0435\u0440"
-    ],
-    "name:und_x_variant":[
-        "Mercyville"
     ],
     "name:urd_x_preferred":[
         "\u0627\u06cc\u0644\u0645\u0631\u060c \u0645\u0633\u0648\u0631\u06cc"
@@ -199,7 +202,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elmer",
     "wof:parent_id":404517729,
     "wof:placetype":"locality",

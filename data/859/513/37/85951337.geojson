@@ -14,6 +14,16 @@
     "lbl:longitude":-85.662014,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85951337 name=Grand Rapids Twp language=eng privateuse=variant: \"Holder is a city with its own localadmin; the same-named township is a separate adjacent municipality that excludes the city, with no locality record of its own.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85951337 name=GRR language=eng privateuse=variant: \"Airport or metro-area IATA code, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.966406,
     "mps:longitude":-85.662014,
     "mz:hierarchy_label":1,
@@ -95,8 +105,6 @@
         "Grand Rapids"
     ],
     "name:eng_x_variant":[
-        "GRR",
-        "Grand Rapids Twp",
         "Grand Rpds",
         "Grandrapids"
     ],
@@ -523,7 +531,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116198,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Grand Rapids",
     "wof:parent_id":404507947,

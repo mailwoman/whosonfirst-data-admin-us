@@ -18,6 +18,12 @@
     "lbl:longitude":-122.007725,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85922187 name=CCR language=eng privateuse=variant: \"Three-letter airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":37.979147,
     "mps:longitude":-122.007725,
     "mz:hierarchy_label":1,
@@ -70,9 +76,6 @@
     ],
     "name:eng_x_preferred":[
         "Concord"
-    ],
-    "name:eng_x_variant":[
-        "CCR"
     ],
     "name:epo_x_preferred":[
         "Concord"
@@ -328,7 +331,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115983,
+    "wof:lastmodified":1796066469,
     "wof:name":"Concord",
     "wof:parent_id":102086225,
     "wof:placetype":"locality",

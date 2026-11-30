@@ -18,15 +18,18 @@
     "lbl:longitude":-82.75044,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125995349 name=Glenita language=und privateuse=variant: \"Glenita is a separate GeoNames locality record 0.5 km away (parented to the country, not the county).\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "Natural Tunnel"
-    ],
-    "name:und_x_variant":[
-        "Glenita"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -79,7 +82,7 @@
         }
     ],
     "wof:id":1125995349,
-    "wof:lastmodified":1566636401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Natural Tunnel",
     "wof:parent_id":102083821,
     "wof:placetype":"locality",

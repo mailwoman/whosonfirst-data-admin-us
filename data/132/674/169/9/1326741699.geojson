@@ -28,6 +28,12 @@
     "lbl:bbox":"-86.86026,31.90515,-86.82026,31.94515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1326741699 name=Ernests Store language=und privateuse=variant: \"A store named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,8 +68,7 @@
         "\u0420\u0438\u0434\u0436\u0432\u0456\u043b\u043b"
     ],
     "name:und_x_variant":[
-        "The Ridge",
-        "Ernests Store"
+        "The Ridge"
     ],
     "name:vol_x_preferred":[
         "Ridgeville"
@@ -91,7 +96,7 @@
         }
     ],
     "wof:id":1326741699,
-    "wof:lastmodified":1566607404,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ridgeville",
     "wof:parent_id":102085503,
     "wof:placetype":"locality",

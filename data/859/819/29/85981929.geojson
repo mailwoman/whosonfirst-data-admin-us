@@ -18,6 +18,12 @@
     "lbl:longitude":-97.622691,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85981929 name=Cavalier Afs language=eng privateuse=variant: \"Cavalier Air Force Station is a military installation outside the city.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":48.793326,
     "mps:longitude":-97.622691,
     "mz:hierarchy_label":1,
@@ -58,9 +64,6 @@
     ],
     "name:eng_x_preferred":[
         "Cavalier"
-    ],
-    "name:eng_x_variant":[
-        "Cavalier Afs"
     ],
     "name:eus_x_preferred":[
         "Cavalier"
@@ -256,7 +259,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115992,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cavalier",
     "wof:parent_id":404481441,
     "wof:placetype":"locality",

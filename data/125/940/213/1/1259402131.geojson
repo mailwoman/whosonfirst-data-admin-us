@@ -29,6 +29,12 @@
     "lbl:bbox":"-73.46929,43.86034,-73.42929,43.90034",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1259402131 name=Ticonderoga language=und privateuse=variant: \"Ticonderoga (census geoid 3673880) is a real separate community 4.7 km south of the Street Road hamlet.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,8 +42,7 @@
         "Street Road"
     ],
     "name:und_x_variant":[
-        "Streetroad",
-        "Ticonderoga"
+        "Streetroad"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +69,7 @@
         }
     ],
     "wof:id":1259402131,
-    "wof:lastmodified":1613742284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Street Road",
     "wof:parent_id":404522389,
     "wof:placetype":"locality",

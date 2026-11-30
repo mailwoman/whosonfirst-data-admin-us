@@ -16,6 +16,12 @@
     "lbl:longitude":-76.304349,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101718641 name=Warwick language=und privateuse=variant: \"Warwick (GeoNames 5218047, 0.5 km north) was a village beside Lititz annexed to the borough; an absorbed separate community.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":40.15378,
     "mps:longitude":-76.304349,
     "mz:hierarchy_label":1,
@@ -89,9 +95,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041b\u0456\u0442\u0456\u0446"
-    ],
-    "name:und_x_variant":[
-        "Warwick"
     ],
     "name:uzb_x_preferred":[
         "Lititz"
@@ -185,7 +188,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116392,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lititz",
     "wof:parent_id":404487191,
     "wof:placetype":"locality",

@@ -29,6 +29,16 @@
     "lbl:bbox":"-90.03735,41.98419,-89.99735,42.02419",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226058791 name=Fay Station language=und privateuse=variant: \"Station form of Fay, half of the holder's own name Argo Fay.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1226058791 name=Fayy Station language=und privateuse=variant: \"Misspelling of Fay Station, a form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,12 +48,14 @@
     "name:fas_x_preferred":[
         "\u0622\u0631\u06af\u0648 \u0641\u06cc"
     ],
+    "name:und_x_historical":[
+        "Fay Station",
+        "Fayy Station"
+    ],
     "name:und_x_variant":[
         "Argo-Fay",
         "Fay",
-        "Fay Station",
-        "Argo",
-        "Fayy Station"
+        "Argo"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -71,7 +83,7 @@
         }
     ],
     "wof:id":1226058791,
-    "wof:lastmodified":1613744211,
+    "wof:lastmodified":1796066469,
     "wof:name":"Argo Fay",
     "wof:parent_id":404497443,
     "wof:placetype":"locality",

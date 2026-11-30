@@ -18,6 +18,12 @@
     "lbl:longitude":-89.615525,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85940007 name=PIA language=eng privateuse=variant: \"Three-letter airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.760609,
     "mps:longitude":-89.615525,
     "mz:hierarchy_label":1,
@@ -88,9 +94,6 @@
     ],
     "name:eng_x_preferred":[
         "Peoria"
-    ],
-    "name:eng_x_variant":[
-        "PIA"
     ],
     "name:epo_x_preferred":[
         "Peoria"
@@ -465,7 +468,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116022,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Peoria",
     "wof:parent_id":404496629,

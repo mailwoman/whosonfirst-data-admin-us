@@ -18,6 +18,12 @@
     "lbl:longitude":-83.16241,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1126000777 name=Galloway Station language=und privateuse=variant: \"'<holder> Station' form of the holder's own name, the community's earlier railroad-era name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -34,7 +40,7 @@
     "name:fra_x_preferred":[
         "Galloway"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Galloway Station"
     ],
     "name:urd_x_preferred":[
@@ -97,7 +103,7 @@
         }
     ],
     "wof:id":1126000777,
-    "wof:lastmodified":1613733242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galloway",
     "wof:parent_id":404523505,
     "wof:placetype":"locality",

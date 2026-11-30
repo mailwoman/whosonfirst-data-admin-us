@@ -18,6 +18,12 @@
     "lbl:longitude":-71.428598,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975081 name=MHT language=eng privateuse=variant: \"FAA/IATA airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.974809,
     "mps:longitude":-71.428598,
     "mz:hierarchy_label":1,
@@ -88,9 +94,6 @@
     ],
     "name:eng_x_preferred":[
         "Manchester"
-    ],
-    "name:eng_x_variant":[
-        "MHT"
     ],
     "name:epo_x_preferred":[
         "Man\u0109estro"
@@ -490,7 +493,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116106,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Manchester",
     "wof:parent_id":404477191,

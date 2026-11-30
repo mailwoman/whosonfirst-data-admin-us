@@ -28,15 +28,21 @@
     "lbl:bbox":"-78.6214,37.57237,-78.5814,37.61237",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343378491 name=New Mount Vinco language=und privateuse=variant: \"New Mount Vinco is its own locality record (gn:4775887) 0.6 km from Mount Vinco.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1343378491 name=Old Mount Vinco language=und privateuse=variant: \"Old Mount Vinco is its own locality record (gn:4777208) 2 km from Mount Vinco.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Mount Vinco"
-    ],
-    "name:und_x_variant":[
-        "New Mount Vinco",
-        "Old Mount Vinco"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -62,7 +68,7 @@
         }
     ],
     "wof:id":1343378491,
-    "wof:lastmodified":1566610202,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mount Vinco",
     "wof:parent_id":102087239,
     "wof:placetype":"locality",

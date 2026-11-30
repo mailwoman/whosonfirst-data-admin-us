@@ -18,6 +18,16 @@
     "lbl:longitude":-74.760766,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975817 name=Hopewell Township language=eng privateuse=variant: \"Separate New Jersey township municipality beside the borough or city holder, not a name of the holder.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85975817 name=Hopewell Twp language=eng privateuse=variant: \"Separate New Jersey township municipality beside the borough or city holder, not a name of the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.390922,
     "mps:longitude":-74.760766,
     "mz:hierarchy_label":1,
@@ -46,10 +56,6 @@
     ],
     "name:eng_x_preferred":[
         "Hopewell"
-    ],
-    "name:eng_x_variant":[
-        "Hopewell Township",
-        "Hopewell Twp"
     ],
     "name:eus_x_preferred":[
         "Hopewell"
@@ -209,7 +215,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hopewell",
     "wof:parent_id":404477465,
     "wof:placetype":"locality",

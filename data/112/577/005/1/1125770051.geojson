@@ -18,6 +18,12 @@
     "lbl:longitude":-87.42748,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125770051 name=Gulf Beach language=und privateuse=variant: \"Gulf Beach is its own locality record in Escambia County 4.5 km west on the same key.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -33,9 +39,6 @@
     ],
     "name:fra_x_preferred":[
         "Perdido Key"
-    ],
-    "name:und_x_variant":[
-        "Gulf Beach"
     ],
     "name:vol_x_preferred":[
         "Perdido Key"
@@ -95,7 +98,7 @@
         }
     ],
     "wof:id":1125770051,
-    "wof:lastmodified":1566639372,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perdido Key",
     "wof:parent_id":102084839,
     "wof:placetype":"locality",

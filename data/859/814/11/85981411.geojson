@@ -18,6 +18,12 @@
     "lbl:longitude":-79.020171,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85981411 name=Lower Campbellton language=und privateuse=variant: \"Lower Campbellton was the Campbellton settlement merged with Cross Creek to form Fayetteville; no record to check.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":35.089222,
     "mps:longitude":-79.020171,
     "mz:hierarchy_label":1,
@@ -213,9 +219,6 @@
     "name:ukr_x_variant":[
         "\u0424\u0435\u0454\u0442\u0432\u0456\u043b\u043b"
     ],
-    "name:und_x_variant":[
-        "Lower Campbellton"
-    ],
     "name:urd_x_preferred":[
         "\u0641\u0627\u0626\u06cc\u0679\u0648\u06cc\u0644\u060c \u0634\u0645\u0627\u0644\u06cc \u06a9\u06cc\u0631\u0648\u0644\u0627\u0626\u0646\u0627"
     ],
@@ -393,7 +396,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116139,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Fayetteville",
     "wof:parent_id":102080897,

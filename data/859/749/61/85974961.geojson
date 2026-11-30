@@ -18,6 +18,12 @@
     "lbl:longitude":-118.267083,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85974961 name=Humboldt City language=und privateuse=variant: \"Humboldt City is a separate ghost-town record (GeoNames 5704973) 15 km from Humboldt River Ranch.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":40.455321,
     "mps:longitude":-118.267083,
     "mz:hierarchy_label":1,
@@ -77,9 +83,6 @@
     "name:ukr_x_preferred":[
         "\u0413\u0443\u043c\u0431\u043e\u043b\u044c\u0434\u0442-\u0420\u0456\u0432\u0435\u0440-\u0420\u0430\u043d\u0447"
     ],
-    "name:und_x_variant":[
-        "Humboldt City"
-    ],
     "qs:a0":"United States",
     "qs:a1":"*Nevada",
     "qs:a1_lc":"32",
@@ -134,7 +137,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Humboldt River Ranch",
     "wof:parent_id":102082641,
     "wof:placetype":"locality",

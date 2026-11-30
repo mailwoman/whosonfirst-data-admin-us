@@ -14,6 +14,12 @@
     "lbl:longitude":-83.471726,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101713209 name=Kremlin Station language=und privateuse=variant: \"Kremlin Station is a railroad station name different from the holder; Wayne's known earlier names are Freeport and Prairie Depot.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.300947,
     "mps:longitude":-83.471726,
     "mz:hierarchy_label":1,
@@ -250,9 +256,6 @@
     "name:ukr_x_preferred":[
         "\u0412\u0435\u0439\u043d"
     ],
-    "name:und_x_variant":[
-        "Kremlin Station"
-    ],
     "name:urd_x_preferred":[
         "\u0648\u06cc\u0646\u060c \u0627\u0648\u06c1\u0627\u0626\u06cc\u0648"
     ],
@@ -363,7 +366,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116265,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wayne",
     "wof:parent_id":404526665,
     "wof:placetype":"locality",

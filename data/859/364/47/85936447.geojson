@@ -18,6 +18,12 @@
     "lbl:longitude":-84.27974,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85936447 name=Cross Keys language=und privateuse=variant: \"Cross Keys was a separate DeKalb crossroads community recorded on both Chamblee and Doraville; the listed namesake is in Alabama.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":33.907605,
     "mps:longitude":-84.27974,
     "mz:hierarchy_label":1,
@@ -122,9 +128,6 @@
     "name:ukr_x_preferred":[
         "\u0414\u043e\u0440\u0430\u0432\u0456\u043b\u043b"
     ],
-    "name:und_x_variant":[
-        "Cross Keys"
-    ],
     "name:urd_x_preferred":[
         "\u0688\u0648\u0631\u0627\u0648\u06cc\u0644\u060c \u062c\u0627\u0631\u062c\u06cc\u0627"
     ],
@@ -203,7 +206,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doraville",
     "wof:parent_id":102084539,
     "wof:placetype":"locality",

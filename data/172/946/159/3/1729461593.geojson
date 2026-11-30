@@ -12,6 +12,13 @@
     "iso:country":"US",
     "lbl:latitude":42.173155,
     "lbl:longitude":-71.046967,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 4948403: \"Randolph\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/4948403"
+        }
+    ],
     "mps:latitude":42.173155,
     "mps:longitude":-71.046967,
     "mz:hierarchy_label":1,
@@ -31,6 +38,9 @@
         85688645
     ],
     "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":4948403
+    },
     "wof:coterminous":[
         404476593
     ],
@@ -47,7 +57,7 @@
         }
     ],
     "wof:id":1729461593,
-    "wof:lastmodified":1613764379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Randolph",
     "wof:parent_id":404476593,
     "wof:placetype":"locality",

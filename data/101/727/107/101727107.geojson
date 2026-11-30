@@ -14,6 +14,12 @@
     "lbl:longitude":-98.470413,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101727107 name=Las Gallinas language=und privateuse=variant: \"Las Gallinas is a separate Atascosa County locality (GeoNames 4705409) 5.3 km from Leming.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":29.06707,
     "mps:longitude":-98.470413,
     "mz:hierarchy_label":1,
@@ -72,9 +78,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041b\u0435\u043c\u0456\u043d\u0433"
-    ],
-    "name:und_x_variant":[
-        "Las Gallinas"
     ],
     "qs:a0":"United States",
     "qs:a1":"*Texas",
@@ -136,7 +139,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116383,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leming",
     "wof:parent_id":102084843,
     "wof:placetype":"locality",

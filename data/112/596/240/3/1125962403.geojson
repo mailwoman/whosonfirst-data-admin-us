@@ -18,6 +18,12 @@
     "lbl:longitude":-118.05582,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125962403 name=Meyers Falls language=und privateuse=variant: \"The holder carries the Kettle Falls Wikidata id, and Kettle Falls stands on the Meyers Falls townsite renamed when the town moved in 1940.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":11.0,
@@ -121,7 +127,7 @@
     "name:ukr_x_preferred":[
         "\u041a\u0435\u0442\u0442\u043b-\u0424\u043e\u043b\u043b\u0441"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Meyers Falls"
     ],
     "name:uzb_x_preferred":[
@@ -186,7 +192,7 @@
         }
     ],
     "wof:id":1125962403,
-    "wof:lastmodified":1690892103,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kettle Valley",
     "wof:parent_id":102085373,
     "wof:placetype":"locality",

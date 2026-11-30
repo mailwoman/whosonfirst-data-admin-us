@@ -14,6 +14,12 @@
     "lbl:longitude":-76.378986,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101719375 name=Hebron language=und privateuse=variant: \"Hebron is a separate census place (geoid 4233504) 1.8 km away in the same township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":40.344548,
     "mps:longitude":-76.378986,
     "mz:hierarchy_label":1,
@@ -84,9 +90,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0415\u0439\u0432\u043e\u043d"
-    ],
-    "name:und_x_variant":[
-        "Hebron"
     ],
     "name:uzb_x_preferred":[
         "Avon"
@@ -174,7 +177,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avon",
     "wof:parent_id":404485817,
     "wof:placetype":"locality",

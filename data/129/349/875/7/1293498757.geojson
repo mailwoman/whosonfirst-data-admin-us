@@ -28,15 +28,23 @@
     "lbl:bbox":"-84.18658,35.72119,-84.14658,35.76119",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293498757 name=Kiser Station language=und privateuse=variant: \"Kiser Station is a railroad or store form of the holder's own name Kiser, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Kiser"
     ],
-    "name:und_x_variant":[
-        "Kizer",
+    "name:und_x_historical":[
         "Kiser Station"
+    ],
+    "name:und_x_variant":[
+        "Kizer"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":1293498757,
-    "wof:lastmodified":1566619892,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiser",
     "wof:parent_id":102087017,
     "wof:placetype":"locality",

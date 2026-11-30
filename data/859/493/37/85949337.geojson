@@ -14,6 +14,12 @@
     "lbl:longitude":-76.958474,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85949337 name=Highland language=und privateuse=variant: \"Nearest Highland is a separate GeoNames locality 0.8 km away in the same county, its own record with its own names.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":38.945199,
     "mps:longitude":-76.958474,
     "mz:hierarchy_label":1,
@@ -109,9 +115,6 @@
     "name:ukr_x_preferred":[
         "\u0411\u0440\u0435\u043d\u0442\u0432\u0443\u0434"
     ],
-    "name:und_x_variant":[
-        "Highland"
-    ],
     "name:urd_x_preferred":[
         "\u0628\u0631\u06cc\u0646\u0679\u0648\u0648\u0688"
     ],
@@ -174,7 +177,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brentwood",
     "wof:parent_id":102082191,
     "wof:placetype":"locality",

@@ -14,6 +14,16 @@
     "lbl:longitude":-86.098415,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85950993 name=HLM language=eng privateuse=variant: \"IATA/FAA airport code, not a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85950993 name=Holland Twp language=eng privateuse=variant: \"Holland Charter Township is a separate municipality bordering the city.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.761961,
     "mps:longitude":-86.098415,
     "mz:hierarchy_label":1,
@@ -57,10 +67,6 @@
     ],
     "name:eng_x_preferred":[
         "Holland"
-    ],
-    "name:eng_x_variant":[
-        "HLM",
-        "Holland Twp"
     ],
     "name:eus_x_preferred":[
         "Holland"
@@ -252,7 +258,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116102,
+    "wof:lastmodified":1796066469,
     "wof:name":"Holland",
     "wof:parent_id":404506669,
     "wof:placetype":"locality",

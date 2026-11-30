@@ -14,6 +14,12 @@
     "lbl:longitude":-78.43116,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101716599 name=Walterstown language=und privateuse=variant: \"Walterstown was the adjoining settlement founded by Jacob Walter and absorbed into Duncansville\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":40.425478,
     "mps:longitude":-78.43116,
     "mz:hierarchy_label":1,
@@ -78,9 +84,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0414\u0430\u043d\u043a\u0430\u043d\u0441\u0432\u0456\u043b\u043b"
-    ],
-    "name:und_x_variant":[
-        "Walterstown"
     ],
     "name:uzb_x_preferred":[
         "Duncansville"
@@ -174,7 +177,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116363,
+    "wof:lastmodified":1796066469,
     "wof:name":"Duncansville",
     "wof:parent_id":404488041,
     "wof:placetype":"locality",

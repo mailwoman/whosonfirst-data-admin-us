@@ -18,6 +18,12 @@
     "lbl:longitude":-78.83725,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125833145 name=Cramer language=und privateuse=variant: \"Stump Creek was the mining town of Cramer before it was renamed; the namesake is a GeoNames-only duplicate 0.6 km away.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -28,7 +34,7 @@
     "name:fra_x_preferred":[
         "Stump Creek"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Cramer"
     ],
     "qs_pg:aaroncc":"US",
@@ -83,7 +89,7 @@
         }
     ],
     "wof:id":1125833145,
-    "wof:lastmodified":1613737437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stump Creek",
     "wof:parent_id":404483503,
     "wof:placetype":"locality",

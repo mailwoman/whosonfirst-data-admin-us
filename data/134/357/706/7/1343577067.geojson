@@ -29,6 +29,12 @@
     "lbl:bbox":"-71.57231,44.62866,-71.53231,44.66866",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343577067 name=Mapleton Station language=und privateuse=variant: \"Holder's own name plus Station.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -77,7 +83,7 @@
     "name:ukr_x_preferred":[
         "\u041c\u0435\u0439\u043f\u043b\u0442\u043e\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Mapleton Station"
     ],
     "name:vol_x_preferred":[
@@ -108,7 +114,7 @@
         }
     ],
     "wof:id":1343577067,
-    "wof:lastmodified":1613707325,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mapleton",
     "wof:parent_id":404477207,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-78.35917,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1126057955 name=Keswick Farm language=und privateuse=variant: \"An estate named after the holder, not the settlement.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -33,9 +39,6 @@
     ],
     "name:lld_x_preferred":[
         "Keswick"
-    ],
-    "name:und_x_variant":[
-        "Keswick Farm"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -89,7 +92,7 @@
         }
     ],
     "wof:id":1126057955,
-    "wof:lastmodified":1690891261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keswick",
     "wof:parent_id":102084933,
     "wof:placetype":"locality",

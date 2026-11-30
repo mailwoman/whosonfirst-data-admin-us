@@ -14,6 +14,16 @@
     "lbl:longitude":-83.681568,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85951957 name=Milan Township language=eng privateuse=variant: \"The holder is an incorporated city outside Milan Township, a separate municipality with its own territory and residents; no gazetteer record of it was found.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85951957 name=Milan Twp language=eng privateuse=variant: \"The holder is an incorporated city outside Milan Township, a separate municipality with its own territory and residents; no gazetteer record of it was found.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.082943,
     "mps:longitude":-83.681568,
     "mz:hierarchy_label":1,
@@ -45,10 +55,6 @@
     ],
     "name:eng_x_preferred":[
         "Milan"
-    ],
-    "name:eng_x_variant":[
-        "Milan Township",
-        "Milan Twp"
     ],
     "name:eus_x_preferred":[
         "Milan"
@@ -205,7 +211,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116044,
+    "wof:lastmodified":1796066469,
     "wof:name":"Milan",
     "wof:parent_id":404506279,
     "wof:placetype":"locality",

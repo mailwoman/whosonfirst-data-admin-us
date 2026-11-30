@@ -18,6 +18,12 @@
     "lbl:longitude":-106.97704,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85929655 name=CSE language=eng privateuse=variant: \"IATA airport code for the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":38.869789,
     "mps:longitude":-106.97704,
     "mz:hierarchy_label":1,
@@ -49,9 +55,6 @@
     ],
     "name:eng_x_preferred":[
         "Crested Butte"
-    ],
-    "name:eng_x_variant":[
-        "CSE"
     ],
     "name:eus_x_preferred":[
         "Crested Butte"
@@ -191,7 +194,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115911,
+    "wof:lastmodified":1796066469,
     "wof:name":"Crested Butte",
     "wof:parent_id":102083377,
     "wof:placetype":"locality",

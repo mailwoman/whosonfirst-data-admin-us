@@ -18,6 +18,12 @@
     "lbl:longitude":-78.915629,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85980565 name=RDU language=eng privateuse=variant: \"IATA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":35.975835,
     "mps:longitude":-78.915629,
     "mz:hierarchy_label":1,
@@ -93,9 +99,6 @@
     ],
     "name:eng_x_preferred":[
         "Durham"
-    ],
-    "name:eng_x_variant":[
-        "RDU"
     ],
     "name:epo_x_preferred":[
         "Durham"
@@ -450,7 +453,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116030,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Durham",
     "wof:parent_id":102080909,

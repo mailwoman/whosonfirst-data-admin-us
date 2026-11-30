@@ -16,6 +16,12 @@
     "lbl:longitude":-81.932304,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101721215 name=SPA language=eng privateuse=variant: \"Airport or location code; the listed namesake is unrelated.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":34.949568,
     "mps:longitude":-81.932304,
     "mz:hierarchy_label":1,
@@ -75,9 +81,6 @@
     ],
     "name:eng_x_preferred":[
         "Spartanburg"
-    ],
-    "name:eng_x_variant":[
-        "SPA"
     ],
     "name:epo_x_preferred":[
         "Spartanburg"
@@ -396,7 +399,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116341,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Spartanburg",
     "wof:parent_id":102085437,

@@ -29,6 +29,12 @@
     "lbl:bbox":"-77.88027,40.31675,-77.84027,40.35675",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1259990621 name=Great Aughwick Creek language=und privateuse=variant: \"A stream name, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,8 +42,7 @@
         "Aughwick"
     ],
     "name:und_x_variant":[
-        "Aughwick Mills",
-        "Great Aughwick Creek"
+        "Aughwick Mills"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +69,7 @@
         }
     ],
     "wof:id":1259990621,
-    "wof:lastmodified":1613741635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aughwick",
     "wof:parent_id":404486043,
     "wof:placetype":"locality",

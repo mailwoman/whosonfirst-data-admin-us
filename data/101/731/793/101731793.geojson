@@ -30,6 +30,17 @@
     "lbl:longitude":-81.630631,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 4801859: \"Charleston\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/4801859"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101731793 name=CRW language=eng privateuse=variant: \"IATA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":38.347262,
     "mps:longitude":-81.630631,
     "mz:hierarchy_label":1,
@@ -120,9 +131,6 @@
     ],
     "name:eng_x_preferred":[
         "Charleston"
-    ],
-    "name:eng_x_variant":[
-        "CRW"
     ],
     "name:epo_x_preferred":[
         "Charleston"
@@ -529,7 +537,7 @@
     "wof:concordances":{
         "fct:id":"08c0d8f2-8f76-11e1-848f-cfd5bf3ef515",
         "fips:code":"5414600",
-        "gn:id":4829378,
+        "gn:id":4801859,
         "gp:id":2423667,
         "loc:id":"n81055346",
         "qs_pg:id":815852,
@@ -567,7 +575,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115917,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Charleston",
     "wof:parent_id":102083335,

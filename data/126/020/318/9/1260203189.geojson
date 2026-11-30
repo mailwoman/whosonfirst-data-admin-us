@@ -29,13 +29,19 @@
     "lbl:bbox":"-75.16516,42.86868,-75.12516,42.90868",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1260203189 name=Winfield language=und privateuse=variant: \"Nearest is the no-concordance Town of Winfield record 1.3 km away; no separate Winfield settlement in the gazetteer.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "East Winfield"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Winfield"
     ],
     "src:geom":"geonames",
@@ -63,7 +69,7 @@
         }
     ],
     "wof:id":1260203189,
-    "wof:lastmodified":1613720380,
+    "wof:lastmodified":1796066469,
     "wof:name":"East Winfield",
     "wof:parent_id":404521199,
     "wof:placetype":"locality",

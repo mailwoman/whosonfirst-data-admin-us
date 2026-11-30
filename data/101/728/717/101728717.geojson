@@ -18,6 +18,12 @@
     "lbl:longitude":-77.260358,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101728717 name=Colchester language=und privateuse=variant: \"Colchester is a historic town across the Occoquan in Fairfax County with its own concorded record.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":38.682118,
     "mps:longitude":-77.260358,
     "mz:hierarchy_label":1,
@@ -91,9 +97,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041e\u043a\u043a\u043e\u0443\u043a\u0432\u0430\u043d"
-    ],
-    "name:und_x_variant":[
-        "Colchester"
     ],
     "name:uzb_x_preferred":[
         "Occoquan"
@@ -176,7 +179,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Occoquan",
     "wof:parent_id":102084937,
     "wof:placetype":"locality",

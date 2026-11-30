@@ -28,15 +28,23 @@
     "lbl:bbox":"-81.31149,37.37012,-81.27149,37.41012",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1360104369 name=Mora Station language=und privateuse=variant: \"Bare Mora is also a variant of McComas, so the station form is the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "McComas"
     ],
-    "name:und_x_variant":[
-        "Mora",
+    "name:und_x_historical":[
         "Mora Station"
+    ],
+    "name:und_x_variant":[
+        "Mora"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -62,7 +70,7 @@
         }
     ],
     "wof:id":1360104369,
-    "wof:lastmodified":1566625350,
+    "wof:lastmodified":1796066469,
     "wof:name":"McComas",
     "wof:parent_id":102082639,
     "wof:placetype":"locality",

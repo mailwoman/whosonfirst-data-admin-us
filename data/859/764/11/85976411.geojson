@@ -18,6 +18,12 @@
     "lbl:longitude":-75.210185,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85976411 name=Fairfield language=und privateuse=variant: \"Nearest is the Fairfield Township record with no concordance, containing Fairton, the township's original settlement.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":39.38033,
     "mps:longitude":-75.210185,
     "mz:hierarchy_label":1,
@@ -89,7 +95,7 @@
     "name:ukr_x_preferred":[
         "\u0424\u0435\u0439\u0440\u0442\u043e\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Fairfield"
     ],
     "name:urd_x_preferred":[
@@ -184,7 +190,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115922,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fairton",
     "wof:parent_id":404478083,
     "wof:placetype":"locality",

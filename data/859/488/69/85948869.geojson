@@ -14,6 +14,12 @@
     "lbl:longitude":-69.652069,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85948869 name=WVL language=eng privateuse=variant: \"airport code, not a settlement name\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":44.55035,
     "mps:longitude":-69.652069,
     "mz:hierarchy_label":1,
@@ -60,9 +66,6 @@
     ],
     "name:eng_x_preferred":[
         "Waterville"
-    ],
-    "name:eng_x_variant":[
-        "WVL"
     ],
     "name:epo_x_preferred":[
         "Waterville"
@@ -391,7 +394,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116124,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Waterville",
     "wof:parent_id":404474983,

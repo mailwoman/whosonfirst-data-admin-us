@@ -16,6 +16,12 @@
     "lbl:longitude":-81.217979,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101732007 name=Abney language=und privateuse=variant: \"Abney is a separate locality in Raleigh County 1.8 km away with GeoNames and Wikipedia concordances.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":37.677177,
     "mps:longitude":-81.217979,
     "mz:hierarchy_label":1,
@@ -87,9 +93,6 @@
     "name:ukr_x_preferred":[
         "\u041a\u043e\u0443\u043b-\u0421\u0456\u0442\u0456"
     ],
-    "name:und_x_variant":[
-        "Abney"
-    ],
     "name:vol_x_preferred":[
         "Coal City"
     ],
@@ -153,7 +156,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Coal City",
     "wof:parent_id":102083349,
     "wof:placetype":"locality",

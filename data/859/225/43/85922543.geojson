@@ -18,6 +18,12 @@
     "lbl:longitude":-120.076345,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85922543 name=MAE language=eng privateuse=variant: \"Airport code; the namesake Mae is an unrelated Washington locality.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":36.964948,
     "mps:longitude":-120.076345,
     "mz:hierarchy_label":1,
@@ -58,9 +64,6 @@
     ],
     "name:eng_x_preferred":[
         "Madera"
-    ],
-    "name:eng_x_variant":[
-        "MAE"
     ],
     "name:epo_x_preferred":[
         "Madera"
@@ -255,7 +258,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Madera",
     "wof:parent_id":102082891,
     "wof:placetype":"locality",

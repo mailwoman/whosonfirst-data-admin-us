@@ -18,6 +18,12 @@
     "lbl:longitude":-161.57643,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915919 name=GNU language=eng privateuse=variant: \"Three-letter airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":59.127801,
     "mps:longitude":-161.57643,
     "mz:hierarchy_label":1,
@@ -61,9 +67,6 @@
     ],
     "name:eng_x_preferred":[
         "Goodnews Bay"
-    ],
-    "name:eng_x_variant":[
-        "GNU"
     ],
     "name:eus_x_preferred":[
         "Goodnews Bay"
@@ -342,7 +345,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goodnews Bay",
     "wof:parent_id":102085877,
     "wof:placetype":"locality",

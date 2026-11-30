@@ -28,6 +28,12 @@
     "lbl:bbox":"-80.76066,39.10537,-80.72066,39.14537",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343786111 name=Saint Clara language=und privateuse=variant: \"Saint Clara is a separate locality 4.6 km away with its own GeoNames id and Wikipedia page.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,9 +42,6 @@
     ],
     "name:fas_x_preferred":[
         "\u0644\u0626\u0648\u067e\u0648\u0644\u062f"
-    ],
-    "name:und_x_variant":[
-        "Saint Clara"
     ],
     "name:urd_x_preferred":[
         "\u0644\u06cc\u0648\u067e\u0648\u0644\u0688"
@@ -67,7 +70,7 @@
         }
     ],
     "wof:id":1343786111,
-    "wof:lastmodified":1566610605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leopold",
     "wof:parent_id":102083347,
     "wof:placetype":"locality",

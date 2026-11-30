@@ -16,6 +16,16 @@
     "lbl:longitude":-76.206156,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101719739 name=Shenandoah Jct language=eng privateuse=variant: \"A railroad junction near Shenandoah, named differently from the holder Shenandoah Heights.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101719739 name=Shenandoah Junction language=eng privateuse=variant: \"A railroad junction near Shenandoah, named differently from the holder; the nearest namesake is an unrelated West Virginia community 215 km away.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.832126,
     "mps:longitude":-76.206156,
     "mz:hierarchy_label":1,
@@ -40,9 +50,7 @@
         "Shenandoah Heights"
     ],
     "name:eng_x_variant":[
-        "Shenandoah Hts",
-        "Shenandoah Jct",
-        "Shenandoah Junction"
+        "Shenandoah Hts"
     ],
     "name:eus_x_preferred":[
         "Shenandoah Heights"
@@ -171,7 +179,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116329,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shenandoah Heights",
     "wof:parent_id":404483851,
     "wof:placetype":"locality",

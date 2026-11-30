@@ -28,6 +28,12 @@
     "lbl:bbox":"-158.4607,59.04772,-158.4207,59.08772",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1243007845 name=Wood River Cannery language=eng privateuse=variant: \"Cannery form of the holder's own name; the settlement was the cannery.\"",
+            "property":"name:eng_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,11 +43,11 @@
     "name:deu_x_preferred":[
         "Wood River"
     ],
+    "name:eng_x_historical":[
+        "Wood River Cannery"
+    ],
     "name:eng_x_preferred":[
         "Wood River"
-    ],
-    "name:eng_x_variant":[
-        "Wood River Cannery"
     ],
     "name:ita_x_preferred":[
         "Wood River"
@@ -93,7 +99,7 @@
         }
     ],
     "wof:id":1243007845,
-    "wof:lastmodified":1566639684,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wood River",
     "wof:parent_id":102080995,
     "wof:placetype":"locality",

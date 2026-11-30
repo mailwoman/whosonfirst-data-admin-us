@@ -18,15 +18,18 @@
     "lbl:longitude":-75.52018,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125859741 name=Zionsville language=und privateuse=variant: \"Zionsville is a separate village 1.5 km from Old Zionsville in Upper Milford Township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "Old Zionsville"
-    ],
-    "name:und_x_variant":[
-        "Zionsville"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -81,7 +84,7 @@
         }
     ],
     "wof:id":1125859741,
-    "wof:lastmodified":1613734880,
+    "wof:lastmodified":1796066469,
     "wof:name":"Old Zionsville",
     "wof:parent_id":404486083,
     "wof:placetype":"locality",

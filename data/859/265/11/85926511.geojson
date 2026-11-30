@@ -30,6 +30,12 @@
     "lbl:longitude":-115.95606,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85926511 name=SAS language=eng privateuse=variant: \"Three-letter airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":33.296574,
     "mps:longitude":-115.95606,
     "mz:hierarchy_label":1,
@@ -60,7 +66,6 @@
         "Salton City"
     ],
     "name:eng_x_variant":[
-        "SAS",
         "Salton Cty",
         "Saltoncity"
     ],
@@ -201,7 +206,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salton City",
     "wof:parent_id":102080869,
     "wof:placetype":"locality",

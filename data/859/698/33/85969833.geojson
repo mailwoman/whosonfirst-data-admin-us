@@ -14,6 +14,12 @@
     "lbl:longitude":-91.052512,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85969833 name=GLH language=eng privateuse=variant: \"Airport code for the airport serving Greenville.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":33.39019,
     "mps:longitude":-91.052512,
     "mz:hierarchy_label":1,
@@ -54,9 +60,6 @@
     ],
     "name:eng_x_preferred":[
         "Greenville"
-    ],
-    "name:eng_x_variant":[
-        "GLH"
     ],
     "name:eus_x_preferred":[
         "Greenville"
@@ -340,7 +343,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116173,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Greenville",
     "wof:parent_id":102086675,

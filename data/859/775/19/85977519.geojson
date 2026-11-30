@@ -18,6 +18,12 @@
     "lbl:longitude":-74.687559,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85977519 name=MSV language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.655153,
     "mps:longitude":-74.687559,
     "mz:hierarchy_label":1,
@@ -52,9 +58,6 @@
     ],
     "name:eng_x_preferred":[
         "Monticello"
-    ],
-    "name:eng_x_variant":[
-        "MSV"
     ],
     "name:epo_x_preferred":[
         "Monticello"
@@ -214,7 +217,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116189,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monticello",
     "wof:parent_id":404523203,
     "wof:placetype":"locality",

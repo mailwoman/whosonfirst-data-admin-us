@@ -31,6 +31,12 @@
     "lbl:longitude":-74.201489,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975999 name=Montclair language=eng privateuse=variant: \"Nearest is the Montclair Township record with no concordance; Montclair proper is the larger town whose centre is distinct from the Upper Montclair section.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.841757,
     "mps:longitude":-74.201489,
     "mz:hierarchy_label":1,
@@ -46,8 +52,7 @@
         "Upper Montclair"
     ],
     "name:eng_x_variant":[
-        "Upr Montclair",
-        "Montclair"
+        "Upr Montclair"
     ],
     "name:est_x_preferred":[
         "Upper Montclair"
@@ -185,7 +190,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Upper Montclair",
     "wof:parent_id":404478047,
     "wof:placetype":"locality",

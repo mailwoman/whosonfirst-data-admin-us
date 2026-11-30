@@ -28,6 +28,12 @@
     "lbl:bbox":"-75.5927,39.30206,-75.5527,39.34206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1259899163 name=Brick Store Landing language=und privateuse=variant: \"Holder name plus Landing, a form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,7 @@
     "name:eng_x_preferred":[
         "Brick Store"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Brick Store Landing"
     ],
     "src:geom":"geonames",
@@ -63,7 +69,7 @@
         }
     ],
     "wof:id":1259899163,
-    "wof:lastmodified":1566641785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brick Store",
     "wof:parent_id":102083891,
     "wof:placetype":"locality",

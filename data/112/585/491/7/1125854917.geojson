@@ -18,6 +18,64 @@
     "lbl:longitude":-111.05231,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125854917 name=Tumacacori-Carmen language=cat privateuse=preferred: \"85918425 is the census place combining Tumacacori and Carmen, a distinct record.\"",
+            "property":"name:cat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125854917 name=Tumacacori-Carmen language=deu privateuse=preferred: \"85918425 is the census place combining Tumacacori and Carmen, a distinct record.\"",
+            "property":"name:deu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125854917 name=Tumacacori-Carmen language=eng privateuse=variant: \"85918425 is the census place combining Tumacacori and Carmen, a distinct record.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125854917 name=Tumacacori-Carmen language=gle privateuse=preferred: \"85918425 is the census place combining Tumacacori and Carmen, a distinct record.\"",
+            "property":"name:gle_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125854917 name=Tumacacori-Carmen language=hrv privateuse=preferred: \"85918425 is the census place combining Tumacacori and Carmen, a distinct record.\"",
+            "property":"name:hrv_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125854917 name=Tumacacori-Carmen language=ita privateuse=variant: \"85918425 is the census place combining Tumacacori and Carmen, a distinct record.\"",
+            "property":"name:ita_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125854917 name=Tumacacori-Carmen language=lld privateuse=preferred: \"85918425 is the census place combining Tumacacori and Carmen, a distinct record.\"",
+            "property":"name:lld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125854917 name=Tumacacori-Carmen language=nan privateuse=preferred: \"85918425 is the census place combining Tumacacori and Carmen, a distinct record.\"",
+            "property":"name:nan_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125854917 name=Tumacacori-Carmen language=nld privateuse=preferred: \"85918425 is the census place combining Tumacacori and Carmen, a distinct record.\"",
+            "property":"name:nld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125854917 name=Tumacacori-Carmen language=pol privateuse=preferred: \"85918425 is the census place combining Tumacacori and Carmen, a distinct record.\"",
+            "property":"name:pol_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125854917 name=Tumacacori-Carmen language=por privateuse=preferred: \"85918425 is the census place combining Tumacacori and Carmen, a distinct record.\"",
+            "property":"name:por_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125854917 name=Tumacacori-Carmen language=spa privateuse=preferred: \"85918425 is the census place combining Tumacacori and Carmen, a distinct record.\"",
+            "property":"name:spa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125854917 name=Tumacacori-Carmen language=srp privateuse=preferred: \"85918425 is the census place combining Tumacacori and Carmen, a distinct record.\"",
+            "property":"name:srp_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1125854917 name=Tumacacori-Carmen language=vol privateuse=preferred: \"85918425 is the census place combining Tumacacori and Carmen, a distinct record.\"",
+            "property":"name:vol_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -25,20 +83,11 @@
     "name:azb_x_preferred":[
         "\u062a\u06cc\u0648\u0645\u0627\u06a9\u0627\u06a9\u0648\u0631\u06cc"
     ],
-    "name:cat_x_preferred":[
-        "Tumacacori-Carmen"
-    ],
     "name:ceb_x_preferred":[
         "Tumacacori"
     ],
-    "name:deu_x_preferred":[
-        "Tumacacori-Carmen"
-    ],
     "name:eng_x_preferred":[
         "Tumacacori"
-    ],
-    "name:eng_x_variant":[
-        "Tumacacori-Carmen"
     ],
     "name:eus_x_preferred":[
         "Tumacacori"
@@ -49,50 +98,17 @@
     "name:fra_x_preferred":[
         "Tumacacori"
     ],
-    "name:gle_x_preferred":[
-        "Tumacacori-Carmen"
-    ],
-    "name:hrv_x_preferred":[
-        "Tumacacori-Carmen"
-    ],
     "name:ita_x_preferred":[
         "Tumacacori"
     ],
-    "name:ita_x_variant":[
-        "Tumacacori-Carmen"
-    ],
-    "name:lld_x_preferred":[
-        "Tumacacori-Carmen"
-    ],
-    "name:nan_x_preferred":[
-        "Tumacacori-Carmen"
-    ],
     "name:new_x_preferred":[
         "\u0924\u0941\u092e\u093e\u0915\u093e\u0915\u094b\u0930\u0940\u0915\u093e\u0930\u094d\u092e\u0947\u0928"
-    ],
-    "name:nld_x_preferred":[
-        "Tumacacori-Carmen"
-    ],
-    "name:pol_x_preferred":[
-        "Tumacacori-Carmen"
-    ],
-    "name:por_x_preferred":[
-        "Tumacacori-Carmen"
-    ],
-    "name:spa_x_preferred":[
-        "Tumacacori-Carmen"
-    ],
-    "name:srp_x_preferred":[
-        "Tumacacori-Carmen"
     ],
     "name:ukr_x_preferred":[
         "\u0422\u0443\u043c\u0430\u043a\u0430\u043a\u043e\u0440\u0456"
     ],
     "name:und_x_variant":[
         "Tomomacori"
-    ],
-    "name:vol_x_preferred":[
-        "Tumacacori-Carmen"
     ],
     "name:zho_x_preferred":[
         "\u5716\u99ac\u5361\u79d1\u88e1"
@@ -149,7 +165,7 @@
         }
     ],
     "wof:id":1125854917,
-    "wof:lastmodified":1690892553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumacacori",
     "wof:parent_id":102086827,
     "wof:placetype":"locality",

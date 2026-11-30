@@ -18,6 +18,12 @@
     "lbl:longitude":-93.657681,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85920729 name=Bradley Depot language=und privateuse=variant: \"Holder's own name plus a railroad generic; the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":33.099472,
     "mps:longitude":-93.657681,
     "mz:hierarchy_label":1,
@@ -113,7 +119,7 @@
     "name:ukr_x_preferred":[
         "\u0411\u0440\u0435\u0434\u043b\u0456"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Bradley Depot"
     ],
     "name:uzb_x_preferred":[
@@ -189,7 +195,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bradley",
     "wof:parent_id":102083235,
     "wof:placetype":"locality",

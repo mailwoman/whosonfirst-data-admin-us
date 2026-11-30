@@ -29,15 +29,23 @@
     "lbl:bbox":"-82.28459,39.30396,-82.24459,39.34396",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209434313 name=Waterloo language=und privateuse=variant: \"Namesake is the Waterloo Township record 2.2 km away that contains Mineral.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Mineral"
     ],
-    "name:und_x_variant":[
-        "Mineral City",
+    "name:und_x_historical":[
         "Waterloo"
+    ],
+    "name:und_x_variant":[
+        "Mineral City"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -65,7 +73,7 @@
         }
     ],
     "wof:id":1209434313,
-    "wof:lastmodified":1613718462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mineral",
     "wof:parent_id":404524837,
     "wof:placetype":"locality",

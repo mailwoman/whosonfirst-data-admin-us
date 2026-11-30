@@ -18,6 +18,12 @@
     "lbl:longitude":-122.273474,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85921923 name=NGZ language=eng privateuse=variant: \"Three-letter airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":37.75478,
     "mps:longitude":-122.273474,
     "mz:hierarchy_label":1,
@@ -64,9 +70,6 @@
     ],
     "name:eng_x_preferred":[
         "Alameda"
-    ],
-    "name:eng_x_variant":[
-        "NGZ"
     ],
     "name:epo_x_preferred":[
         "Alameda"
@@ -309,7 +312,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115988,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alameda",
     "wof:parent_id":102086959,
     "wof:placetype":"locality",

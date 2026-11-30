@@ -14,6 +14,12 @@
     "lbl:longitude":-90.229913,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85969693 name=JAN language=eng privateuse=variant: \"Airport code for the airport serving Jackson.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.30835,
     "mps:longitude":-90.229913,
     "mz:hierarchy_label":1,
@@ -117,9 +123,6 @@
         "Jax",
         "Jksn",
         "Jxn"
-    ],
-    "name:eng_x_variant":[
-        "JAN"
     ],
     "name:epo_x_preferred":[
         "Jackson"
@@ -620,7 +623,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116169,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Jackson",
     "wof:parent_id":102081407,

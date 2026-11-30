@@ -29,15 +29,23 @@
     "lbl:bbox":"-82.32405,41.06728,-82.28405,41.10728",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310229149 name=Semples Siding language=und privateuse=variant: \"Holder's own name with Siding.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Semples"
     ],
-    "name:und_x_variant":[
-        "Semple",
+    "name:und_x_historical":[
         "Semples Siding"
+    ],
+    "name:und_x_variant":[
+        "Semple"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +72,7 @@
         }
     ],
     "wof:id":1310229149,
-    "wof:lastmodified":1613721131,
+    "wof:lastmodified":1796066469,
     "wof:name":"Semples",
     "wof:parent_id":404525323,
     "wof:placetype":"locality",

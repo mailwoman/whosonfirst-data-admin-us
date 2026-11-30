@@ -14,6 +14,12 @@
     "lbl:longitude":-83.702833,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101712037 name=Whiteford language=und privateuse=variant: \"Whiteford was the rival plat beside Sylvania later absorbed into it; nearest namesake is a Michigan township record.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.714949,
     "mps:longitude":-83.702833,
     "mz:hierarchy_label":1,
@@ -134,9 +140,6 @@
     "name:ukr_x_preferred":[
         "\u0421\u0438\u043b\u0432\u0435\u043d\u0456\u044f"
     ],
-    "name:und_x_variant":[
-        "Whiteford"
-    ],
     "name:uzb_x_preferred":[
         "Sylvania"
     ],
@@ -232,7 +235,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sylvania",
     "wof:parent_id":404525353,
     "wof:placetype":"locality",

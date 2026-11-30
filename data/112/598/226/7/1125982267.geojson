@@ -18,6 +18,12 @@
     "lbl:longitude":-93.13354,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125982267 name=Heimsaths Store language=und privateuse=variant: \"A store named differently from Lake Creek, with no evidence it was the settlement's name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -33,9 +39,6 @@
     ],
     "name:fra_x_preferred":[
         "Lake Creek"
-    ],
-    "name:und_x_variant":[
-        "Heimsaths Store"
     ],
     "name:urd_x_preferred":[
         "\u0644\u06cc\u06a9 \u06a9\u0631\u06cc\u06a9\u060c \u0645\u0633\u0648\u0631\u06cc"
@@ -97,7 +100,7 @@
         }
     ],
     "wof:id":1125982267,
-    "wof:lastmodified":1690892165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lake Creek",
     "wof:parent_id":404516369,
     "wof:placetype":"locality",

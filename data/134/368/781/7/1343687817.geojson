@@ -29,14 +29,22 @@
     "lbl:bbox":"-97.46198,39.54944,-97.42198,39.58944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343687817 name=Shirley language=und privateuse=variant: \"Nearest is a 1729-series record with no concordance at the centroid of Shirley Township, which contains the holder; the variant is the holder's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Ames"
     ],
+    "name:und_x_historical":[
+        "Shirley"
+    ],
     "name:und_x_variant":[
-        "Shirley",
         "Elm Creek"
     ],
     "name:vol_x_preferred":[
@@ -71,7 +79,7 @@
         }
     ],
     "wof:id":1343687817,
-    "wof:lastmodified":1613707275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ames",
     "wof:parent_id":404503301,
     "wof:placetype":"locality",

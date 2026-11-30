@@ -29,13 +29,19 @@
     "lbl:bbox":"-86.50472,39.39588,-86.46472,39.43588",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1242714769 name=Hynds Station language=und privateuse=variant: \"Station form of the holder's name before the -dale ending.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Hyndsdale"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Hynds Station"
     ],
     "src:geom":"geonames",
@@ -64,7 +70,7 @@
         }
     ],
     "wof:id":1242714769,
-    "wof:lastmodified":1613740326,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hyndsdale",
     "wof:parent_id":404501397,
     "wof:placetype":"locality",

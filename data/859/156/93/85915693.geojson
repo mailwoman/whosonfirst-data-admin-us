@@ -18,6 +18,12 @@
     "lbl:longitude":-155.501423,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915693 name=RBY language=eng privateuse=variant: \"Three-letter airport location code carried as an English variant, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":64.721693,
     "mps:longitude":-155.501423,
     "mz:hierarchy_label":1,
@@ -49,9 +55,6 @@
     ],
     "name:eng_x_preferred":[
         "Ruby"
-    ],
-    "name:eng_x_variant":[
-        "RBY"
     ],
     "name:eus_x_preferred":[
         "Ruby"
@@ -203,7 +206,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115962,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ruby",
     "wof:parent_id":102081905,
     "wof:placetype":"locality",

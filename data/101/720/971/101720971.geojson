@@ -16,6 +16,12 @@
     "lbl:longitude":-81.771246,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101720971 name=Old Saluda Town language=und privateuse=variant: \"Saluda Old Town is a separate colonial-era site on the Saluda River, not the 1890s county seat; from memory, no record checked.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":34.000924,
     "mps:longitude":-81.771246,
     "mz:hierarchy_label":1,
@@ -108,9 +114,6 @@
     "name:ukr_x_preferred":[
         "\u0421\u0430\u043b\u0443\u0434\u0430"
     ],
-    "name:und_x_variant":[
-        "Old Saluda Town"
-    ],
     "name:vol_x_preferred":[
         "Saluda"
     ],
@@ -177,7 +180,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116375,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saluda",
     "wof:parent_id":102085689,
     "wof:placetype":"locality",

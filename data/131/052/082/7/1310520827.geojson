@@ -29,14 +29,17 @@
     "lbl:bbox":"-72.32202,41.86121,-72.28202,41.90121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310520827 name=Tolland Station language=und privateuse=variant: \"Railroad station named for Tolland that stood at West Willington.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "West Willington"
-    ],
-    "name:und_x_variant":[
-        "Tolland Station"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +66,7 @@
         }
     ],
     "wof:id":1310520827,
-    "wof:lastmodified":1613721647,
+    "wof:lastmodified":1796066469,
     "wof:name":"West Willington",
     "wof:parent_id":404495911,
     "wof:placetype":"locality",

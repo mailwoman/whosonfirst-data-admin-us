@@ -28,6 +28,12 @@
     "lbl:bbox":"-86.18692,33.39928,-86.14692,33.43928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1260301963 name=Barclay Station language=und privateuse=variant: \"Holder's own name plus a railroad suffix; the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -67,7 +73,7 @@
     "name:ukr_x_preferred":[
         "\u0411\u0430\u0440\u043a\u043b\u0430\u0439"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Barclay Station"
     ],
     "src:geom":"geonames",
@@ -93,7 +99,7 @@
         }
     ],
     "wof:id":1260301963,
-    "wof:lastmodified":1566623650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barclay",
     "wof:parent_id":102085517,
     "wof:placetype":"locality",

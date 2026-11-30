@@ -18,6 +18,12 @@
     "lbl:longitude":-159.544795,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915895 name=ANI language=eng privateuse=variant: \"Three-letter airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":61.581313,
     "mps:longitude":-159.544795,
     "mz:hierarchy_label":1,
@@ -61,9 +67,6 @@
     ],
     "name:eng_x_preferred":[
         "Aniak"
-    ],
-    "name:eng_x_variant":[
-        "ANI"
     ],
     "name:eus_x_preferred":[
         "Aniak"
@@ -339,7 +342,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115953,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aniak",
     "wof:parent_id":102085877,
     "wof:placetype":"locality",

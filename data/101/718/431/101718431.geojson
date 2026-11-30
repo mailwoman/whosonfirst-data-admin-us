@@ -16,6 +16,12 @@
     "lbl:longitude":-77.882298,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101718431 name=MUU language=eng privateuse=variant: \"Airport code for the airport serving the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.384761,
     "mps:longitude":-77.882298,
     "mz:hierarchy_label":1,
@@ -40,7 +46,6 @@
         "Mount Union"
     ],
     "name:eng_x_variant":[
-        "MUU",
         "Mount Un",
         "Mt Un",
         "Mt Union",
@@ -181,7 +186,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116389,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mount Union",
     "wof:parent_id":404483287,
     "wof:placetype":"locality",

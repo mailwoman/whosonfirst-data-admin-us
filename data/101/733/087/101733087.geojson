@@ -16,6 +16,12 @@
     "lbl:longitude":-87.862541,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101733087 name=Oak Creek language=und privateuse=variant: \"South Milwaukee was the Oak Creek settlement of the Town of Oak Creek before incorporating in 1892; the nearest record is the separate City of Oak Creek formed from the rest of the town.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":42.911729,
     "mps:longitude":-87.862541,
     "mz:hierarchy_label":1,
@@ -117,7 +123,7 @@
     "name:ukr_x_preferred":[
         "\u0421\u0430\u0443\u0442-\u041c\u0456\u043b\u0443\u043e\u043a\u0456"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Oak Creek"
     ],
     "name:urd_x_preferred":[
@@ -221,7 +227,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116313,
+    "wof:lastmodified":1796066469,
     "wof:name":"South Milwaukee",
     "wof:parent_id":404492093,
     "wof:placetype":"locality",

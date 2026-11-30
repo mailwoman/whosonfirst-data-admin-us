@@ -28,14 +28,17 @@
     "lbl:bbox":"-122.89065,44.71596,-122.85065,44.75596",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1193027209 name=Ore Pacific Crossing language=und privateuse=variant: \"a railroad crossing, not a settlement name\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Shelburn"
-    ],
-    "name:und_x_variant":[
-        "Ore Pacific Crossing"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -60,7 +63,7 @@
         }
     ],
     "wof:id":1193027209,
-    "wof:lastmodified":1566623452,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shelburn",
     "wof:parent_id":102081639,
     "wof:placetype":"locality",

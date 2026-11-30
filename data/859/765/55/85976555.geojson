@@ -18,6 +18,12 @@
     "lbl:longitude":-108.276678,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85976555 name=SVC language=eng privateuse=variant: \"IATA airport code for the holder's airport, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.771225,
     "mps:longitude":-108.276678,
     "mz:hierarchy_label":1,
@@ -57,7 +63,6 @@
         "Silver City"
     ],
     "name:eng_x_variant":[
-        "SVC",
         "Silver Cty",
         "Silvercity"
     ],
@@ -238,7 +243,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115946,
+    "wof:lastmodified":1796066469,
     "wof:name":"Silver City",
     "wof:parent_id":102081167,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-83.70936,36.48119,-83.66936,36.52119",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310125133 name=Combs Station language=und privateuse=variant: \"Combs Station is a railroad or store form of the holder's own name Combs, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,7 +67,7 @@
     "name:swe_x_preferred":[
         "Combs"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Combs Station"
     ],
     "src:geom":"geonames",
@@ -87,7 +93,7 @@
         }
     ],
     "wof:id":1310125133,
-    "wof:lastmodified":1566624250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Combs",
     "wof:parent_id":102086965,
     "wof:placetype":"locality",

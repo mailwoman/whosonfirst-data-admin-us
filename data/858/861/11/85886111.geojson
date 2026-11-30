@@ -14,6 +14,28 @@
     "lbl:latitude":34.008278,
     "lbl:longitude":-117.950254,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85886111 name=\u30c0\u30a6\u30f3\u30bf\u30a6\u30f3\u30fb\u30ed\u30b5\u30f3\u30bc\u30eb\u30b9 language=jpn privateuse=variant: \"These rows read Downtown Los Angeles, a different place about 30 km west of this record in the City of Industry.\"",
+            "property":"name:jpn_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85886111 name=\ub2e4\uc6b4\ud0c0\uc6b4 \ub85c\uc2a4\uc564\uc824\ub808\uc2a4 language=kor privateuse=preferred: \"These rows read Downtown Los Angeles, a different place about 30 km west of this record in the City of Industry.\"",
+            "property":"name:kor_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85886111 name=\u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u041b\u043e\u0441-\u0410\u043d\u0434\u0436\u0435\u043b\u0435\u0441 language=rus privateuse=preferred: \"These rows read Downtown Los Angeles, a different place about 30 km west of this record in the City of Industry.\"",
+            "property":"name:rus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85886111 name=\u0414\u0430\u0443\u043d\u0442\u0430\u0443\u043d \u041b\u043e\u0441-\u0410\u043d\u0434\u0436\u0435\u043b\u0435\u0441\u0430 language=ukr privateuse=preferred: \"These rows read Downtown Los Angeles, a different place about 30 km west of this record in the City of Industry.\"",
+            "property":"name:ukr_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85886111 name=\u6d1b\u6749\u78ef\u5e02\u4e2d\u5fc3 language=zho privateuse=preferred: \"These rows read Downtown Los Angeles, a different place about 30 km west of this record in the City of Industry.\"",
+            "property":"name:zho_x_preferred"
+        }
+    ],
     "mps:latitude":34.016231,
     "mps:longitude":-117.940976,
     "mz:hierarchy_label":0,
@@ -40,26 +62,11 @@
     "name:jpn_x_preferred":[
         "\u30c0\u30a6\u30f3\u30bf\u30a6\u30f3"
     ],
-    "name:jpn_x_variant":[
-        "\u30c0\u30a6\u30f3\u30bf\u30a6\u30f3\u30fb\u30ed\u30b5\u30f3\u30bc\u30eb\u30b9"
-    ],
-    "name:kor_x_preferred":[
-        "\ub2e4\uc6b4\ud0c0\uc6b4 \ub85c\uc2a4\uc564\uc824\ub808\uc2a4"
-    ],
     "name:lim_x_preferred":[
         "Downtown"
     ],
-    "name:rus_x_preferred":[
-        "\u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u041b\u043e\u0441-\u0410\u043d\u0434\u0436\u0435\u043b\u0435\u0441"
-    ],
     "name:swe_x_preferred":[
         "Downtown"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0414\u0430\u0443\u043d\u0442\u0430\u0443\u043d \u041b\u043e\u0441-\u0410\u043d\u0434\u0436\u0435\u043b\u0435\u0441\u0430"
-    ],
-    "name:zho_x_preferred":[
-        "\u6d1b\u6749\u78ef\u5e02\u4e2d\u5fc3"
     ],
     "qs:gn_adm0_cc":"US",
     "qs:gn_fcode":"PPL",
@@ -132,7 +139,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690886885,
+    "wof:lastmodified":1796066469,
     "wof:name":"Downtown",
     "wof:parent_id":85923581,
     "wof:placetype":"neighbourhood",

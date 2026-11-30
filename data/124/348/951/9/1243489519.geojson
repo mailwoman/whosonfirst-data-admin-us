@@ -28,6 +28,12 @@
     "lbl:bbox":"-117.17462,47.01462,-117.13462,47.05462",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1243489519 name=Eden Station language=und privateuse=variant: \"Railroad form of the holder's own name, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -112,7 +118,7 @@
     "name:swe_x_preferred":[
         "Eden"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Eden Station"
     ],
     "name:vol_x_preferred":[
@@ -141,7 +147,7 @@
         }
     ],
     "wof:id":1243489519,
-    "wof:lastmodified":1566640246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eden",
     "wof:parent_id":102085369,
     "wof:placetype":"locality",

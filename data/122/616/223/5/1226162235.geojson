@@ -29,15 +29,23 @@
     "lbl:bbox":"-84.55384,39.74005,-84.51384,39.78005",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226162235 name=Twin language=und privateuse=variant: \"Nearest is the Twin Township centroid record containing New Lexington; Twin was its post office name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "New Lexington"
     ],
-    "name:und_x_variant":[
-        "Lexington",
+    "name:und_x_historical":[
         "Twin"
+    ],
+    "name:und_x_variant":[
+        "Lexington"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +72,7 @@
         }
     ],
     "wof:id":1226162235,
-    "wof:lastmodified":1613744013,
+    "wof:lastmodified":1796066469,
     "wof:name":"New Lexington",
     "wof:parent_id":404525825,
     "wof:placetype":"locality",

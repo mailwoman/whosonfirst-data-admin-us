@@ -28,6 +28,12 @@
     "lbl:bbox":"-82.04568,37.63344,-82.00568,37.67344",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226061871 name=Calico language=und privateuse=variant: \"Calico is a separate locality in Mingo County 2.4 km away with GeoNames and Wikidata concordances.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,9 +42,6 @@
     ],
     "name:fas_x_preferred":[
         "\u067e\u0627\u06cc"
-    ],
-    "name:und_x_variant":[
-        "Calico"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +67,7 @@
         }
     ],
     "wof:id":1226061871,
-    "wof:lastmodified":1566642851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pie",
     "wof:parent_id":102082629,
     "wof:placetype":"locality",

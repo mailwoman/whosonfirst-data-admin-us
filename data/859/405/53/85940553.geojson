@@ -18,6 +18,12 @@
     "lbl:longitude":-88.044485,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85940553 name=Runyontown language=und privateuse=variant: \"Runyontown was a separate 1830s plat by Armstead Runyon north of Lockport, later absorbed; no gazetteer record exists for it.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.58836,
     "mps:longitude":-88.044485,
     "mz:hierarchy_label":1,
@@ -128,9 +134,6 @@
     "name:ukr_x_preferred":[
         "\u041b\u043e\u043a\u043f\u043e\u0440\u0442"
     ],
-    "name:und_x_variant":[
-        "Runyontown"
-    ],
     "name:urd_x_preferred":[
         "\u0644\u0627\u06a9 \u067e\u0648\u0631\u0679\u060c \u0627\u0644\u06cc\u0646\u0648\u0627\u0626\u06d2"
     ],
@@ -234,7 +237,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lockport",
     "wof:parent_id":404499145,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-74.158554,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975481 name=Totowa language=und privateuse=variant: \"Totowa is a separate borough with its own record 5.6 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":40.913154,
     "mps:longitude":-74.158554,
     "mz:hierarchy_label":1,
@@ -260,9 +266,6 @@
     "name:ukr_x_preferred":[
         "\u041f\u0430\u0442\u0435\u0440\u0441\u043e\u043d"
     ],
-    "name:und_x_variant":[
-        "Totowa"
-    ],
     "name:urd_x_preferred":[
         "\u067e\u06cc\u0679\u0631\u0633\u0646\u060c \u0646\u06cc\u0648 \u062c\u0631\u0633\u06cc"
     ],
@@ -465,7 +468,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115943,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Paterson",
     "wof:parent_id":404477819,

@@ -14,6 +14,12 @@
     "lbl:longitude":-88.704986,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85969517 name=MEI language=eng privateuse=variant: \"Airport code for the airport serving Meridian.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.384975,
     "mps:longitude":-88.704986,
     "mz:hierarchy_label":1,
@@ -83,9 +89,6 @@
     ],
     "name:eng_x_unknown":[
         "Mdn"
-    ],
-    "name:eng_x_variant":[
-        "MEI"
     ],
     "name:eus_x_preferred":[
         "Meridian"
@@ -374,7 +377,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116027,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Meridian",
     "wof:parent_id":102085897,

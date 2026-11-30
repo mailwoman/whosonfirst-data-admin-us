@@ -28,6 +28,12 @@
     "lbl:bbox":"-81.02872,32.40769,-80.98872,32.44769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1327150883 name=Okeetee Station language=und privateuse=variant: \"Holder also carries bare variant Okeetee, so the settlement itself was Okeetee before Switzerland.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,8 +52,10 @@
     "name:swe_x_preferred":[
         "Switzerland"
     ],
+    "name:und_x_historical":[
+        "Okeetee Station"
+    ],
     "name:und_x_variant":[
-        "Okeetee Station",
         "Okeetee"
     ],
     "src:geom":"geonames",
@@ -74,7 +82,7 @@
         }
     ],
     "wof:id":1327150883,
-    "wof:lastmodified":1566607775,
+    "wof:lastmodified":1796066469,
     "wof:name":"Switzerland",
     "wof:parent_id":102085563,
     "wof:placetype":"locality",

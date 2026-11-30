@@ -18,6 +18,12 @@
     "lbl:longitude":-82.46682,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125819309 name=Marrowbone Coal Mine language=und privateuse=variant: \"A coal mine, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -27,9 +33,6 @@
     ],
     "name:fra_x_preferred":[
         "Lookout"
-    ],
-    "name:und_x_variant":[
-        "Marrowbone Coal Mine"
     ],
     "name:zho_x_preferred":[
         "\u76e7\u8003\u7279"
@@ -82,7 +85,7 @@
         }
     ],
     "wof:id":1125819309,
-    "wof:lastmodified":1690891420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lookout",
     "wof:parent_id":102085449,
     "wof:placetype":"locality",

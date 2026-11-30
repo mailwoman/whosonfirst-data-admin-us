@@ -28,15 +28,23 @@
     "lbl:bbox":"-85.40635,34.43009,-85.36635,34.47009",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293608987 name=Raccoon Station language=und privateuse=variant: \"Berryton was earlier Raccoon Mills; Raccoon Station is its earlier railroad name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Berryton"
     ],
-    "name:und_x_variant":[
-        "Raccoon Mills",
+    "name:und_x_historical":[
         "Raccoon Station"
+    ],
+    "name:und_x_variant":[
+        "Raccoon Mills"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -62,7 +70,7 @@
         }
     ],
     "wof:id":1293608987,
-    "wof:lastmodified":1566620246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Berryton",
     "wof:parent_id":102082983,
     "wof:placetype":"locality",

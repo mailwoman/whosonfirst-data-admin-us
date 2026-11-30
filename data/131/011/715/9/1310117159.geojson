@@ -29,14 +29,17 @@
     "lbl:bbox":"-92.15266,43.47913,-92.11266,43.51913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310117159 name=Granger language=und privateuse=variant: \"1243191907 Granger is a GeoNames locality in Bristol Township, Minnesota, 0.6 km across the state line.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Florenceville"
-    ],
-    "name:und_x_variant":[
-        "Granger"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -62,7 +65,7 @@
         }
     ],
     "wof:id":1310117159,
-    "wof:lastmodified":1566624667,
+    "wof:lastmodified":1796066469,
     "wof:name":"Florenceville",
     "wof:parent_id":102086659,
     "wof:placetype":"locality",

@@ -30,6 +30,20 @@
     "lbl:longitude":-97.255546,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101723469 name=Bruceville language=eng privateuse=variant: \"Bruceville was a separate town that merged with Eddy to form Bruceville-Eddy; the nearest record is an unrelated Bruceville in Tennessee.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101723469 name=Bruceville language=und privateuse=variant: \"Bruceville was a separate town that merged with Eddy to form Bruceville-Eddy; the nearest record is an unrelated Bruceville in Tennessee.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101723469 name=Eddy language=und privateuse=variant: \"Eddy (gn 4688220) is its own locality record 1.2 km away, one of the two towns merged into Bruceville-Eddy.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":31.304771,
     "mps:longitude":-97.255546,
     "mz:hierarchy_label":1,
@@ -66,8 +80,7 @@
         "Bruceville-Eddy"
     ],
     "name:eng_x_variant":[
-        "Bruceville Eddy",
-        "Bruceville"
+        "Bruceville Eddy"
     ],
     "name:eus_x_preferred":[
         "Bruceville-Eddy"
@@ -131,10 +144,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0411\u0440\u044e\u0441\u0432\u0456\u043b\u043b-\u0415\u0434\u0434\u0456"
-    ],
-    "name:und_x_variant":[
-        "Bruceville",
-        "Eddy"
     ],
     "name:uzb_x_preferred":[
         "Bruceville-Eddy"
@@ -222,7 +231,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116402,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bruceville-Eddy",
     "wof:parent_id":102085007,
     "wof:placetype":"locality",

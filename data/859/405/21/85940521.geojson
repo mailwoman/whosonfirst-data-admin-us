@@ -18,6 +18,12 @@
     "lbl:longitude":-88.210709,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85940521 name=Troy language=und privateuse=variant: \"Nearest namesake is a 1729 township-centroid record with no concordance for the civil township containing the holder, not a second settlement.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":41.518846,
     "mps:longitude":-88.210709,
     "mz:hierarchy_label":1,
@@ -95,7 +101,7 @@
     "name:ukr_x_preferred":[
         "\u0428\u043e\u0440\u0432\u0443\u0434"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Troy"
     ],
     "name:vie_x_preferred":[
@@ -190,7 +196,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shorewood",
     "wof:parent_id":404499223,
     "wof:placetype":"locality",

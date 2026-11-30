@@ -18,6 +18,12 @@
     "lbl:longitude":-85.968781,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85914551 name=TOI language=eng privateuse=variant: \"IATA/FAA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":31.79822,
     "mps:longitude":-85.968781,
     "mz:hierarchy_label":1,
@@ -58,9 +64,6 @@
     ],
     "name:eng_x_preferred":[
         "Troy"
-    ],
-    "name:eng_x_variant":[
-        "TOI"
     ],
     "name:eus_x_preferred":[
         "Troy"
@@ -242,7 +245,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Troy",
     "wof:parent_id":102085619,
     "wof:placetype":"locality",

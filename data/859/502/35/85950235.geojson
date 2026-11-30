@@ -14,6 +14,12 @@
     "lbl:longitude":-76.617245,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85950235 name=Timonium Station language=und privateuse=variant: \"The station of Timonium, the neighbouring community, not a name of Lutherville.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":39.422337,
     "mps:longitude":-76.617245,
     "mz:hierarchy_label":1,
@@ -94,9 +100,6 @@
     "name:ukr_x_preferred":[
         "\u041b\u044e\u0442\u0435\u0440\u0432\u0456\u043b\u043b"
     ],
-    "name:und_x_variant":[
-        "Timonium Station"
-    ],
     "name:urd_x_preferred":[
         "\u0644\u0648\u062a\u06be\u0631\u0648\u06cc\u0644\u060c \u0645\u06cc\u0631\u06cc \u0644\u06cc\u0646\u0688"
     ],
@@ -165,7 +168,7 @@
         }
     ],
     "wof:id":85950235,
-    "wof:lastmodified":1722115937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lutherville",
     "wof:parent_id":102082193,
     "wof:placetype":"locality",

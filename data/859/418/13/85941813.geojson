@@ -18,6 +18,17 @@
     "lbl:longitude":-87.346784,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 4920607: \"Gary\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/4920607"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85941813 name=GYY language=eng privateuse=variant: \"IATA airport code for the holder's airport, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.589885,
     "mps:longitude":-87.346784,
     "mz:hierarchy_label":1,
@@ -86,7 +97,6 @@
         "Gary"
     ],
     "name:eng_x_variant":[
-        "GYY",
         "Gary City"
     ],
     "name:epo_x_preferred":[
@@ -434,7 +444,7 @@
     "wof:concordances":{
         "fct:id":"08c3ccec-8f76-11e1-848f-cfd5bf3ef515",
         "fips:code":"1827000",
-        "gn:id":4693088,
+        "gn:id":4920607,
         "gp:id":2409153,
         "qs_pg:id":154921,
         "uscensus:geoid":"1827000",
@@ -466,7 +476,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116136,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Gary",
     "wof:parent_id":404501857,

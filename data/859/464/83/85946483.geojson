@@ -14,6 +14,12 @@
     "lbl:longitude":-95.744517,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85946483 name=Hampden language=und privateuse=variant: \"Hampden was a separate 1855 colony townsite across the Neosho from Burlington; the nearest record is the Hampden Township centroid.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":38.192581,
     "mps:longitude":-95.744517,
     "mz:hierarchy_label":1,
@@ -133,9 +139,6 @@
     "name:ukr_x_preferred":[
         "\u0411\u0435\u0440\u043b\u0456\u043d\u0433\u0442\u043e\u043d"
     ],
-    "name:und_x_variant":[
-        "Hampden"
-    ],
     "name:urd_x_preferred":[
         "\u0628\u0631\u0644\u0646\u06af\u0679\u0646\u060c \u06a9\u0646\u0633\u0627\u0633"
     ],
@@ -244,7 +247,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116012,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burlington",
     "wof:parent_id":404503331,
     "wof:placetype":"locality",

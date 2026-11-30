@@ -14,6 +14,12 @@
     "lbl:longitude":-94.548029,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85972467 name=Linden language=und privateuse=variant: \"Gladstone was the community of Linden before its 1952 incorporation; the nearest namesake is in Atchison County 165 km away and unrelated.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":39.214596,
     "mps:longitude":-94.548029,
     "mz:hierarchy_label":1,
@@ -127,7 +133,7 @@
     "name:ukr_x_preferred":[
         "\u0413\u043b\u0430\u0434\u0441\u0442\u043e\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Linden"
     ],
     "name:urd_x_preferred":[
@@ -228,7 +234,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gladstone",
     "wof:parent_id":404516715,
     "wof:placetype":"locality",

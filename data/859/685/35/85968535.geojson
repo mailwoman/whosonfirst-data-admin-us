@@ -18,6 +18,12 @@
     "lbl:longitude":-95.783404,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85968535 name=MML language=eng privateuse=variant: \"Airport code for the airport serving Marshall.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":44.441155,
     "mps:longitude":-95.783404,
     "mz:hierarchy_label":1,
@@ -52,9 +58,6 @@
     ],
     "name:eng_x_preferred":[
         "Marshall"
-    ],
-    "name:eng_x_variant":[
-        "MML"
     ],
     "name:eus_x_preferred":[
         "Marshall"
@@ -253,7 +256,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marshall",
     "wof:parent_id":404512661,
     "wof:placetype":"locality",

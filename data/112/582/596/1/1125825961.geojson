@@ -18,6 +18,12 @@
     "lbl:longitude":-84.26799,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125825961 name=Brush Creek Station language=und privateuse=variant: \"A station named differently from the holder; no evidence it was the settlement's name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -30,9 +36,6 @@
     ],
     "name:rus_x_preferred":[
         "\u041e\u0440\u043b\u0430\u043d\u0434\u043e"
-    ],
-    "name:und_x_variant":[
-        "Brush Creek Station"
     ],
     "name:zho_x_preferred":[
         "\u5967\u862d\u591a"
@@ -87,7 +90,7 @@
         }
     ],
     "wof:id":1125825961,
-    "wof:lastmodified":1690892437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orlando",
     "wof:parent_id":102085549,
     "wof:placetype":"locality",

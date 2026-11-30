@@ -29,6 +29,12 @@
     "lbl:bbox":"-80.27395,40.00507,-80.23395,40.04507",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293020149 name=Conger language=und privateuse=variant: \"Conger 1310512665 is a separate GeoNames locality 0.6 km away in the same township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,8 +42,7 @@
         "Plumbsock"
     ],
     "name:und_x_variant":[
-        "Lindleys Mills",
-        "Conger"
+        "Lindleys Mills"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +69,7 @@
         }
     ],
     "wof:id":1293020149,
-    "wof:lastmodified":1613711222,
+    "wof:lastmodified":1796066469,
     "wof:name":"Plumbsock",
     "wof:parent_id":404487807,
     "wof:placetype":"locality",

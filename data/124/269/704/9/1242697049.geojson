@@ -29,6 +29,12 @@
     "lbl:bbox":"-84.70301,39.96922,-84.66301,40.00922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1242697049 name=Junction language=und privateuse=variant: \"Generic rail junction name; the namesake locality is an unrelated place 135 km away and nothing shows it named Hewitt.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -83,9 +89,6 @@
     "name:ukr_x_preferred":[
         "\u0413'\u044e\u0457\u0442\u0442"
     ],
-    "name:und_x_variant":[
-        "Junction"
-    ],
     "name:vol_x_preferred":[
         "Hewitt"
     ],
@@ -117,7 +120,7 @@
         }
     ],
     "wof:id":1242697049,
-    "wof:lastmodified":1613739350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hewitt",
     "wof:parent_id":404524477,
     "wof:placetype":"locality",

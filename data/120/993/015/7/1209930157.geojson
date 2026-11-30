@@ -29,15 +29,23 @@
     "lbl:bbox":"-83.47354,41.52422,-83.43354,41.56422",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209930157 name=Latcha Station language=und privateuse=variant: \"Holder's own name with Station.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Latcha"
     ],
+    "name:und_x_historical":[
+        "Latcha Station"
+    ],
     "name:und_x_variant":[
         "Latchay",
-        "Latcha Station",
         "Latchie"
     ],
     "src:geom":"geonames",
@@ -65,7 +73,7 @@
         }
     ],
     "wof:id":1209930157,
-    "wof:lastmodified":1613717288,
+    "wof:lastmodified":1796066469,
     "wof:name":"Latcha",
     "wof:parent_id":404526741,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-91.62121,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85948603 name=Cypre-Mort Station language=und privateuse=variant: \"Station named for Cypremort, a separate locality (1292929733), not for Sorrel.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":29.888763,
     "mps:longitude":-91.62121,
     "mz:hierarchy_label":1,
@@ -72,9 +78,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0421\u043e\u0440\u0440\u0435\u043b"
-    ],
-    "name:und_x_variant":[
-        "Cypre-Mort Station"
     ],
     "qs:a0":"United States",
     "qs:a1":"*Louisiana",
@@ -136,7 +139,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116129,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sorrel",
     "wof:parent_id":102084873,
     "wof:placetype":"locality",

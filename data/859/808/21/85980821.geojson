@@ -18,6 +18,12 @@
     "lbl:longitude":-81.682607,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85980821 name=MRN language=eng privateuse=variant: \"IATA code of Foothills Regional Airport at Morganton.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":35.741394,
     "mps:longitude":-81.682607,
     "mz:hierarchy_label":1,
@@ -58,9 +64,6 @@
     ],
     "name:eng_x_preferred":[
         "Morganton"
-    ],
-    "name:eng_x_variant":[
-        "MRN"
     ],
     "name:eus_x_preferred":[
         "Morganton"
@@ -209,7 +212,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Morganton",
     "wof:parent_id":102080903,
     "wof:placetype":"locality",

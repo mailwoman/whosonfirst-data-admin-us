@@ -18,6 +18,12 @@
     "lbl:longitude":-94.386,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85921431 name=FSM language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":35.372017,
     "mps:longitude":-94.386,
     "mz:hierarchy_label":1,
@@ -84,7 +90,6 @@
         "Fort Smith"
     ],
     "name:eng_x_variant":[
-        "FSM",
         "Fortsmith",
         "Ft Smith",
         "Ft. Smith"
@@ -416,7 +421,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116143,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Fort Smith",
     "wof:parent_id":102082025,

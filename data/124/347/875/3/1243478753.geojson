@@ -29,14 +29,17 @@
     "lbl:bbox":"-86.12025,38.2834,-86.08025,38.3234",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1243478753 name=New Salisbury language=und privateuse=variant: \"85942631 is the census-recognized community of New Salisbury 1.4 km north.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Corydon Junction"
-    ],
-    "name:und_x_variant":[
-        "New Salisbury"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +67,7 @@
         }
     ],
     "wof:id":1243478753,
-    "wof:lastmodified":1613739515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Corydon Junction",
     "wof:parent_id":404500897,
     "wof:placetype":"locality",

@@ -18,6 +18,16 @@
     "lbl:longitude":-73.205226,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85931245 name=Bethlehem Green Historic District language=eng privateuse=variant: \"A historic district designation, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85931245 name=Bethlehem Green Historic District language=fra privateuse=variant: \"A historic district designation, not a settlement name.\"",
+            "property":"name:fra_x_variant"
+        }
+    ],
     "mps:latitude":41.636772,
     "mps:longitude":-73.205226,
     "mz:hierarchy_label":1,
@@ -29,14 +39,8 @@
     "name:eng_x_preferred":[
         "Bethlehem Village"
     ],
-    "name:eng_x_variant":[
-        "Bethlehem Green Historic District"
-    ],
     "name:fra_x_preferred":[
         "Bethlehem Village"
-    ],
-    "name:fra_x_variant":[
-        "Bethlehem Green Historic District"
     ],
     "name:new_x_preferred":[
         "\u092c\u0947\u0925\u094d\u0932\u0947\u0939\u092e \u092d\u093f\u0932\u0947\u091c"
@@ -125,7 +129,7 @@
         }
     ],
     "wof:id":85931245,
-    "wof:lastmodified":1722116051,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bethlehem Village",
     "wof:parent_id":404496013,
     "wof:placetype":"locality",

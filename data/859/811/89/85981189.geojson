@@ -18,6 +18,12 @@
     "lbl:longitude":-79.005385,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85981189 name=LBT language=eng privateuse=variant: \"IATA code of Lumberton Municipal Airport.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":34.63005,
     "mps:longitude":-79.005385,
     "mz:hierarchy_label":1,
@@ -67,9 +73,6 @@
     ],
     "name:eng_x_preferred":[
         "Lumberton"
-    ],
-    "name:eng_x_variant":[
-        "LBT"
     ],
     "name:eus_x_preferred":[
         "Lumberton"
@@ -330,7 +333,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115976,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Lumberton",
     "wof:parent_id":102080933,

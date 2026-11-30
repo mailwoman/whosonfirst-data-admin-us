@@ -18,6 +18,12 @@
     "lbl:longitude":-92.960095,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85952693 name=Branch language=und privateuse=variant: \"Branch was a separate Minnesota city merged into North Branch in 1994; the nearest record is unrelated Branch, Wisconsin.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":45.513804,
     "mps:longitude":-92.960095,
     "mz:hierarchy_label":1,
@@ -127,9 +133,6 @@
     "name:ukr_x_preferred":[
         "\u041d\u043e\u0440\u0442-\u0411\u0440\u0430\u043d\u0447"
     ],
-    "name:und_x_variant":[
-        "Branch"
-    ],
     "name:uzb_x_preferred":[
         "North Branch"
     ],
@@ -225,7 +228,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116041,
+    "wof:lastmodified":1796066469,
     "wof:name":"North Branch",
     "wof:parent_id":404511121,
     "wof:placetype":"locality",

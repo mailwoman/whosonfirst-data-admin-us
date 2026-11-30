@@ -18,6 +18,12 @@
     "lbl:longitude":-100.924749,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85945181 name=LBL language=eng privateuse=variant: \"Airport code for the holder's airport, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":37.041228,
     "mps:longitude":-100.924749,
     "mz:hierarchy_label":1,
@@ -49,9 +55,6 @@
     ],
     "name:eng_x_preferred":[
         "Liberal"
-    ],
-    "name:eng_x_variant":[
-        "LBL"
     ],
     "name:eus_x_preferred":[
         "Liberal"
@@ -242,7 +245,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Liberal",
     "wof:parent_id":404504933,
     "wof:placetype":"locality",

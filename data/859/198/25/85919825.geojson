@@ -18,6 +18,12 @@
     "lbl:longitude":-91.223266,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85919825 name=Ravenden language=und privateuse=variant: \"Ravenden is an incorporated town in Lawrence County (fips 0558250) 7.3 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":36.312738,
     "mps:longitude":-91.223266,
     "mz:hierarchy_label":1,
@@ -88,9 +94,6 @@
     "name:ukr_x_preferred":[
         "\u0420\u0435\u0439\u0432\u0435\u043d\u0434\u0435\u043d-\u0421\u043f\u0440\u0456\u043d\u0433\u0441"
     ],
-    "name:und_x_variant":[
-        "Ravenden"
-    ],
     "name:uzb_x_preferred":[
         "Ravenden Springs"
     ],
@@ -160,7 +163,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ravenden Springs",
     "wof:parent_id":102082011,
     "wof:placetype":"locality",

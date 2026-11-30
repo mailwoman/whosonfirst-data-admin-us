@@ -14,6 +14,12 @@
     "lbl:longitude":-93.999097,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101724191 name=JAS language=eng privateuse=variant: \"Three-letter airport code for the airport serving the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":30.9152,
     "mps:longitude":-93.999097,
     "mz:hierarchy_label":1,
@@ -57,9 +63,6 @@
     ],
     "name:eng_x_preferred":[
         "Jasper"
-    ],
-    "name:eng_x_variant":[
-        "JAS"
     ],
     "name:epo_x_preferred":[
         "Jasper"
@@ -230,7 +233,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jasper",
     "wof:parent_id":102081977,
     "wof:placetype":"locality",

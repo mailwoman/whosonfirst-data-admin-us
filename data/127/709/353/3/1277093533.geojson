@@ -28,14 +28,17 @@
     "lbl:bbox":"-80.75315,38.02178,-80.71315,38.06178",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1277093533 name=Orient Hill language=und privateuse=variant: \"Orient Hill is a separate locality 1.6 km away with its own GeoNames id and Wikipedia page.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Bellburn"
-    ],
-    "name:und_x_variant":[
-        "Orient Hill"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -61,7 +64,7 @@
         }
     ],
     "wof:id":1277093533,
-    "wof:lastmodified":1566620709,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bellburn",
     "wof:parent_id":102083375,
     "wof:placetype":"locality",

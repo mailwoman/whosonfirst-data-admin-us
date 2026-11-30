@@ -18,6 +18,12 @@
     "lbl:longitude":-73.915014,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85978533 name=Taulman Landing language=und privateuse=variant: \"A river landing named differently from Piermont.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.04437,
     "mps:longitude":-73.915014,
     "mz:hierarchy_label":1,
@@ -76,9 +82,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041f'\u0454\u0440\u043c\u043e\u043d"
-    ],
-    "name:und_x_variant":[
-        "Taulman Landing"
     ],
     "name:vol_x_preferred":[
         "Piermont"
@@ -166,7 +169,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116048,
+    "wof:lastmodified":1796066469,
     "wof:name":"Piermont",
     "wof:parent_id":404523095,
     "wof:placetype":"locality",

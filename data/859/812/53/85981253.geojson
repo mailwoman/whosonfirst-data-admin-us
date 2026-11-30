@@ -18,6 +18,12 @@
     "lbl:longitude":-79.350676,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85981253 name=MXE language=eng privateuse=variant: \"IATA code of Laurinburg-Maxton Airport.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":34.739111,
     "mps:longitude":-79.350676,
     "mz:hierarchy_label":1,
@@ -43,9 +49,6 @@
     ],
     "name:eng_x_preferred":[
         "Maxton"
-    ],
-    "name:eng_x_variant":[
-        "MXE"
     ],
     "name:eus_x_preferred":[
         "Maxton"
@@ -167,7 +170,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116128,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maxton",
     "wof:parent_id":102080933,
     "wof:placetype":"locality",

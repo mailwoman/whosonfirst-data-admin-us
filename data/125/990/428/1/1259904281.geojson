@@ -29,14 +29,17 @@
     "lbl:bbox":"-91.73931,35.77397,-91.69931,35.81397",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1259904281 name=Simmons language=und privateuse=variant: \"Simmons is a separate GeoNames locality 1.4 km away in the same county.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Limedale"
-    ],
-    "name:und_x_variant":[
-        "Simmons"
     ],
     "name:zho_x_preferred":[
         "\u840a\u59c6\u4ee3\u723e"
@@ -65,7 +68,7 @@
         }
     ],
     "wof:id":1259904281,
-    "wof:lastmodified":1566641054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Limedale",
     "wof:parent_id":102083875,
     "wof:placetype":"locality",

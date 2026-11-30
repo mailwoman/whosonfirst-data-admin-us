@@ -18,6 +18,20 @@
     "lbl:longitude":-88.961255,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85939477 name=Clintonia language=eng privateuse=variant: \"Nearest namesake is a 1729 township-centroid record with no concordance for the civil township containing the holder, not a second settlement.\"",
+            "property":"name:eng_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85939477 name=Clintonia Township language=eng privateuse=variant: \"Name of the civil township containing Clinton, not a station or other feature; treated as the township-record name of the holder.\"",
+            "property":"name:eng_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85939477 name=Clintonia Twp language=eng privateuse=variant: \"Abbreviated name of the civil township containing Clinton; treated as the township-record name of the holder.\"",
+            "property":"name:eng_x_historical"
+        }
+    ],
     "mps:latitude":40.152539,
     "mps:longitude":-88.961255,
     "mz:hierarchy_label":1,
@@ -50,13 +64,13 @@
     "name:deu_x_preferred":[
         "Clinton"
     ],
-    "name:eng_x_preferred":[
-        "Clinton"
-    ],
-    "name:eng_x_variant":[
+    "name:eng_x_historical":[
         "Clintonia",
         "Clintonia Township",
         "Clintonia Twp"
+    ],
+    "name:eng_x_preferred":[
+        "Clinton"
     ],
     "name:eus_x_preferred":[
         "Clinton"
@@ -239,7 +253,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116103,
+    "wof:lastmodified":1796066469,
     "wof:name":"Clinton",
     "wof:parent_id":404497731,
     "wof:placetype":"locality",

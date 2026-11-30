@@ -16,6 +16,12 @@
     "lbl:longitude":-85.782324,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101723105 name=RNC language=eng privateuse=variant: \"Airport or station location code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":35.690861,
     "mps:longitude":-85.782324,
     "mz:hierarchy_label":1,
@@ -58,7 +64,6 @@
         "Mc Minnville",
         "Mc Minnvl",
         "Mc Minnvle",
-        "RNC",
         "McMinnville"
     ],
     "name:eus_x_preferred":[
@@ -211,7 +216,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116299,
+    "wof:lastmodified":1796066469,
     "wof:name":"McMinnville",
     "wof:parent_id":102086399,
     "wof:placetype":"locality",

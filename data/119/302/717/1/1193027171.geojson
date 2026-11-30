@@ -29,15 +29,23 @@
     "lbl:bbox":"-81.23316,40.07812,-81.19316,40.11812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1193027171 name=Union language=und privateuse=variant: \"Sewellsville was laid out as Union; the namesake is a Union Township record 13 km away in a different township.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Sewellsville"
     ],
-    "name:und_x_variant":[
-        "Sewelsville",
+    "name:und_x_historical":[
         "Union"
+    ],
+    "name:und_x_variant":[
+        "Sewelsville"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +72,7 @@
         }
     ],
     "wof:id":1193027171,
-    "wof:lastmodified":1613719596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sewellsville",
     "wof:parent_id":404524861,
     "wof:placetype":"locality",

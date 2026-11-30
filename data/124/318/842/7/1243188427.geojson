@@ -29,17 +29,28 @@
     "lbl:bbox":"-81.16482,41.257,-81.12482,41.297",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1243188427 name=Hiram Station language=und privateuse=variant: \"Station named for Hiram, a different village; the holder's own station forms are Jeddo Station and Browns Station.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1243188427 name=Jeddo Station language=und privateuse=variant: \"Holder's own name (Jeddo) with Station.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Jeddoe"
     ],
+    "name:und_x_historical":[
+        "Jeddo Station"
+    ],
     "name:und_x_variant":[
-        "Jeddo Station",
         "Canton",
         "Caton",
-        "Hiram Station",
         "Browns Station",
         "Jeddo"
     ],
@@ -68,7 +79,7 @@
         }
     ],
     "wof:id":1243188427,
-    "wof:lastmodified":1613740726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jeddoe",
     "wof:parent_id":404525661,
     "wof:placetype":"locality",

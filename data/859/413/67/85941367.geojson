@@ -18,6 +18,12 @@
     "lbl:longitude":-86.773899,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85941367 name=Fairfield language=und privateuse=variant: \"Dayton was platted as Fairfield in 1827; nearest is the Fairfield Township record 10.6 km away, not a settlement.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":40.375483,
     "mps:longitude":-86.773899,
     "mz:hierarchy_label":1,
@@ -110,7 +116,7 @@
     "name:ukr_x_preferred":[
         "\u0414\u0435\u0439\u0442\u043e\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Fairfield"
     ],
     "name:urd_x_preferred":[
@@ -205,7 +211,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dayton",
     "wof:parent_id":404501929,
     "wof:placetype":"locality",

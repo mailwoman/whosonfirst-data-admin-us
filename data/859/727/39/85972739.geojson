@@ -18,6 +18,12 @@
     "lbl:longitude":-105.408156,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85972739 name=BDX language=eng privateuse=variant: \"IATA airport code, not a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":45.443417,
     "mps:longitude":-105.408156,
     "mz:hierarchy_label":1,
@@ -52,9 +58,6 @@
     ],
     "name:eng_x_preferred":[
         "Broadus"
-    ],
-    "name:eng_x_variant":[
-        "BDX"
     ],
     "name:eus_x_preferred":[
         "Broadus"
@@ -203,7 +206,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Broadus",
     "wof:parent_id":102085127,
     "wof:placetype":"locality",

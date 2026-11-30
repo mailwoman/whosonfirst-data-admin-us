@@ -16,6 +16,16 @@
     "lbl:longitude":-80.108194,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101721281 name=Ladson Village language=eng privateuse=variant: \"Separate GeoNames locality (gn 4584282) 1.7 km away, a named subdivision beside Ladson.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101721281 name=Ladson Vlg language=eng privateuse=variant: \"Abbreviation of Ladson Village, a separate locality record (gn 4584282) 1.7 km away.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":33.008535,
     "mps:longitude":-80.108194,
     "mz:hierarchy_label":1,
@@ -44,10 +54,6 @@
     ],
     "name:eng_x_preferred":[
         "Ladson"
-    ],
-    "name:eng_x_variant":[
-        "Ladson Village",
-        "Ladson Vlg"
     ],
     "name:eus_x_preferred":[
         "Ladson"
@@ -178,7 +184,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116338,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ladson",
     "wof:parent_id":102085397,
     "wof:placetype":"locality",

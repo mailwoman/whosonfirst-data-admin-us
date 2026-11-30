@@ -18,6 +18,12 @@
     "lbl:longitude":-73.790031,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85977967 name=ALB language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.657553,
     "mps:longitude":-73.790031,
     "mz:hierarchy_label":1,
@@ -128,9 +134,6 @@
     ],
     "name:eng_x_preferred":[
         "Albany"
-    ],
-    "name:eng_x_variant":[
-        "ALB"
     ],
     "name:epo_x_preferred":[
         "Albany"
@@ -658,7 +661,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1794999722,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Albany",
     "wof:parent_id":404523069,

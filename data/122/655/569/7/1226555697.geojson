@@ -29,13 +29,19 @@
     "lbl:bbox":"-89.48789,42.50696,-89.44789,42.54696",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226555697 name=Spring Grove language=und privateuse=variant: \"Nearest record is the centroid of the civil town of Spring Grove, which contains the holder; no second settlement on record, so the variant is the holder's own earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Oakley"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Spring Grove"
     ],
     "src:geom":"geonames",
@@ -64,7 +70,7 @@
         }
     ],
     "wof:id":1226555697,
-    "wof:lastmodified":1613745964,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oakley",
     "wof:parent_id":404495233,
     "wof:placetype":"locality",

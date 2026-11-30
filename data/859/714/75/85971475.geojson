@@ -14,6 +14,16 @@
     "lbl:longitude":-94.197954,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85971475 name=Fort Clark language=und privateuse=variant: \"Fort Clark was another name of Fort Osage, the fort at Sibley; the namesake 1061.9 km away in North Dakota is unrelated.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85971475 name=Ft Osage language=eng privateuse=variant: \"Fort Osage is the fort beside Sibley, a feature rather than the town's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":39.181053,
     "mps:longitude":-94.197954,
     "mz:hierarchy_label":1,
@@ -42,9 +52,6 @@
     ],
     "name:eng_x_preferred":[
         "Sibley"
-    ],
-    "name:eng_x_variant":[
-        "Ft Osage"
     ],
     "name:eus_x_preferred":[
         "Sibley"
@@ -99,9 +106,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0421\u0456\u0431\u043b\u0456"
-    ],
-    "name:und_x_variant":[
-        "Fort Clark"
     ],
     "name:vol_x_preferred":[
         "Sibley"
@@ -186,7 +190,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116042,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sibley",
     "wof:parent_id":404518001,
     "wof:placetype":"locality",

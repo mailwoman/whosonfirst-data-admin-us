@@ -16,6 +16,12 @@
     "lbl:longitude":-80.675451,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101721229 name=RBW language=eng privateuse=variant: \"Airport or location code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.903117,
     "mps:longitude":-80.675451,
     "mz:hierarchy_label":1,
@@ -53,9 +59,6 @@
     ],
     "name:eng_x_preferred":[
         "Walterboro"
-    ],
-    "name:eng_x_variant":[
-        "RBW"
     ],
     "name:eus_x_preferred":[
         "Walterboro"
@@ -207,7 +210,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Walterboro",
     "wof:parent_id":102085669,
     "wof:placetype":"locality",

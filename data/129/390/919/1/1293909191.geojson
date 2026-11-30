@@ -28,13 +28,19 @@
     "lbl:bbox":"-96.1064,40.53861,-96.0664,40.57861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293909191 name=McWilliams language=und privateuse=variant: \"Nearest namesake is the no-concordance centroid record of the civil township/precinct that is the holder's own parent; no second settlement exists.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Tangeman"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "McWilliams"
     ],
     "src:geom":"geonames",
@@ -62,7 +68,7 @@
         }
     ],
     "wof:id":1293909191,
-    "wof:lastmodified":1613709514,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tangeman",
     "wof:parent_id":404518813,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-93.134414,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85971839 name=Salt Creek language=und privateuse=variant: \"Mendon began as Salt Creek before its 1870s renaming, from my own knowledge; the namesake is only the Salt Creek Township centroid record with no concordance.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":39.590244,
     "mps:longitude":-93.134414,
     "mz:hierarchy_label":1,
@@ -109,7 +115,7 @@
     "name:ukr_x_preferred":[
         "\u041c\u0435\u043d\u0434\u043e\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Salt Creek"
     ],
     "name:urd_x_preferred":[
@@ -210,7 +216,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116227,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mendon",
     "wof:parent_id":404515475,
     "wof:placetype":"locality",

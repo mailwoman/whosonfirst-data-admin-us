@@ -19,6 +19,12 @@
     "lbl:longitude":-152.348787,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85916699 name=LMA language=eng privateuse=variant: \"Three-letter airport code for the holder's airstrip, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":63.76887,
     "mps:longitude":-152.348787,
     "mz:hierarchy_label":1,
@@ -40,7 +46,6 @@
         "Lake Minchumina"
     ],
     "name:eng_x_variant":[
-        "LMA",
         "Lk Minchumina",
         "Lk. Minchumina",
         "Minchumina"
@@ -289,7 +294,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116395,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lake Minchumina",
     "wof:parent_id":102081905,
     "wof:placetype":"locality",

@@ -16,6 +16,12 @@
     "lbl:longitude":-96.728952,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101721785 name=FSD language=eng privateuse=variant: \"Airport or station location code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":43.539387,
     "mps:longitude":-96.728952,
     "mz:hierarchy_label":1,
@@ -107,7 +113,6 @@
         "Sioux Falls"
     ],
     "name:eng_x_variant":[
-        "FSD",
         "Sioux Fls",
         "Siouxfalls"
     ],
@@ -520,7 +525,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116339,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Sioux Falls",
     "wof:parent_id":404491237,

@@ -14,6 +14,16 @@
     "lbl:longitude":-76.057956,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101717045 name=Conyngham Township language=eng privateuse=variant: \"Names civil township localadmin 404486207 in the same county, a separate municipality that does not adjoin or contain the holder.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101717045 name=Conyngham Twp language=eng privateuse=variant: \"Names civil township localadmin 404486207 in the same county, a separate municipality that does not adjoin or contain the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.991786,
     "mps:longitude":-76.057956,
     "mz:hierarchy_label":1,
@@ -39,10 +49,6 @@
     ],
     "name:eng_x_preferred":[
         "Conyngham"
-    ],
-    "name:eng_x_variant":[
-        "Conyngham Twp",
-        "Conyngham Township"
     ],
     "name:eus_x_preferred":[
         "Conyngham"
@@ -178,7 +184,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116348,
+    "wof:lastmodified":1796066469,
     "wof:name":"Conyngham",
     "wof:parent_id":404483451,
     "wof:placetype":"locality",

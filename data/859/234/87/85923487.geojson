@@ -18,6 +18,12 @@
     "lbl:longitude":-118.148936,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85923487 name=JPD language=eng privateuse=variant: \"Three-letter airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":34.153289,
     "mps:longitude":-118.148936,
     "mz:hierarchy_label":1,
@@ -95,9 +101,6 @@
     ],
     "name:eng_x_preferred":[
         "Pasadena"
-    ],
-    "name:eng_x_variant":[
-        "JPD"
     ],
     "name:epo_x_preferred":[
         "Pasadena"
@@ -508,7 +511,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115908,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Pasadena",
     "wof:parent_id":102086957,

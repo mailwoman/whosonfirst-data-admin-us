@@ -18,6 +18,12 @@
     "lbl:longitude":-78.188908,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85978159 name=Pine Hill language=und privateuse=variant: \"Elba village was originally called Pine Hill; the nearest namesake is an unrelated hamlet in Barre.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":43.076604,
     "mps:longitude":-78.188908,
     "mz:hierarchy_label":1,
@@ -77,7 +83,7 @@
     "name:ukr_x_preferred":[
         "\u0415\u043b\u0431\u0430"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Pine Hill"
     ],
     "name:uzb_x_preferred":[
@@ -163,7 +169,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116190,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elba",
     "wof:parent_id":404522463,
     "wof:placetype":"locality",

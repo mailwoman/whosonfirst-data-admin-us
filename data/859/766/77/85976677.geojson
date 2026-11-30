@@ -18,6 +18,12 @@
     "lbl:longitude":-106.907138,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85976677 name=ONM language=eng privateuse=variant: \"IATA airport code for the holder's airport, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":34.054695,
     "mps:longitude":-106.907138,
     "mz:hierarchy_label":1,
@@ -70,9 +76,6 @@
     ],
     "name:eng_x_preferred":[
         "Socorro"
-    ],
-    "name:eng_x_variant":[
-        "ONM"
     ],
     "name:epo_x_preferred":[
         "Socorro"
@@ -350,7 +353,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116112,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Socorro",
     "wof:parent_id":102081575,

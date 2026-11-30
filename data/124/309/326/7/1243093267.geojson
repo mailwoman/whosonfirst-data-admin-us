@@ -29,13 +29,19 @@
     "lbl:bbox":"-90.91125,40.32532,-90.87125,40.36532",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1243093267 name=Colmar Station language=und privateuse=variant: \"'Colmar Station' form of the holder's own name, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Colmar"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Colmar Station"
     ],
     "src:geom":"geonames",
@@ -64,7 +70,7 @@
         }
     ],
     "wof:id":1243093267,
-    "wof:lastmodified":1613738081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colmar",
     "wof:parent_id":404497937,
     "wof:placetype":"locality",

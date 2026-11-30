@@ -28,6 +28,12 @@
     "lbl:bbox":"-113.84446,42.5888,-113.80446,42.6288",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1360100595 name=Budge Siding language=und privateuse=variant: \"'<holder> Siding' form of the holder's own name, the community's earlier rail-era name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,7 @@
     "name:spa_x_preferred":[
         "Budge"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Budge Siding"
     ],
     "src:geom":"geonames",
@@ -72,7 +78,7 @@
         }
     ],
     "wof:id":1360100595,
-    "wof:lastmodified":1566625390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Budge",
     "wof:parent_id":102085195,
     "wof:placetype":"locality",

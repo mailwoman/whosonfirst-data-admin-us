@@ -15,6 +15,16 @@
     "lbl:longitude":-74.658115,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975507 name=Peapack language=eng privateuse=variant: \"Peapack is one of the two villages that make up the borough, not a name for the whole.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85975507 name=Pepack language=und privateuse=variant: \"Misspelling of Peapack, one of the two villages that make up the borough.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":40.715346,
     "mps:longitude":-74.658115,
     "mz:hierarchy_label":1,
@@ -42,7 +52,6 @@
         "Peapack and Gladstone"
     ],
     "name:eng_x_variant":[
-        "Peapack",
         "Peapack-Gladstone"
     ],
     "name:eus_x_preferred":[
@@ -95,9 +104,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041f\u0456\u043f\u0435\u043a-\u0413\u043b\u0430\u0434\u0441\u0442\u043e\u0443\u043d"
-    ],
-    "name:und_x_variant":[
-        "Pepack"
     ],
     "name:uzb_x_preferred":[
         "Peapack and Gladstone"
@@ -186,7 +192,7 @@
         }
     ],
     "wof:id":85975507,
-    "wof:lastmodified":1722115927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peapack and Gladstone",
     "wof:parent_id":404477933,
     "wof:placetype":"locality",

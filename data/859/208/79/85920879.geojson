@@ -18,6 +18,12 @@
     "lbl:longitude":-90.16883,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85920879 name=MXA language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":35.879133,
     "mps:longitude":-90.16883,
     "mz:hierarchy_label":1,
@@ -55,9 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Manila"
-    ],
-    "name:eng_x_variant":[
-        "MXA"
     ],
     "name:eus_x_preferred":[
         "Manila"
@@ -203,7 +206,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116174,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manila",
     "wof:parent_id":102083237,
     "wof:placetype":"locality",

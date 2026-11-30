@@ -16,6 +16,12 @@
     "lbl:longitude":-96.394314,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101714799 name=DUA language=eng privateuse=variant: \"Airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":33.994046,
     "mps:longitude":-96.394314,
     "mz:hierarchy_label":1,
@@ -59,9 +65,6 @@
     ],
     "name:eng_x_preferred":[
         "Durant"
-    ],
-    "name:eng_x_variant":[
-        "DUA"
     ],
     "name:eus_x_preferred":[
         "Durant"
@@ -216,7 +219,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116268,
+    "wof:lastmodified":1796066469,
     "wof:name":"Durant",
     "wof:parent_id":102083309,
     "wof:placetype":"locality",

@@ -19,6 +19,12 @@
     "lbl:longitude":-64.933143,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101734673 name=Savan language=und privateuse=variant: \"Savan is a distinct historic quarter of Charlotte Amalie; the listed namesake is in Pennsylvania and unrelated.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":18.34389,
     "mps:longitude":-64.933143,
     "mz:hierarchy_label":1,
@@ -277,9 +283,6 @@
     "name:ukr_x_preferred":[
         "\u0428\u0430\u0440\u043b\u043e\u0442\u0442\u0430-\u0410\u043c\u0430\u043b\u0456\u044f"
     ],
-    "name:und_x_variant":[
-        "Savan"
-    ],
     "name:urd_x_preferred":[
         "\u0634\u0627\u0631\u0644\u0679 \u0627\u06cc\u0645\u0644\u06cc"
     ],
@@ -384,7 +387,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Charlotte Amalie",
     "wof:parent_id":85680571,
     "wof:placetype":"locality",

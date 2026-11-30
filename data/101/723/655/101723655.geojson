@@ -16,6 +16,12 @@
     "lbl:longitude":-103.153,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101723655 name=INK language=eng privateuse=variant: \"INK is the IATA code of Winkler County Airport; the nearest record is an unrelated Ink in Arkansas.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":31.756612,
     "mps:longitude":-103.153,
     "mz:hierarchy_label":1,
@@ -47,9 +53,6 @@
     ],
     "name:eng_x_preferred":[
         "Wink"
-    ],
-    "name:eng_x_variant":[
-        "INK"
     ],
     "name:eus_x_preferred":[
         "Wink"
@@ -180,7 +183,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116303,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wink",
     "wof:parent_id":102081467,
     "wof:placetype":"locality",

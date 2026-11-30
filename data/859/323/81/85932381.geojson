@@ -18,6 +18,12 @@
     "lbl:longitude":-80.1759,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85932381 name=HWO language=eng privateuse=variant: \"Airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":26.022432,
     "mps:longitude":-80.1759,
     "mz:hierarchy_label":1,
@@ -64,9 +70,6 @@
     ],
     "name:eng_x_preferred":[
         "Hollywood"
-    ],
-    "name:eng_x_variant":[
-        "HWO"
     ],
     "name:epo_x_preferred":[
         "Hollywood"
@@ -278,7 +281,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hollywood",
     "wof:parent_id":102084727,
     "wof:placetype":"locality",

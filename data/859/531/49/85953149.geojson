@@ -18,6 +18,12 @@
     "lbl:longitude":-96.180302,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85953149 name=TVF language=eng privateuse=variant: \"Airport code for the airport serving Thief River Falls.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":48.114935,
     "mps:longitude":-96.180302,
     "mz:hierarchy_label":1,
@@ -60,7 +66,6 @@
         "Thief River Falls"
     ],
     "name:eng_x_variant":[
-        "TVF",
         "Thief River Fls",
         "Thief Rvr Fls",
         "Tr Falls",
@@ -245,7 +250,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thief River Falls",
     "wof:parent_id":404513225,
     "wof:placetype":"locality",

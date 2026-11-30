@@ -16,6 +16,12 @@
     "lbl:longitude":-88.327211,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101732565 name=Genoa Junction language=und privateuse=variant: \"Genoa City was named Genoa Junction until the 1920s.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":42.501907,
     "mps:longitude":-88.327211,
     "mz:hierarchy_label":1,
@@ -75,7 +81,7 @@
     "name:ukr_x_preferred":[
         "\u0414\u0436\u0435\u043d\u043e\u0430-\u0421\u0456\u0442\u0456"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Genoa Junction"
     ],
     "name:urd_x_preferred":[
@@ -164,7 +170,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116320,
+    "wof:lastmodified":1796066469,
     "wof:name":"Genoa City",
     "wof:parent_id":404492461,
     "wof:placetype":"locality",

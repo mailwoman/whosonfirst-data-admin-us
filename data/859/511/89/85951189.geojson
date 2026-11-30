@@ -14,6 +14,12 @@
     "lbl:longitude":-86.340959,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85951189 name=Whitehall Twp language=eng privateuse=variant: \"Holder is a city with its own localadmin; the same-named township is a separate adjacent municipality that excludes the city, with no locality record of its own.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":43.399887,
     "mps:longitude":-86.340959,
     "mz:hierarchy_label":1,
@@ -48,9 +54,6 @@
     ],
     "name:eng_x_preferred":[
         "Whitehall"
-    ],
-    "name:eng_x_variant":[
-        "Whitehall Twp"
     ],
     "name:eus_x_preferred":[
         "Whitehall"
@@ -207,7 +210,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Whitehall",
     "wof:parent_id":404507989,
     "wof:placetype":"locality",

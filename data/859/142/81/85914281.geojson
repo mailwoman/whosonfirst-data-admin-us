@@ -14,6 +14,12 @@
     "lbl:longitude":-85.798803,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85914281 name=ANB language=eng privateuse=variant: \"IATA/FAA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":33.675041,
     "mps:longitude":-85.798803,
     "mz:hierarchy_label":1,
@@ -51,9 +57,6 @@
     ],
     "name:eng_x_preferred":[
         "Anniston"
-    ],
-    "name:eng_x_variant":[
-        "ANB"
     ],
     "name:eus_x_preferred":[
         "Anniston"
@@ -261,7 +264,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116043,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anniston",
     "wof:parent_id":102085603,
     "wof:placetype":"locality",

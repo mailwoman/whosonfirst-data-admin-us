@@ -18,6 +18,12 @@
     "lbl:longitude":-79.09976,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125942285 name=Litchfield language=und privateuse=variant: \"Separate locality record 5.4 km inland (gp and qs concordances only), the Litchfield plantation community rather than the beach.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -39,9 +45,6 @@
     ],
     "name:tur_x_preferred":[
         "Litchfield Beach"
-    ],
-    "name:und_x_variant":[
-        "Litchfield"
     ],
     "name:urd_x_preferred":[
         "\u0644\u0686\u0641\u06cc\u0644\u0688 \u0628\u06cc\u0686"
@@ -98,7 +101,7 @@
         }
     ],
     "wof:id":1125942285,
-    "wof:lastmodified":1690890963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Litchfield Beach",
     "wof:parent_id":102085683,
     "wof:placetype":"locality",

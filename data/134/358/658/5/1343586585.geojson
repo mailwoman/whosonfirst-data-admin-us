@@ -28,14 +28,23 @@
     "lbl:bbox":"-83.9866,38.75785,-83.9466,38.79785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343586585 name=Higginsport language=und privateuse=variant: \"Higginsport (85983101) is the Ohio village across the river, a census place under Lewis Township.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1343586585 name=Higginsport Station language=und privateuse=variant: \"The Kentucky-side community was the railroad station serving Higginsport; station form of the holder's name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "South Higginsport"
     ],
-    "name:und_x_variant":[
-        "Higginsport",
+    "name:und_x_historical":[
         "Higginsport Station"
     ],
     "src:geom":"geonames",
@@ -61,7 +70,7 @@
         }
     ],
     "wof:id":1343586585,
-    "wof:lastmodified":1566610788,
+    "wof:lastmodified":1796066469,
     "wof:name":"South Higginsport",
     "wof:parent_id":102085673,
     "wof:placetype":"locality",

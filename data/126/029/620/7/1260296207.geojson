@@ -28,6 +28,12 @@
     "lbl:bbox":"-80.03897,33.10406,-79.99897,33.14406",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1260296207 name=Oakley Depot language=und privateuse=variant: \"Holder name plus Depot.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -88,7 +94,7 @@
     "name:swe_x_preferred":[
         "Oakley"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Oakley Depot"
     ],
     "name:vol_x_preferred":[
@@ -117,7 +123,7 @@
         }
     ],
     "wof:id":1260296207,
-    "wof:lastmodified":1566623750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oakley",
     "wof:parent_id":102085397,
     "wof:placetype":"locality",

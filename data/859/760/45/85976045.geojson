@@ -18,6 +18,16 @@
     "lbl:longitude":-74.007197,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85976045 name=Ocean language=eng privateuse=variant: \"Nearest is the Ocean Township record; Ocean Grove lies in Neptune Township, so Ocean names a different municipality.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85976045 name=Ocean Twp language=eng privateuse=variant: \"Ocean Township is a separate municipality; the holder's parent is Neptune Township.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.211926,
     "mps:longitude":-74.007197,
     "mz:hierarchy_label":1,
@@ -48,9 +58,7 @@
         "Ocean Grove"
     ],
     "name:eng_x_variant":[
-        "Ocean",
         "Ocean Grv",
-        "Ocean Twp",
         "Oceangrove"
     ],
     "name:fas_x_preferred":[
@@ -202,7 +210,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116089,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ocean Grove",
     "wof:parent_id":404478375,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-107.15143,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125783631 name=Guadalupe River language=und privateuse=variant: \"A river name, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -124,9 +130,6 @@
     "name:ukr_x_preferred":[
         "\u0413\u0432\u0430\u0434\u0430\u043b\u0443\u043f\u0435"
     ],
-    "name:und_x_variant":[
-        "Guadalupe River"
-    ],
     "name:vie_x_preferred":[
         "Guadalupe"
     ],
@@ -187,7 +190,7 @@
         }
     ],
     "wof:id":1125783631,
-    "wof:lastmodified":1566638681,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guadalupe",
     "wof:parent_id":102081569,
     "wof:placetype":"locality",

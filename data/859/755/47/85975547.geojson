@@ -18,6 +18,16 @@
     "lbl:longitude":-74.59976,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975547 name=Mendham Township language=eng privateuse=variant: \"Separate New Jersey township municipality beside the borough or city holder, not a name of the holder.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85975547 name=Mendham Twp language=eng privateuse=variant: \"Separate New Jersey township municipality beside the borough or city holder, not a name of the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.768037,
     "mps:longitude":-74.59976,
     "mz:hierarchy_label":1,
@@ -45,8 +55,6 @@
         "Mendham"
     ],
     "name:eng_x_variant":[
-        "Mendham Township",
-        "Mendham Twp",
         "Mendham Borough"
     ],
     "name:eus_x_preferred":[
@@ -204,7 +212,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mendham",
     "wof:parent_id":404478439,
     "wof:placetype":"locality",

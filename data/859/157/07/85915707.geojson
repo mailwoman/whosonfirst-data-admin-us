@@ -14,10 +14,21 @@
     "gn:longitude":-149.90028,
     "gn:population":291826,
     "iso:country":"US",
-    "lbl:latitude":61.195429,
-    "lbl:longitude":-149.358257,
+    "lbl:latitude":61.21806,
+    "lbl:longitude":-149.90028,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915707 name=ANC language=eng privateuse=variant: \"Three-letter airport location code carried as an English variant, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"GeoNames row 5879400: \"5879400 Anchorage latitude 61.21806 longitude -149.90028 P PPLA2 US AK 020\"",
+            "property":"lbl:latitude",
+            "url":"https://www.geonames.org/5879400"
+        }
+    ],
     "mps:latitude":61.195429,
     "mps:longitude":-149.358257,
     "mz:hierarchy_label":1,
@@ -123,7 +134,6 @@
         "Anch"
     ],
     "name:eng_x_variant":[
-        "ANC",
         "Anchorage Municipality",
         "Municipality of Anchorage"
     ],
@@ -537,7 +547,7 @@
     "src:geom_alt":[
         "quattroshapes_pg"
     ],
-    "src:lbl_centroid":"mapshaper",
+    "src:lbl_centroid":"geonames",
     "src:population":"uscensus",
     "src:population_date":"2023",
     "uscensus:population":286075,
@@ -588,7 +598,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115931,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Anchorage",
     "wof:parent_id":102085881,

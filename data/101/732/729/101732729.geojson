@@ -16,6 +16,12 @@
     "lbl:longitude":-88.436106,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101732729 name=Menasha, Town of language=eng privateuse=variant: \"The Town of Menasha was a separate municipality beside the city and became the village of Fox Crossing in 2016.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":44.204503,
     "mps:longitude":-88.436106,
     "mz:hierarchy_label":1,
@@ -44,9 +50,6 @@
     ],
     "name:eng_x_preferred":[
         "Menasha"
-    ],
-    "name:eng_x_variant":[
-        "Menasha, Town of"
     ],
     "name:epo_x_preferred":[
         "Menasha"
@@ -215,7 +218,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Menasha",
     "wof:parent_id":404495529,
     "wof:placetype":"locality",

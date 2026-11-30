@@ -18,6 +18,12 @@
     "lbl:longitude":-93.608646,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85971667 name=TRX language=eng privateuse=variant: \"IATA code of Trenton Municipal Airport, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.079423,
     "mps:longitude":-93.608646,
     "mz:hierarchy_label":1,
@@ -49,9 +55,6 @@
     ],
     "name:eng_x_preferred":[
         "Trenton"
-    ],
-    "name:eng_x_variant":[
-        "TRX"
     ],
     "name:eus_x_preferred":[
         "Trenton"
@@ -224,7 +227,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116219,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trenton",
     "wof:parent_id":404517099,
     "wof:placetype":"locality",

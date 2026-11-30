@@ -18,6 +18,12 @@
     "lbl:longitude":-114.32083,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85972773 name=FCA language=eng privateuse=variant: \"IATA airport code, not a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":48.207396,
     "mps:longitude":-114.32083,
     "mz:hierarchy_label":1,
@@ -70,9 +76,6 @@
     ],
     "name:eng_x_preferred":[
         "Kalispell"
-    ],
-    "name:eng_x_variant":[
-        "FCA"
     ],
     "name:eus_x_preferred":[
         "Kalispell"
@@ -383,7 +386,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116224,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Kalispell",
     "wof:parent_id":102085177,

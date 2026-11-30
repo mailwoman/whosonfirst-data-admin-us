@@ -14,6 +14,12 @@
     "lbl:longitude":-85.230401,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85951915 name=Mecosta Twp language=eng privateuse=variant: \"Mecosta village lies in Morton Township (its parent record 404508761); Mecosta Township is a different civil township to the west, with no gazetteer record found.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":43.621089,
     "mps:longitude":-85.230401,
     "mz:hierarchy_label":1,
@@ -33,9 +39,6 @@
     ],
     "name:eng_x_preferred":[
         "Mecosta"
-    ],
-    "name:eng_x_variant":[
-        "Mecosta Twp"
     ],
     "name:eus_x_preferred":[
         "Mecosta"
@@ -168,7 +171,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mecosta",
     "wof:parent_id":404508761,
     "wof:placetype":"locality",

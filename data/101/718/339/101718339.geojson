@@ -14,6 +14,12 @@
     "lbl:longitude":-76.605757,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101718339 name=Burlington Twp language=eng privateuse=variant: \"Name of the same-named civil township adjoining the borough; its only locality record is a no-concordance township centroid.\"",
+            "property":"name:eng_x_historical"
+        }
+    ],
     "mps:latitude":41.781016,
     "mps:longitude":-76.605757,
     "mz:hierarchy_label":1,
@@ -43,11 +49,11 @@
     "name:ell_x_preferred":[
         "\u039c\u03c0\u03ad\u03c1\u03bb\u03b9\u03bd\u03b3\u03ba\u03c4\u03bf\u03bd"
     ],
+    "name:eng_x_historical":[
+        "Burlington Twp"
+    ],
     "name:eng_x_preferred":[
         "Burlington"
-    ],
-    "name:eng_x_variant":[
-        "Burlington Twp"
     ],
     "name:eus_x_preferred":[
         "Burlington"
@@ -198,7 +204,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burlington",
     "wof:parent_id":404482715,
     "wof:placetype":"locality",

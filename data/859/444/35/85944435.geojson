@@ -18,6 +18,12 @@
     "lbl:longitude":-94.175108,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85944435 name=FOD language=eng privateuse=variant: \"Airport code for the holder's airport, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.510198,
     "mps:longitude":-94.175108,
     "mz:hierarchy_label":1,
@@ -69,7 +75,6 @@
         "Fort Dodge"
     ],
     "name:eng_x_variant":[
-        "FOD",
         "Ft Dodge",
         "Ft. Dodge"
     ],
@@ -343,7 +348,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116120,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Fort Dodge",
     "wof:parent_id":102086543,

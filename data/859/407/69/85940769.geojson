@@ -18,6 +18,12 @@
     "lbl:longitude":-87.839976,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85940769 name=Techny language=und privateuse=variant: \"Techny (gp, wd record 1.8 km away in Northfield Township) is a distinct community later annexed by Northbrook.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":42.121928,
     "mps:longitude":-87.839976,
     "mz:hierarchy_label":1,
@@ -109,9 +115,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041d\u043e\u0440\u0442\u0431\u0440\u0443\u043a"
-    ],
-    "name:und_x_variant":[
-        "Techny"
     ],
     "name:urd_x_preferred":[
         "\u0646\u0627\u0631\u062a\u06be\u0628\u0631\u0648\u06a9\u060c \u0627\u0644\u06cc\u0646\u0648\u0627\u0626\u06d2"
@@ -210,7 +213,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Northbrook",
     "wof:parent_id":404497637,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-84.591205,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85951105 name=Roscommon Twp language=eng privateuse=variant: \"Roscommon village sits in Higgins Township (parent 404508563); Roscommon Township is a different civil township elsewhere in the county.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":44.491448,
     "mps:longitude":-84.591205,
     "mz:hierarchy_label":1,
@@ -33,9 +39,6 @@
     ],
     "name:eng_x_preferred":[
         "Roscommon"
-    ],
-    "name:eng_x_variant":[
-        "Roscommon Twp"
     ],
     "name:eus_x_preferred":[
         "Roscommon"
@@ -183,7 +186,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Roscommon",
     "wof:parent_id":404508563,
     "wof:placetype":"locality",

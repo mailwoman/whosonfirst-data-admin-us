@@ -18,6 +18,12 @@
     "lbl:longitude":-83.54739,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1126038289 name=Chula Station language=und privateuse=variant: \"Station/siding form of the holder's own name; the community's earlier railroad name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -25,7 +31,7 @@
     "name:eng_x_preferred":[
         "Chula"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Chula Station"
     ],
     "name:zho_x_preferred":[
@@ -83,7 +89,7 @@
         }
     ],
     "wof:id":1126038289,
-    "wof:lastmodified":1690891337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chula",
     "wof:parent_id":102084483,
     "wof:placetype":"locality",

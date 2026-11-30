@@ -28,6 +28,16 @@
     "lbl:bbox":"-79.3003,37.28181,-79.2603,37.32181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1242893173 name=Bedford Alum Springs language=und privateuse=variant: \"Long form of Bedford Springs, a separate locality record 0.9 km from New London.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1242893173 name=Bedford Springs language=und privateuse=variant: \"Nearest is a separate locality record Bedford Springs with its own GeoNames concordance, 0.9 km away in the same county.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -94,10 +104,6 @@
     "name:ukr_x_preferred":[
         "\u041d\u044c\u044e-\u041b\u043e\u043d\u0434\u043e\u043d"
     ],
-    "name:und_x_variant":[
-        "Bedford Alum Springs",
-        "Bedford Springs"
-    ],
     "name:urd_x_preferred":[
         "\u0646\u06cc\u0648 \u0644\u0646\u062f\u0646"
     ],
@@ -127,7 +133,7 @@
         }
     ],
     "wof:id":1242893173,
-    "wof:lastmodified":1636499690,
+    "wof:lastmodified":1796066469,
     "wof:name":"New London",
     "wof:parent_id":102084935,
     "wof:placetype":"locality",

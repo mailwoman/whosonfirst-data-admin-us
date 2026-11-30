@@ -18,6 +18,12 @@
     "lbl:longitude":-73.134109,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85979705 name=Oakdale Station language=und privateuse=variant: \"Station form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":40.735912,
     "mps:longitude":-73.134109,
     "mz:hierarchy_label":1,
@@ -83,7 +89,7 @@
     "name:ukr_x_preferred":[
         "\u041e\u0443\u043a\u0434\u0435\u0439\u043b"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Oakdale Station"
     ],
     "name:urd_x_preferred":[
@@ -172,7 +178,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115920,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oakdale",
     "wof:parent_id":404522517,
     "wof:placetype":"locality",

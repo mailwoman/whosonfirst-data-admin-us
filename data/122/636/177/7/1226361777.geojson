@@ -28,6 +28,16 @@
     "lbl:bbox":"-78.13944,36.61848,-78.09944,36.65848",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226361777 name=Hagood language=und privateuse=variant: \"Nearest is a separate locality record Hagood with its own GeoNames concordance, 1 km away in the same county.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1226361777 name=Hagood Station language=und privateuse=variant: \"Station form of Hagood, a separate locality record 1 km from Marengo.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -85,10 +95,6 @@
     "name:ukr_x_preferred":[
         "\u041c\u0430\u0440\u0435\u043d\u0433\u043e"
     ],
-    "name:und_x_variant":[
-        "Hagood",
-        "Hagood Station"
-    ],
     "name:vol_x_preferred":[
         "Marengo"
     ],
@@ -115,7 +121,7 @@
         }
     ],
     "wof:id":1226361777,
-    "wof:lastmodified":1566642966,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marengo",
     "wof:parent_id":102084897,
     "wof:placetype":"locality",

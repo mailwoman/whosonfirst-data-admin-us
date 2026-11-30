@@ -16,6 +16,12 @@
     "lbl:longitude":-88.364013,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101733121 name=Eden Station language=und privateuse=variant: \"Station form of the holder's own name, the community's earlier railroad-era name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":43.693063,
     "mps:longitude":-88.364013,
     "mz:hierarchy_label":1,
@@ -78,7 +84,7 @@
     "name:ukr_x_preferred":[
         "\u0406\u0434\u0435\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Eden Station"
     ],
     "name:vie_x_preferred":[
@@ -170,7 +176,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eden",
     "wof:parent_id":404493611,
     "wof:placetype":"locality",

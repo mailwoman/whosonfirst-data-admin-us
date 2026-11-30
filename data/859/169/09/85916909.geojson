@@ -18,6 +18,12 @@
     "lbl:longitude":-159.164525,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85916909 name=KPV language=eng privateuse=variant: \"Three-letter airport code for the holder's airstrip, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":55.93019,
     "mps:longitude":-159.164525,
     "mz:hierarchy_label":1,
@@ -49,9 +55,6 @@
     ],
     "name:eng_x_preferred":[
         "Perryville"
-    ],
-    "name:eng_x_variant":[
-        "KPV"
     ],
     "name:eus_x_preferred":[
         "Perryville"
@@ -300,7 +303,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perryville",
     "wof:parent_id":102080999,
     "wof:placetype":"locality",

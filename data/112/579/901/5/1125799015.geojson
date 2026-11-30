@@ -18,6 +18,12 @@
     "lbl:longitude":-80.86842,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125799015 name=Bloomfield language=und privateuse=variant: \"Namesake is the Bloomfield Township record 0.9 km away; North Bloomfield is that township's centre community.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -28,7 +34,7 @@
     "name:eng_x_preferred":[
         "North Bloomfield"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Bloomfield"
     ],
     "qs_pg:aaroncc":"US",
@@ -82,7 +88,7 @@
         }
     ],
     "wof:id":1125799015,
-    "wof:lastmodified":1613735436,
+    "wof:lastmodified":1796066469,
     "wof:name":"North Bloomfield",
     "wof:parent_id":404524291,
     "wof:placetype":"locality",

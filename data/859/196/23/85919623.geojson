@@ -18,6 +18,12 @@
     "lbl:longitude":-94.147877,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85919623 name=SPZ language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":36.179359,
     "mps:longitude":-94.147877,
     "mz:hierarchy_label":1,
@@ -70,9 +76,6 @@
     ],
     "name:eng_x_preferred":[
         "Springdale"
-    ],
-    "name:eng_x_variant":[
-        "SPZ"
     ],
     "name:eus_x_preferred":[
         "Springdale"
@@ -291,7 +294,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116080,
+    "wof:lastmodified":1796066469,
     "wof:name":"Springdale",
     "wof:parent_id":102082007,
     "wof:placetype":"locality",

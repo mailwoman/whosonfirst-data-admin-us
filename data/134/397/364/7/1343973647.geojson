@@ -29,15 +29,21 @@
     "lbl:bbox":"-84.18382,39.27034,-84.14382,39.31034",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343973647 name=Murdoch language=und privateuse=variant: \"Spelling of Murdock, a separate GeoNames locality 3.6 km west in Hamilton Township.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1343973647 name=Murdock language=und privateuse=variant: \"Murdock is a separate GeoNames locality 3.6 km west in Hamilton Township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Comargo"
-    ],
-    "name:und_x_variant":[
-        "Murdock",
-        "Murdoch"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +70,7 @@
         }
     ],
     "wof:id":1343973647,
-    "wof:lastmodified":1613705912,
+    "wof:lastmodified":1796066469,
     "wof:name":"Comargo",
     "wof:parent_id":404526203,
     "wof:placetype":"locality",

@@ -16,6 +16,12 @@
     "lbl:longitude":-123.838894,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101715925 name=Tillamook Landing language=und privateuse=variant: \"Landing form of the holder's own name, the early name of the town site.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":45.453333,
     "mps:longitude":-123.838894,
     "mz:hierarchy_label":1,
@@ -174,7 +180,7 @@
     "name:ukr_x_preferred":[
         "\u0422\u0456\u043b\u043b\u0430\u043c\u0443\u043a"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Tillamook Landing"
     ],
     "name:urd_x_preferred":[
@@ -352,7 +358,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116279,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Tillamook",
     "wof:parent_id":102081623,

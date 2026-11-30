@@ -28,6 +28,12 @@
     "lbl:bbox":"-77.0108,38.06763,-76.9708,38.10763",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343580821 name=Layton's Wharf language=und privateuse=variant: \"Holder's own name with a rail or landing suffix, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,11 +64,13 @@
     "name:por_x_preferred":[
         "Layton"
     ],
+    "name:und_x_historical":[
+        "Layton's Wharf"
+    ],
     "name:und_x_variant":[
         "Laytons",
         "Laytons Landing",
-        "Laytons Wharf",
-        "Layton's Wharf"
+        "Laytons Wharf"
     ],
     "name:vol_x_preferred":[
         "Layton"
@@ -90,7 +98,7 @@
         }
     ],
     "wof:id":1343580821,
-    "wof:lastmodified":1566610781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Layton",
     "wof:parent_id":102084963,
     "wof:placetype":"locality",

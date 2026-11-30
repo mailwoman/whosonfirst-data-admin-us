@@ -18,6 +18,12 @@
     "lbl:longitude":-107.82024,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85929329 name=TEX language=eng privateuse=variant: \"IATA airport code for the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":37.940278,
     "mps:longitude":-107.82024,
     "mz:hierarchy_label":1,
@@ -52,9 +58,6 @@
     ],
     "name:eng_x_preferred":[
         "Telluride"
-    ],
-    "name:eng_x_variant":[
-        "TEX"
     ],
     "name:est_x_preferred":[
         "Telluride"
@@ -227,7 +230,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116019,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telluride",
     "wof:parent_id":102084125,
     "wof:placetype":"locality",

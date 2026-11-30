@@ -18,6 +18,12 @@
     "lbl:longitude":-73.866885,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85978743 name=Greenburgh language=und privateuse=variant: \"Dobbs Ferry was incorporated as the Village of Greenburgh in 1873 and renamed in 1882; nearest is the town record.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":41.011132,
     "mps:longitude":-73.866885,
     "mz:hierarchy_label":1,
@@ -104,7 +110,7 @@
     "name:ukr_x_preferred":[
         "\u0414\u043e\u0431\u0431\u0441-\u0424\u0435\u0440\u0440\u0456"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Greenburgh"
     ],
     "name:vol_x_preferred":[
@@ -199,7 +205,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dobbs Ferry",
     "wof:parent_id":404523359,
     "wof:placetype":"locality",

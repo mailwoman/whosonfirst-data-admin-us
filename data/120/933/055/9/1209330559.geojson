@@ -29,13 +29,23 @@
     "lbl:bbox":"-80.78646,36.25597,-80.74646,36.29597",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209330559 name=Burch Station language=und privateuse=variant: \"'<holder> Station' is a form of the holder's own name, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1209330559 name=Burchs Station language=und privateuse=variant: \"Possessive spelling of 'Burch Station', the holder's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Burch"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Burch Station",
         "Burchs Station"
     ],
@@ -60,7 +70,7 @@
         }
     ],
     "wof:id":1209330559,
-    "wof:lastmodified":1566622801,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burch",
     "wof:parent_id":85633793,
     "wof:placetype":"locality",

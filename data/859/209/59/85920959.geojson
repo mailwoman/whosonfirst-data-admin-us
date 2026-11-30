@@ -18,6 +18,12 @@
     "lbl:longitude":-89.904178,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85920959 name=BYH language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":35.923887,
     "mps:longitude":-89.904178,
     "mz:hierarchy_label":1,
@@ -55,9 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Blytheville"
-    ],
-    "name:eng_x_variant":[
-        "BYH"
     ],
     "name:eus_x_preferred":[
         "Blytheville"
@@ -222,7 +225,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blytheville",
     "wof:parent_id":102083237,
     "wof:placetype":"locality",

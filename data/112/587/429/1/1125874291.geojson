@@ -18,6 +18,12 @@
     "lbl:longitude":-103.26909,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125874291 name=Cheyenne Pit language=und privateuse=variant: \"A pit (quarry) name, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -30,9 +36,6 @@
     ],
     "name:lld_x_preferred":[
         "Oral"
-    ],
-    "name:und_x_variant":[
-        "Cheyenne Pit"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -88,7 +91,7 @@
         }
     ],
     "wof:id":1125874291,
-    "wof:lastmodified":1690891839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oral",
     "wof:parent_id":1729395889,
     "wof:placetype":"locality",

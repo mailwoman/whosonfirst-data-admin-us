@@ -18,15 +18,18 @@
     "lbl:longitude":-120.70924,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125880703 name=Virden language=und privateuse=variant: \"Nearest is a Virden locality record in Kittitas County 1.6 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "Lauderdale Junction"
-    ],
-    "name:und_x_variant":[
-        "Virden"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -79,7 +82,7 @@
         }
     ],
     "wof:id":1125880703,
-    "wof:lastmodified":1566635551,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lauderdale Junction",
     "wof:parent_id":102084259,
     "wof:placetype":"locality",

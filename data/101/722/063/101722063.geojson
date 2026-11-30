@@ -16,6 +16,12 @@
     "lbl:longitude":-96.456353,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101722063 name=Eden language=und privateuse=variant: \"Nearest is a 1729 record with no concordance under Eden Township; Hudson was platted as Eden.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":43.130274,
     "mps:longitude":-96.456353,
     "mz:hierarchy_label":1,
@@ -114,7 +120,7 @@
     "name:ukr_x_preferred":[
         "\u0413\u0430\u0434\u0441\u043e\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Eden"
     ],
     "name:urd_x_preferred":[
@@ -209,7 +215,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116247,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hudson",
     "wof:parent_id":404490351,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-71.115987,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85950329 name=Old Cambridge language=und privateuse=variant: \"Old Cambridge is the Harvard Square district, one of several villages inside the city, not a name for the whole city.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":42.386109,
     "mps:longitude":-71.134337,
     "mz:hierarchy_label":1,
@@ -290,9 +296,6 @@
     "name:ukr_x_variant":[
         "\u041a\u0435\u043c\u0431\u0440\u0438\u0434\u0436"
     ],
-    "name:und_x_variant":[
-        "Old Cambridge"
-    ],
     "name:urd_x_preferred":[
         "\u06a9\u06cc\u0645\u0628\u0631\u062c\u060c \u0645\u06cc\u0633\u0627\u0686\u0648\u0633\u0679\u0633"
     ],
@@ -405,7 +408,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cambridge",
     "wof:parent_id":404476475,
     "wof:placetype":"locality",

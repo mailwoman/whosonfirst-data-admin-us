@@ -18,6 +18,12 @@
     "lbl:longitude":-83.512717,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85936471 name=TMA language=eng privateuse=variant: \"IATA or FAA code of the airport serving the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":31.465756,
     "mps:longitude":-83.512717,
     "mz:hierarchy_label":1,
@@ -61,9 +67,6 @@
     ],
     "name:eng_x_preferred":[
         "Tifton"
-    ],
-    "name:eng_x_variant":[
-        "TMA"
     ],
     "name:eus_x_preferred":[
         "Tifton"
@@ -218,7 +221,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tifton",
     "wof:parent_id":102084483,
     "wof:placetype":"locality",

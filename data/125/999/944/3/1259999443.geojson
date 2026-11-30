@@ -28,6 +28,16 @@
     "lbl:bbox":"-78.19751,39.67287,-78.15751,39.71287",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1259999443 name=Alpine Depot language=und privateuse=variant: \"Alpine Depot was the railroad stop and post office name of this community opposite Hancock, Maryland; recalled, not confirmed in the database.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1259999443 name=Alpine Station language=und privateuse=variant: \"Alpine Station is the station form of the same Alpine Depot name for this community; recalled, not confirmed in the database.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,9 +71,11 @@
     "name:rus_x_preferred":[
         "\u0425\u044d\u043d\u043a\u043e\u043a"
     ],
-    "name:und_x_variant":[
-        "Alpine Station",
+    "name:und_x_historical":[
         "Alpine Depot",
+        "Alpine Station"
+    ],
+    "name:und_x_variant":[
         "Brosius"
     ],
     "name:vie_x_preferred":[
@@ -96,7 +108,7 @@
         }
     ],
     "wof:id":1259999443,
-    "wof:lastmodified":1636499734,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hancock",
     "wof:parent_id":102082649,
     "wof:placetype":"locality",

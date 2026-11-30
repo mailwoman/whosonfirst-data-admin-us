@@ -28,6 +28,12 @@
     "lbl:bbox":"-86.40222,35.48368,-86.36222,35.52368",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209826389 name=Caldwell Station language=und privateuse=variant: \"Caldwell Station is a railroad or store form of the holder's own name Caldwell, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -106,8 +112,10 @@
     "name:ukr_x_preferred":[
         "\u041a\u043e\u043b\u0434\u0432\u0435\u043b\u043b"
     ],
+    "name:und_x_historical":[
+        "Caldwell Station"
+    ],
     "name:und_x_variant":[
-        "Caldwell Station",
         "Coldwell"
     ],
     "name:vol_x_preferred":[
@@ -139,7 +147,7 @@
         }
     ],
     "wof:id":1209826389,
-    "wof:lastmodified":1636498467,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caldwell",
     "wof:parent_id":102086459,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-105.662201,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85976601 name=RUI language=eng privateuse=variant: \"IATA airport code for the holder's airport, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":33.360859,
     "mps:longitude":-105.662201,
     "mz:hierarchy_label":1,
@@ -43,9 +49,6 @@
     ],
     "name:eng_x_preferred":[
         "Ruidoso"
-    ],
-    "name:eng_x_variant":[
-        "RUI"
     ],
     "name:eus_x_preferred":[
         "Ruidoso"
@@ -197,7 +200,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116111,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ruidoso",
     "wof:parent_id":102081577,
     "wof:placetype":"locality",

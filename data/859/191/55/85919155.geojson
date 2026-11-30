@@ -14,6 +14,16 @@
     "lbl:longitude":-109.891672,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85919155 name=Pinetop language=eng privateuse=variant: \"Pinetop is the neighbouring community, not the country-club census place; namesake 2018 km away is unrelated.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85919155 name=Pinetop-Lakeside language=und privateuse=variant: \"85917577 is the incorporated town of Pinetop-Lakeside 6.3 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":34.114301,
     "mps:longitude":-109.891672,
     "mz:hierarchy_label":1,
@@ -21,12 +31,6 @@
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Pinetop Country Club"
-    ],
-    "name:eng_x_variant":[
-        "Pinetop"
-    ],
-    "name:und_x_variant":[
-        "Pinetop-Lakeside"
     ],
     "qs:a0":"United States",
     "qs:a1":"*Arizona",
@@ -80,7 +84,7 @@
         }
     ],
     "wof:id":85919155,
-    "wof:lastmodified":1722115904,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pinetop Country Club",
     "wof:parent_id":102081137,
     "wof:placetype":"locality",

@@ -29,16 +29,28 @@
     "lbl:bbox":"-83.00963,40.33756,-82.96963,40.37756",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310124967 name=Eden language=und privateuse=variant: \"Leonardsburg was platted as Eden; the namesake record is an Eden Township record 58 km away in another county.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1310124967 name=Eden Station language=und privateuse=variant: \"Station form of the holder's earlier name Eden.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Leonardsburg"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Eden",
-        "Leonardsburgh",
         "Eden Station"
+    ],
+    "name:und_x_variant":[
+        "Leonardsburgh"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -65,7 +77,7 @@
         }
     ],
     "wof:id":1310124967,
-    "wof:lastmodified":1613720788,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leonardsburg",
     "wof:parent_id":404524373,
     "wof:placetype":"locality",

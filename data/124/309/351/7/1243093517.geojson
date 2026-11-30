@@ -29,6 +29,12 @@
     "lbl:bbox":"-93.63188,38.84557,-93.59188,38.88557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1243093517 name=Grover language=und privateuse=variant: \"Namesake is only the Grover Township centroid 5.3 km away; Valley City carries a run of earlier names (Gallaher Mills, Millford, Kirkpatricks Mill) and Grover reads as one of them.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,10 +71,12 @@
     "name:swe_x_preferred":[
         "Valley City"
     ],
+    "name:und_x_historical":[
+        "Grover"
+    ],
     "name:und_x_variant":[
         "Gallaher Mills",
         "Millford",
-        "Grover",
         "Kirkpatricks Mill",
         "Gallaher Mills Settlement"
     ],
@@ -103,7 +111,7 @@
         }
     ],
     "wof:id":1243093517,
-    "wof:lastmodified":1613738065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Valley City",
     "wof:parent_id":404518307,
     "wof:placetype":"locality",

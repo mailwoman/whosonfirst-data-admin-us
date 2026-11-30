@@ -16,6 +16,16 @@
     "lbl:longitude":-94.965473,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101724811 name=Goose Creek language=und privateuse=variant: \"Goose Creek was a separate city consolidated with Pelly and Baytown in 1947; the namesake record is in Kentucky.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101724811 name=HPY language=eng privateuse=variant: \"Three-letter airport code for the airport serving the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":29.738913,
     "mps:longitude":-94.965473,
     "mz:hierarchy_label":1,
@@ -68,9 +78,6 @@
     ],
     "name:eng_x_preferred":[
         "Baytown"
-    ],
-    "name:eng_x_variant":[
-        "HPY"
     ],
     "name:eus_x_preferred":[
         "Baytown"
@@ -173,9 +180,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0411\u0435\u0439\u0442\u0430\u0443\u043d"
-    ],
-    "name:und_x_variant":[
-        "Goose Creek"
     ],
     "name:urd_x_preferred":[
         "\u0628\u06d2\u0679\u0627\u0624\u0646\u060c \u0679\u06cc\u06a9\u0633\u0627\u0633"
@@ -353,7 +357,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116292,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Baytown",
     "wof:parent_id":102081111,

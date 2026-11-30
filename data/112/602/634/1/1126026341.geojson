@@ -18,6 +18,12 @@
     "lbl:longitude":-77.86138,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1126026341 name=Rectortown Station language=und privateuse=variant: \"Holder's own name with a rail or wharf suffix, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -34,7 +40,7 @@
     "name:lld_x_preferred":[
         "Rectortown"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Rectortown Station"
     ],
     "qs_pg:aaroncc":"US",
@@ -89,7 +95,7 @@
         }
     ],
     "wof:id":1126026341,
-    "wof:lastmodified":1690891187,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rectortown",
     "wof:parent_id":102086717,
     "wof:placetype":"locality",

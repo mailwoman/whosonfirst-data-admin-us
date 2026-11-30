@@ -18,6 +18,12 @@
     "lbl:longitude":-80.83398,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125880475 name=Munson Hill Station language=und privateuse=variant: \"'<holder> Station' form of the holder's own name, the community's earlier railroad-era name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -25,7 +31,7 @@
     "name:eng_x_preferred":[
         "Munson Hill"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Munson Hill Station"
     ],
     "qs_pg:aaroncc":"US",
@@ -81,7 +87,7 @@
         }
     ],
     "wof:id":1125880475,
-    "wof:lastmodified":1613728686,
+    "wof:lastmodified":1796066469,
     "wof:name":"Munson Hill",
     "wof:parent_id":404524807,
     "wof:placetype":"locality",

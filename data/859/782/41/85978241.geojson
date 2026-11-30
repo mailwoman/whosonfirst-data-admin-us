@@ -18,6 +18,12 @@
     "lbl:longitude":-74.016015,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85978241 name=Cornwall language=eng privateuse=variant: \"The village was incorporated as Cornwall and renamed Cornwall-on-Hudson; nearest is the town centroid record.\"",
+            "property":"name:eng_x_historical"
+        }
+    ],
     "mps:latitude":41.436372,
     "mps:longitude":-74.016015,
     "mz:hierarchy_label":1,
@@ -38,11 +44,13 @@
     "name:deu_x_preferred":[
         "Cornwall-on-Hudson"
     ],
+    "name:eng_x_historical":[
+        "Cornwall"
+    ],
     "name:eng_x_preferred":[
         "Cornwall on Hudson"
     ],
     "name:eng_x_variant":[
-        "Cornwall",
         "Cornwall Hdsn",
         "Cornwall Hud",
         "Cornwall Hudson",
@@ -176,7 +184,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cornwall-on-Hudson",
     "wof:parent_id":404522801,
     "wof:placetype":"locality",

@@ -16,6 +16,12 @@
     "lbl:longitude":-96.785336,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101721911 name=BKX language=eng privateuse=variant: \"Airport or station location code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":44.30217,
     "mps:longitude":-96.785336,
     "mz:hierarchy_label":1,
@@ -62,9 +68,6 @@
     ],
     "name:eng_x_preferred":[
         "Brookings"
-    ],
-    "name:eng_x_variant":[
-        "BKX"
     ],
     "name:eus_x_preferred":[
         "Brookings"
@@ -387,7 +390,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116343,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Brookings",
     "wof:parent_id":404490145,

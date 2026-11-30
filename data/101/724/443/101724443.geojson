@@ -16,6 +16,20 @@
     "lbl:longitude":-97.33181,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101724443 name=DFW language=eng privateuse=variant: \"Three-letter airport code for the airport serving the holder.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101724443 name=Valor de Fortaleza language=spa privateuse=variant: \"DFW names the Dallas-Fort Worth metroplex and its airport, which lies outside central Fort Worth, and the two Spanish rows are a word-for-word machine translation of Fort and Worth that no Spanish speaker uses.\"",
+            "property":"name:spa_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101724443 name=Ciudad del Valor de Fortaleza language=spa privateuse=variant: \"DFW names the Dallas-Fort Worth metroplex and its airport, which lies outside central Fort Worth, and the two Spanish rows are a word-for-word machine translation of Fort and Worth that no Spanish speaker uses.\"",
+            "property":"name:spa_x_variant"
+        }
+    ],
     "mps:latitude":32.729442,
     "mps:longitude":-97.33181,
     "mz:hierarchy_label":1,
@@ -104,7 +118,6 @@
         "Fort Worth"
     ],
     "name:eng_x_variant":[
-        "DFW",
         "Fortworth",
         "Ft Worth",
         "Ft. Worth",
@@ -299,10 +312,6 @@
     "name:spa_x_preferred":[
         "Fort Worth"
     ],
-    "name:spa_x_variant":[
-        "Ciudad del Valor de Fortaleza",
-        "Valor de Fortaleza"
-    ],
     "name:sqi_x_preferred":[
         "Fort Worth"
     ],
@@ -455,7 +464,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116296,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Fort Worth",
     "wof:parent_id":102083201,

@@ -18,6 +18,12 @@
     "lbl:longitude":-83.836268,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85936831 name=SYV language=eng privateuse=variant: \"IATA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":31.526959,
     "mps:longitude":-83.836268,
     "mz:hierarchy_label":1,
@@ -55,9 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Sylvester"
-    ],
-    "name:eng_x_variant":[
-        "SYV"
     ],
     "name:eus_x_preferred":[
         "Sylvester"
@@ -208,7 +211,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sylvester",
     "wof:parent_id":102084465,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-118.028513,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85923629 name=EMT language=eng privateuse=variant: \"Three-letter airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":34.074129,
     "mps:longitude":-118.028513,
     "mz:hierarchy_label":1,
@@ -69,7 +75,6 @@
         "El Monte"
     ],
     "name:eng_x_variant":[
-        "EMT",
         "Elmonte"
     ],
     "name:epo_x_preferred":[
@@ -298,7 +303,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116154,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Monte",
     "wof:parent_id":102086957,
     "wof:placetype":"locality",

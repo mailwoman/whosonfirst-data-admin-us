@@ -16,6 +16,12 @@
     "lbl:longitude":-84.198938,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101712161 name=DAY language=eng privateuse=variant: \"IATA airport code; the namesake Day is an unrelated Kentucky locality.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":39.760973,
     "mps:longitude":-84.198938,
     "mz:hierarchy_label":1,
@@ -87,9 +93,6 @@
     ],
     "name:eng_x_preferred":[
         "Dayton"
-    ],
-    "name:eng_x_variant":[
-        "DAY"
     ],
     "name:epo_x_preferred":[
         "Dayton"
@@ -485,7 +488,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116283,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Dayton",
     "wof:parent_id":404524075,

@@ -18,6 +18,12 @@
     "lbl:longitude":-90.66926,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125777741 name=Coopers Spur language=und privateuse=variant: \"Railroad spur named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -27,9 +33,6 @@
     ],
     "name:fra_x_preferred":[
         "Holden"
-    ],
-    "name:und_x_variant":[
-        "Coopers Spur"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -83,7 +86,7 @@
         }
     ],
     "wof:id":1125777741,
-    "wof:lastmodified":1566639384,
+    "wof:lastmodified":1796066469,
     "wof:name":"Holden",
     "wof:parent_id":102082463,
     "wof:placetype":"locality",

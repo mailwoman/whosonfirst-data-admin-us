@@ -18,15 +18,18 @@
     "lbl:longitude":-87.05389,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125960949 name=Duff language=und privateuse=variant: \"1125830387 is Duff, a GNIS and Wikidata community 3 km away in Patoka Township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "Millersport"
-    ],
-    "name:und_x_variant":[
-        "Duff"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -81,7 +84,7 @@
         }
     ],
     "wof:id":1125960949,
-    "wof:lastmodified":1613732191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Millersport",
     "wof:parent_id":404500573,
     "wof:placetype":"locality",

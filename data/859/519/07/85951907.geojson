@@ -14,6 +14,12 @@
     "lbl:longitude":-83.708244,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85951907 name=Fenton Twp language=eng privateuse=variant: \"The holder is an incorporated city outside Fenton Charter Township, a separate municipality with its own territory and residents; no gazetteer record of it was found.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.801365,
     "mps:longitude":-83.708244,
     "mz:hierarchy_label":1,
@@ -51,9 +57,6 @@
     ],
     "name:eng_x_preferred":[
         "Fenton"
-    ],
-    "name:eng_x_variant":[
-        "Fenton Twp"
     ],
     "name:eus_x_preferred":[
         "Fenton"
@@ -215,7 +218,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fenton",
     "wof:parent_id":404506595,
     "wof:placetype":"locality",

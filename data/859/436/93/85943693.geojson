@@ -18,6 +18,12 @@
     "lbl:longitude":-95.141427,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85943693 name=SPW language=eng privateuse=variant: \"Airport code for the holder's airport, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":43.143852,
     "mps:longitude":-95.141427,
     "mz:hierarchy_label":1,
@@ -61,9 +67,6 @@
     ],
     "name:eng_x_preferred":[
         "Spencer"
-    ],
-    "name:eng_x_variant":[
-        "SPW"
     ],
     "name:eus_x_preferred":[
         "Spencer"
@@ -331,7 +334,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116016,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Spencer",
     "wof:parent_id":102086269,

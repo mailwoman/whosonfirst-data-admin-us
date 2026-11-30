@@ -16,6 +16,12 @@
     "lbl:longitude":-82.647178,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101720807 name=AND language=eng privateuse=variant: \"Airport or location code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":34.510773,
     "mps:longitude":-82.647178,
     "mz:hierarchy_label":1,
@@ -73,9 +79,6 @@
     ],
     "name:eng_x_preferred":[
         "Anderson"
-    ],
-    "name:eng_x_variant":[
-        "AND"
     ],
     "name:epo_x_preferred":[
         "Anderson"
@@ -381,7 +384,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116377,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Anderson",
     "wof:parent_id":102085401,

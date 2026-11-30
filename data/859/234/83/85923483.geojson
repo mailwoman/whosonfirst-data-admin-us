@@ -18,6 +18,12 @@
     "lbl:longitude":-118.092774,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85923483 name=Pico language=und privateuse=variant: \"Pico was one of the two communities merged into Pico Rivera in 1958; the 3463 km namesake is unrelated.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":33.987396,
     "mps:longitude":-118.092774,
     "mz:hierarchy_label":1,
@@ -188,9 +194,6 @@
     "name:ukr_x_preferred":[
         "\u0420\u0456\u043a\u043e-\u0420\u0456\u0432'\u0454\u0440\u0430"
     ],
-    "name:und_x_variant":[
-        "Pico"
-    ],
     "name:urd_x_preferred":[
         "\u067e\u06cc\u06a9\u0648 \u0631\u06cc\u0648\u06cc\u0631\u0627"
     ],
@@ -273,7 +276,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pico Rivera",
     "wof:parent_id":102086957,
     "wof:placetype":"locality",

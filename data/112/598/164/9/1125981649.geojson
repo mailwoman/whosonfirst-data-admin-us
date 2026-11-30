@@ -18,6 +18,12 @@
     "lbl:longitude":-88.06837,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125981649 name=Margerum Switch language=und privateuse=variant: \"Holder's own name plus a railroad suffix; the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -25,7 +31,7 @@
     "name:eng_x_preferred":[
         "Margerum"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Margerum Switch"
     ],
     "qs_pg:aaroncc":"US",
@@ -79,7 +85,7 @@
         }
     ],
     "wof:id":1125981649,
-    "wof:lastmodified":1566637225,
+    "wof:lastmodified":1796066469,
     "wof:name":"Margerum",
     "wof:parent_id":102085625,
     "wof:placetype":"locality",

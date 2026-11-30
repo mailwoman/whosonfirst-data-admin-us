@@ -14,6 +14,16 @@
     "lbl:longitude":-90.409375,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85971749 name=POF language=eng privateuse=variant: \"IATA code of Poplar Bluff Municipal Airport.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85971749 name=Vinegar Hill language=und privateuse=variant: \"Nearest is a GeoNames-concorded locality (gn 4413125) 3.4 km away in Poplar Bluff Township, a separate named community.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":36.772494,
     "mps:longitude":-90.409375,
     "mz:hierarchy_label":1,
@@ -59,7 +69,6 @@
         "Poplar Bluff"
     ],
     "name:eng_x_variant":[
-        "POF",
         "Poplar Blf"
     ],
     "name:eus_x_preferred":[
@@ -154,9 +163,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041f\u043e\u043f\u043b\u0430\u0440-\u0411\u043b\u0430\u0444\u0444"
-    ],
-    "name:und_x_variant":[
-        "Vinegar Hill"
     ],
     "name:urd_x_preferred":[
         "\u067e\u0648\u067e\u0644\u0631 \u0628\u0644\u0641"
@@ -348,7 +354,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116200,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Poplar Bluff",
     "wof:parent_id":404516397,

@@ -16,6 +16,12 @@
     "lbl:longitude":-81.954592,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101712887 name=Ames language=und privateuse=variant: \"Amesville's post office was Ames; the namesake is the Ames Township record containing the holder.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":39.401582,
     "mps:longitude":-81.954592,
     "mz:hierarchy_label":1,
@@ -84,7 +90,7 @@
     "name:ukr_x_preferred":[
         "\u0415\u0439\u043c\u0441\u0432\u0456\u043b\u043b"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Ames"
     ],
     "name:vie_x_preferred":[
@@ -166,7 +172,7 @@
         }
     ],
     "wof:id":101712887,
-    "wof:lastmodified":1722116284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amesville",
     "wof:parent_id":404524819,
     "wof:placetype":"locality",

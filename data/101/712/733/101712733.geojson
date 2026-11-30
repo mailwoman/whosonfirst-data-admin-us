@@ -16,6 +16,12 @@
     "lbl:longitude":-82.602022,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101712733 name=Basil language=und privateuse=variant: \"Basil was a separate adjoining village that merged with Baltimore in 1945; the nearest namesake is an unrelated Kansas locality.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":39.843334,
     "mps:longitude":-82.602022,
     "mz:hierarchy_label":1,
@@ -89,9 +95,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0411\u0430\u043b\u0442\u0438\u043c\u043e\u0440"
-    ],
-    "name:und_x_variant":[
-        "Basil"
     ],
     "name:urd_x_preferred":[
         "\u0628\u0627\u0644\u0679\u06cc\u0645\u0648\u0631\u060c \u0627\u0648\u06c1\u0627\u0626\u06cc\u0648"
@@ -185,7 +188,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baltimore",
     "wof:parent_id":404523483,
     "wof:placetype":"locality",

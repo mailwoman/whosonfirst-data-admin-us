@@ -18,6 +18,12 @@
     "lbl:longitude":-87.100788,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85914797 name=Johns language=und privateuse=variant: \"Johns is the older mining town with its own GNIS record 1.1 km from North Johns.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":33.367973,
     "mps:longitude":-87.100788,
     "mz:hierarchy_label":1,
@@ -119,9 +125,6 @@
     "name:ukr_x_preferred":[
         "\u041d\u043e\u0440\u0442-\u0414\u0436\u043e\u043d\u0441"
     ],
-    "name:und_x_variant":[
-        "Johns"
-    ],
     "name:uzb_x_preferred":[
         "North Johns"
     ],
@@ -194,7 +197,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116214,
+    "wof:lastmodified":1796066469,
     "wof:name":"North Johns",
     "wof:parent_id":102085481,
     "wof:placetype":"locality",

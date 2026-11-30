@@ -18,6 +18,12 @@
     "lbl:longitude":-80.981188,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125777813 name=Flicks Corners language=und privateuse=variant: \"Flicks Corners has its own GeoNames-concordant record 1.8 km away in Milton Township.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.096109,
     "mps:longitude":-80.981188,
     "mz:hierarchy_label":1,
@@ -44,9 +50,6 @@
     ],
     "name:lld_x_preferred":[
         "Lake Milton"
-    ],
-    "name:und_x_variant":[
-        "Flicks Corners"
     ],
     "name:vol_x_preferred":[
         "Lake Milton"
@@ -128,7 +131,7 @@
         }
     ],
     "wof:id":1125777813,
-    "wof:lastmodified":1690892948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lake Milton",
     "wof:parent_id":404524007,
     "wof:placetype":"locality",

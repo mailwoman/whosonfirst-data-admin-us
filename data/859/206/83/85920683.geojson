@@ -18,6 +18,12 @@
     "lbl:longitude":-91.623262,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85920683 name=BVX language=eng privateuse=variant: \"IATA/FAA airport code, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":35.765873,
     "mps:longitude":-91.623262,
     "mz:hierarchy_label":1,
@@ -52,9 +58,6 @@
     ],
     "name:eng_x_preferred":[
         "Batesville"
-    ],
-    "name:eng_x_variant":[
-        "BVX"
     ],
     "name:eus_x_preferred":[
         "Batesville"
@@ -226,7 +229,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batesville",
     "wof:parent_id":102083875,
     "wof:placetype":"locality",

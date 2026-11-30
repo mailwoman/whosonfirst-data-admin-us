@@ -28,6 +28,12 @@
     "lbl:bbox":"-82.124,35.19012,-82.084,35.23012",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1344081059 name=Left Fork Eagle Fork Creek language=und privateuse=variant: \"Stream name, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,9 +51,6 @@
     ],
     "name:pol_x_preferred":[
         "Hickory Grove"
-    ],
-    "name:und_x_variant":[
-        "Left Fork Eagle Fork Creek"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -72,7 +75,7 @@
         }
     ],
     "wof:id":1344081059,
-    "wof:lastmodified":1566610315,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hickory Grove",
     "wof:parent_id":102087877,
     "wof:placetype":"locality",

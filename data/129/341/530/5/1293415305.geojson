@@ -29,17 +29,25 @@
     "lbl:bbox":"-81.18621,41.32005,-81.14621,41.36005",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293415305 name=Harrison Station language=und privateuse=variant: \"Holder also carries Harrison and Harrison Rapids; this is the same community's station-era name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Hiram Rapids"
     ],
+    "name:und_x_historical":[
+        "Harrison Station"
+    ],
     "name:und_x_variant":[
         "Harrison",
         "Harrison Rapids",
-        "Rapids",
-        "Harrison Station"
+        "Rapids"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -66,7 +74,7 @@
         }
     ],
     "wof:id":1293415305,
-    "wof:lastmodified":1613709807,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hiram Rapids",
     "wof:parent_id":404525661,
     "wof:placetype":"locality",

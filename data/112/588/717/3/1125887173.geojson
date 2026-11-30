@@ -18,6 +18,12 @@
     "lbl:longitude":-106.39392,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125887173 name=Battle Mountain language=und privateuse=variant: \"Battle Mountain is the mountain Gilman's mines stand on; the only namesake locality is in Nevada, 905 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -36,9 +42,6 @@
     ],
     "name:spa_x_preferred":[
         "Gilman"
-    ],
-    "name:und_x_variant":[
-        "Battle Mountain"
     ],
     "name:vol_x_preferred":[
         "Gilman"
@@ -98,7 +101,7 @@
         }
     ],
     "wof:id":1125887173,
-    "wof:lastmodified":1690891596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gilman",
     "wof:parent_id":102083397,
     "wof:placetype":"locality",

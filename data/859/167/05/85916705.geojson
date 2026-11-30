@@ -17,6 +17,16 @@
     "lbl:longitude":-158.036634,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85916705 name=Flat Creek language=eng privateuse=variant: \"Mining camp of Flat was also recorded as Flat Creek and Flat City; the namesake record is in Benewah County, Idaho, 3073 km away.\"",
+            "property":"name:eng_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85916705 name=FLT language=eng privateuse=variant: \"Three-letter airport code for the holder's airstrip, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":62.443965,
     "mps:longitude":-158.036634,
     "mz:hierarchy_label":1,
@@ -31,12 +41,13 @@
     "name:deu_x_preferred":[
         "Flat"
     ],
+    "name:eng_x_historical":[
+        "Flat Creek"
+    ],
     "name:eng_x_preferred":[
         "Flat"
     ],
     "name:eng_x_variant":[
-        "FLT",
-        "Flat Creek",
         "Flat City"
     ],
     "name:fas_x_preferred":[
@@ -151,7 +162,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Flat",
     "wof:parent_id":102081905,
     "wof:placetype":"locality",

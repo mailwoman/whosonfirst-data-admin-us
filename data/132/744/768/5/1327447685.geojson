@@ -28,6 +28,12 @@
     "lbl:bbox":"-142.57639,66.54861,-142.53639,66.58861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1327447685 name=Salmon Village language=und privateuse=variant: \"1343398029 is a distinct GeoNames-backed record for the relocated village 2.1 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,6 @@
         "Old Salmon Village"
     ],
     "name:und_x_variant":[
-        "Salmon Village",
         "Salmon"
     ],
     "src:geom":"geonames",
@@ -61,7 +66,7 @@
         }
     ],
     "wof:id":1327447685,
-    "wof:lastmodified":1566608441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Old Salmon Village",
     "wof:parent_id":102081905,
     "wof:placetype":"locality",

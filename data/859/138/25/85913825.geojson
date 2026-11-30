@@ -14,6 +14,12 @@
     "lbl:longitude":-85.481309,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85913825 name=AUO language=eng privateuse=variant: \"IATA/FAA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.600943,
     "mps:longitude":-85.481309,
     "mz:hierarchy_label":1,
@@ -63,9 +69,6 @@
     ],
     "name:eng_x_preferred":[
         "Auburn"
-    ],
-    "name:eng_x_variant":[
-        "AUO"
     ],
     "name:eus_x_preferred":[
         "Auburn"
@@ -400,7 +403,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115909,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Auburn",
     "wof:parent_id":102085751,

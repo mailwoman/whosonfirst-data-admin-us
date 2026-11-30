@@ -18,6 +18,12 @@
     "lbl:longitude":-76.47829,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125829189 name=Horn Point language=und privateuse=variant: \"Eastport was known as Horn Point before it was renamed.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,7 @@
     "name:ukr_x_preferred":[
         "\u0406\u0441\u0442\u043f\u043e\u0440\u0442"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Horn Point"
     ],
     "qs_pg:aaroncc":"US",
@@ -109,7 +115,7 @@
         }
     ],
     "wof:id":1125829189,
-    "wof:lastmodified":1566638464,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eastport",
     "wof:parent_id":102083469,
     "wof:placetype":"locality",

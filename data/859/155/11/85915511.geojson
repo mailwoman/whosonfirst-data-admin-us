@@ -18,6 +18,12 @@
     "lbl:longitude":-162.232895,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915511 name=WBB language=eng privateuse=variant: \"Three-letter airport location code carried as an English variant, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":63.483613,
     "mps:longitude":-162.232895,
     "mz:hierarchy_label":1,
@@ -54,7 +60,6 @@
         "Stebbins"
     ],
     "name:eng_x_variant":[
-        "WBB",
         "Stephens"
     ],
     "name:eus_x_preferred":[
@@ -210,7 +215,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116101,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stebbins",
     "wof:parent_id":102081401,
     "wof:placetype":"locality",

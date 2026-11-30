@@ -18,6 +18,12 @@
     "lbl:longitude":-74.132897,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975483 name=Passaic Park language=eng privateuse=variant: \"Passaic Park is a distinct residential section in the south of the city.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.853786,
     "mps:longitude":-74.132897,
     "mz:hierarchy_label":1,
@@ -61,9 +67,6 @@
     ],
     "name:eng_x_preferred":[
         "Passaic"
-    ],
-    "name:eng_x_variant":[
-        "Passaic Park"
     ],
     "name:epo_x_preferred":[
         "Passaic"
@@ -286,7 +289,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115943,
+    "wof:lastmodified":1796066469,
     "wof:name":"Passaic",
     "wof:parent_id":404477817,
     "wof:placetype":"locality",

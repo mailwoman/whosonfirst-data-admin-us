@@ -18,6 +18,12 @@
     "lbl:longitude":-111.40218,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125994757 name=Dewiner Inn language=und privateuse=variant: \"An inn named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -30,9 +36,6 @@
     ],
     "name:fra_x_preferred":[
         "Last Chance"
-    ],
-    "name:und_x_variant":[
-        "Dewiner Inn"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -86,7 +89,7 @@
         }
     ],
     "wof:id":1125994757,
-    "wof:lastmodified":1690891915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Last Chance",
     "wof:parent_id":102085125,
     "wof:placetype":"locality",

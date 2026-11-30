@@ -29,14 +29,17 @@
     "lbl:bbox":"-77.05301,35.9371,-77.01301,35.9771",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276779701 name=Quitsna language=und privateuse=variant: \"1242889709 is Quitsna, a Bertie County locality with its own GeoNames and Wikipedia concordance 3.4 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Grabtown"
-    ],
-    "name:und_x_variant":[
-        "Quitsna"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -62,7 +65,7 @@
         }
     ],
     "wof:id":1276779701,
-    "wof:lastmodified":1566621729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grabtown",
     "wof:parent_id":102087751,
     "wof:placetype":"locality",

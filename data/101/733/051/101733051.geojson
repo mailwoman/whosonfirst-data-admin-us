@@ -16,6 +16,12 @@
     "lbl:longitude":-89.841477,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101733051 name=ISW language=eng privateuse=variant: \"Three-letter airport code, never the settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":44.398361,
     "mps:longitude":-89.841477,
     "mz:hierarchy_label":1,
@@ -43,7 +49,6 @@
         "Wisconsin Rapids"
     ],
     "name:eng_x_variant":[
-        "ISW",
         "Wisc Rapids",
         "Wisc Rpds",
         "Wisconsin Rpds",
@@ -219,7 +224,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116315,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wisconsin Rapids",
     "wof:parent_id":404493677,
     "wof:placetype":"locality",

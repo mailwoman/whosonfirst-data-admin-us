@@ -14,6 +14,12 @@
     "lbl:longitude":-98.588562,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101724653 name=SAT language=eng privateuse=variant: \"Three-letter airport code for the airport serving the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":29.378999,
     "mps:longitude":-98.586008,
     "mz:hierarchy_label":1,
@@ -124,7 +130,6 @@
     "name:eng_x_variant":[
         "S Antonio",
         "S. Antonio",
-        "SAT",
         "Sanantonio"
     ],
     "name:epo_x_preferred":[
@@ -534,7 +539,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116297,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"San Antonio",
     "wof:parent_id":102082471,

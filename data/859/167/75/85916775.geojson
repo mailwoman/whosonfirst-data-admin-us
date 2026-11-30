@@ -18,6 +18,12 @@
     "lbl:longitude":-157.128512,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85916775 name=SLQ language=eng privateuse=variant: \"Three-letter airport code for the holder's airstrip, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":61.655238,
     "mps:longitude":-157.128512,
     "mz:hierarchy_label":1,
@@ -37,9 +43,6 @@
     ],
     "name:eng_x_preferred":[
         "Sleetmute"
-    ],
-    "name:eng_x_variant":[
-        "SLQ"
     ],
     "name:fas_x_preferred":[
         "\u0627\u0633\u0644\u06cc\u062a\u200c\u0645\u06cc\u0648\u062a\u060c \u0622\u0644\u0627\u0633\u06a9\u0627"
@@ -167,7 +170,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sleetmute",
     "wof:parent_id":102085877,
     "wof:placetype":"locality",

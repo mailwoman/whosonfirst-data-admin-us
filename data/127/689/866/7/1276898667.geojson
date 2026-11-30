@@ -28,6 +28,12 @@
     "lbl:bbox":"-83.24349,33.0482,-83.20349,33.0882",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276898667 name=Midway language=und privateuse=variant: \"Midway is the adjoining community paired with Hardwick (former Midway-Hardwick CDP); nearest namesake record is an unrelated one 62 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -39,7 +45,6 @@
     ],
     "name:und_x_variant":[
         "Midway-Hardwick",
-        "Midway",
         "Hardwich"
     ],
     "src:geom":"geonames",
@@ -67,7 +72,7 @@
         }
     ],
     "wof:id":1276898667,
-    "wof:lastmodified":1566620935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hardwick",
     "wof:parent_id":102082319,
     "wof:placetype":"locality",

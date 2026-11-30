@@ -14,6 +14,12 @@
     "lbl:longitude":-75.907316,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101717033 name=Larksville language=und privateuse=variant: \"101717011 Larksville is a separate borough with census and Wikidata concordances, 2.2 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.258622,
     "mps:longitude":-75.907316,
     "mz:hierarchy_label":1,
@@ -81,9 +87,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0415\u0434\u0432\u0430\u0440\u0434\u0441\u0432\u0456\u043b\u043b"
-    ],
-    "name:und_x_variant":[
-        "Larksville"
     ],
     "name:uzb_x_preferred":[
         "Edwardsville"
@@ -174,7 +177,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116349,
+    "wof:lastmodified":1796066469,
     "wof:name":"Edwardsville",
     "wof:parent_id":404486221,
     "wof:placetype":"locality",

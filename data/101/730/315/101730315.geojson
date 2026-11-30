@@ -16,6 +16,20 @@
     "lbl:longitude":-122.78284,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101730315 name=Fort Worden language=eng privateuse=variant: \"Former army fort and state park inside Port Townsend, never the town name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101730315 name=Fortworden language=eng privateuse=variant: \"Run-together form of Fort Worden, a fort inside Port Townsend.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101730315 name=Ft Worden language=eng privateuse=variant: \"Abbreviated form of Fort Worden, a fort inside Port Townsend.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":48.123093,
     "mps:longitude":-122.78284,
     "mz:hierarchy_label":1,
@@ -58,9 +72,6 @@
         "Port Townsend"
     ],
     "name:eng_x_variant":[
-        "Fort Worden",
-        "Fortworden",
-        "Ft Worden",
         "Porttownsend",
         "Pt Townsend",
         "Pt. Townsend",
@@ -242,7 +253,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116233,
+    "wof:lastmodified":1796066469,
     "wof:name":"Port Townsend",
     "wof:parent_id":102085365,
     "wof:placetype":"locality",

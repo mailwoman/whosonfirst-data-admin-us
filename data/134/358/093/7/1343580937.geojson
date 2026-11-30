@@ -29,10 +29,16 @@
     "lbl:bbox":"-70.69811,43.78313,-70.65811,43.82313",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1343580937 name=East Baldwin Mattocks Station language=und privateuse=variant: \"Compound of the holder's own name with its railroad station name (Mattocks), a form of the holder's name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "East Baldwin Mattocks Station"
     ],
     "src:geom":"geonames",
@@ -60,7 +66,7 @@
         }
     ],
     "wof:id":1343580937,
-    "wof:lastmodified":1613707598,
+    "wof:lastmodified":1796066469,
     "wof:name":"East Baldwin",
     "wof:parent_id":404475511,
     "wof:placetype":"locality",

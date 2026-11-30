@@ -14,6 +14,12 @@
     "lbl:longitude":-80.07226,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101718253 name=ERI language=eng privateuse=variant: \"Airport code for the airport serving the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.118843,
     "mps:longitude":-80.07226,
     "mz:hierarchy_label":1,
@@ -90,9 +96,6 @@
     ],
     "name:eng_x_preferred":[
         "Erie"
-    ],
-    "name:eng_x_variant":[
-        "ERI"
     ],
     "name:epo_x_preferred":[
         "Erie"
@@ -471,7 +474,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116393,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Erie",
     "wof:parent_id":404486673,

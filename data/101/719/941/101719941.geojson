@@ -31,6 +31,12 @@
     "lbl:longitude":-75.268655,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101719941 name=Palmer Township language=eng privateuse=variant: \"Palmer Township is the civil township that contains Palmer Heights (its parent localadmin); no second settlement.\"",
+            "property":"name:eng_x_historical"
+        }
+    ],
     "mps:latitude":40.69123,
     "mps:longitude":-75.268655,
     "mz:hierarchy_label":1,
@@ -45,11 +51,11 @@
     "name:deu_x_preferred":[
         "Palmer Heights"
     ],
+    "name:eng_x_historical":[
+        "Palmer Township"
+    ],
     "name:eng_x_preferred":[
         "Palmer Heights"
-    ],
-    "name:eng_x_variant":[
-        "Palmer Township"
     ],
     "name:fas_x_preferred":[
         "\u067e\u0627\u0644\u0645\u0631 \u0647\u0627\u06cc\u062a\u0633"
@@ -176,7 +182,7 @@
         }
     ],
     "wof:id":101719941,
-    "wof:lastmodified":1722116402,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palmer Heights",
     "wof:parent_id":404486371,
     "wof:placetype":"locality",

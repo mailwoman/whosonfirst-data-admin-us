@@ -16,6 +16,12 @@
     "lbl:longitude":-79.927809,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101720149 name=Lyndora language=eng privateuse=variant: \"Lyndora is one of the two communities in the combined census place, with its own record (GeoNames 5199358) 2.3 km away.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.873118,
     "mps:longitude":-79.927809,
     "mz:hierarchy_label":1,
@@ -38,9 +44,6 @@
     ],
     "name:eng_x_preferred":[
         "Homeacre-Lyndora"
-    ],
-    "name:eng_x_variant":[
-        "Lyndora"
     ],
     "name:eus_x_preferred":[
         "Homeacre-Lyndora"
@@ -175,7 +178,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Homeacre-Lyndora",
     "wof:parent_id":404485059,
     "wof:placetype":"locality",

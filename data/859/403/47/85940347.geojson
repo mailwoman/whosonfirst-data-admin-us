@@ -14,6 +14,12 @@
     "lbl:longitude":-89.666676,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85940347 name=Saline language=und privateuse=variant: \"Grantfork's post office and earlier name was Saline; the namesake is the adjacent Saline Township centroid, not a settlement.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":38.831491,
     "mps:longitude":-89.666676,
     "mz:hierarchy_label":1,
@@ -85,7 +91,7 @@
     "name:ukr_x_preferred":[
         "\u0413\u0440\u0430\u043d\u0442\u0444\u043e\u0440\u043a"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Saline"
     ],
     "name:vie_x_preferred":[
@@ -177,7 +183,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grantfork",
     "wof:parent_id":404496723,
     "wof:placetype":"locality",

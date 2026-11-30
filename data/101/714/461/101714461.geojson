@@ -16,6 +16,24 @@
     "lbl:longitude":-97.602513,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101714461 name=Oklahoma language=und privateuse=variant: \"Oklahoma (und variant) is the name of the state, Roble and Ciudad de Roble are Spanish for oak and oak city and have no connection to Oklahoma City, and The City is a generic phrase.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101714461 name=Roble language=spa privateuse=variant: \"Oklahoma (und variant) is the name of the state, Roble and Ciudad de Roble are Spanish for oak and oak city and have no connection to Oklahoma City, and The City is a generic phrase.\"",
+            "property":"name:spa_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101714461 name=Ciudad de Roble language=spa privateuse=variant: \"Oklahoma (und variant) is the name of the state, Roble and Ciudad de Roble are Spanish for oak and oak city and have no connection to Oklahoma City, and The City is a generic phrase.\"",
+            "property":"name:spa_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101714461 name=The City language=eng privateuse=colloquial: \"Oklahoma (und variant) is the name of the state, Roble and Ciudad de Roble are Spanish for oak and oak city and have no connection to Oklahoma City, and The City is a generic phrase.\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":35.393761,
     "mps:longitude":-97.602513,
     "mz:hierarchy_label":1,
@@ -120,7 +138,6 @@
     ],
     "name:eng_x_colloquial":[
         "OKC",
-        "The City",
         "The 405"
     ],
     "name:eng_x_preferred":[
@@ -398,10 +415,6 @@
     "name:spa_x_preferred":[
         "Oklahoma City"
     ],
-    "name:spa_x_variant":[
-        "Ciudad de Roble",
-        "Roble"
-    ],
     "name:sqi_x_preferred":[
         "Oklahoma City"
     ],
@@ -446,9 +459,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041e\u043a\u043b\u0430\u0445\u043e\u043c\u0430-\u0421\u0456\u0442\u0456"
-    ],
-    "name:und_x_variant":[
-        "Oklahoma"
     ],
     "name:urd_x_preferred":[
         "\u0627\u0648\u06a9\u0644\u0627\u06c1\u0648\u0645\u0627 \u0634\u06c1\u0631\u060c \u0627\u0648\u06a9\u0644\u0627\u06c1\u0648\u0645\u0627"
@@ -666,7 +676,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116274,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Oklahoma City",
     "wof:parent_id":102082577,

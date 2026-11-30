@@ -18,6 +18,12 @@
     "lbl:longitude":-133.687841,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85917101 name=EDA language=eng privateuse=variant: \"Three-letter airport code for the holder's airstrip, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":55.979017,
     "mps:longitude":-133.687841,
     "mz:hierarchy_label":1,
@@ -43,9 +49,6 @@
     ],
     "name:eng_x_preferred":[
         "Edna Bay"
-    ],
-    "name:eng_x_variant":[
-        "EDA"
     ],
     "name:eus_x_preferred":[
         "Edna Bay"
@@ -164,7 +167,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Edna Bay",
     "wof:parent_id":1108960991,
     "wof:placetype":"locality",

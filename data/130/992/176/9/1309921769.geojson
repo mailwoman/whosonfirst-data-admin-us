@@ -28,6 +28,12 @@
     "lbl:bbox":"-111.50817,32.06341,-111.46817,32.10341",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1309921769 name=San Pedro Well language=und privateuse=variant: \"Holder's own name plus Well; earlier form of the village name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -139,10 +145,12 @@
     "name:ukr_x_preferred":[
         "\u0421\u0430\u043d-\u041f\u0435\u0434\u0440\u043e"
     ],
+    "name:und_x_historical":[
+        "San Pedro Well"
+    ],
     "name:und_x_variant":[
         "Viopuli",
-        "Viopoli",
-        "San Pedro Well"
+        "Viopoli"
     ],
     "name:urd_x_preferred":[
         "\u0633\u0627\u0646 \u067e\u06cc\u0688\u0631\u0648"
@@ -176,7 +184,7 @@
         }
     ],
     "wof:id":1309921769,
-    "wof:lastmodified":1794999722,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Pedro",
     "wof:parent_id":102081135,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-92.359857,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85921473 name=Victoria language=und privateuse=variant: \"Strong was founded and incorporated as Victoria before its renaming; the Victoria record 4.6 km away (gn 4134809) has no census or wiki identity.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":33.10793,
     "mps:longitude":-92.359857,
     "mz:hierarchy_label":1,
@@ -113,7 +119,7 @@
     "name:ukr_x_preferred":[
         "\u0421\u0442\u0440\u043e\u043d\u0433"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Victoria"
     ],
     "name:uzb_x_preferred":[
@@ -188,7 +194,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Strong",
     "wof:parent_id":102082501,
     "wof:placetype":"locality",

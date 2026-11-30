@@ -28,6 +28,12 @@
     "lbl:bbox":"-90.48037,32.71208,-90.44037,32.75208",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209741105 name=Taylors Switch language=und privateuse=variant: \"Differently named rail switch with no separate settlement record; not shown to have been the settlement's name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,8 +41,7 @@
         "Tinsley"
     ],
     "name:und_x_variant":[
-        "Lincoln",
-        "Taylors Switch"
+        "Lincoln"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -62,7 +67,7 @@
         }
     ],
     "wof:id":1209741105,
-    "wof:lastmodified":1566622952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tinsley",
     "wof:parent_id":102086661,
     "wof:placetype":"locality",

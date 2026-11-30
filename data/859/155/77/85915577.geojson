@@ -18,6 +18,16 @@
     "lbl:longitude":-149.106264,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915577 name=Palmer Siding language=und privateuse=variant: \"Holder's own name with Siding, the Alaska Railroad siding the town grew from.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85915577 name=PAQ language=eng privateuse=variant: \"Three-letter airport location code carried as an English variant, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":61.599454,
     "mps:longitude":-149.106264,
     "mz:hierarchy_label":1,
@@ -67,9 +77,6 @@
     ],
     "name:eng_x_preferred":[
         "Palmer"
-    ],
-    "name:eng_x_variant":[
-        "PAQ"
     ],
     "name:est_x_preferred":[
         "Palmer"
@@ -179,7 +186,7 @@
     "name:ukr_x_preferred":[
         "\u041f\u0430\u043b\u043c\u0435\u0440"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Palmer Siding"
     ],
     "name:urd_x_preferred":[
@@ -361,7 +368,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116101,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Palmer",
     "wof:parent_id":102081903,

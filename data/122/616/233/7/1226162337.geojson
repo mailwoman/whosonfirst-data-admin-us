@@ -29,6 +29,12 @@
     "lbl:bbox":"-80.28589,41.88367,-80.24589,41.92367",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226162337 name=Jacksonville Mine Junction language=und privateuse=variant: \"A rail junction named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,6 @@
         "Ivarea"
     ],
     "name:und_x_variant":[
-        "Jacksonville Mine Junction",
         "Population Corners"
     ],
     "src:geom":"geonames",
@@ -64,7 +69,7 @@
         }
     ],
     "wof:id":1226162337,
-    "wof:lastmodified":1613743990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ivarea",
     "wof:parent_id":404483185,
     "wof:placetype":"locality",

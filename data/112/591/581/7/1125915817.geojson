@@ -18,6 +18,12 @@
     "lbl:longitude":-82.26676,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125915817 name=Miakka language=und privateuse=variant: \"Old Myakka was founded as Miakka and the holder also carries Old Miakka; the Miakka record 1.1 km away is a second GNIS point for the same community.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,7 @@
     "name:lld_x_preferred":[
         "Old Miakka"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Miakka"
     ],
     "name:zho_x_preferred":[
@@ -95,7 +101,7 @@
         }
     ],
     "wof:id":1125915817,
-    "wof:lastmodified":1690892140,
+    "wof:lastmodified":1796066469,
     "wof:name":"Old Myakka",
     "wof:parent_id":102085795,
     "wof:placetype":"locality",

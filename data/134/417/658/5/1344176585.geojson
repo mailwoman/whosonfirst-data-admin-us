@@ -28,13 +28,19 @@
     "lbl:bbox":"-113.09,42.71824,-113.05,42.75824",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1344176585 name=Quigley Siding language=und privateuse=variant: \"Siding form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Quigley"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Quigley Siding"
     ],
     "src:geom":"geonames",
@@ -60,7 +66,7 @@
         }
     ],
     "wof:id":1344176585,
-    "wof:lastmodified":1566610918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quigley",
     "wof:parent_id":102085061,
     "wof:placetype":"locality",

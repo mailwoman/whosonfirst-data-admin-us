@@ -28,14 +28,17 @@
     "lbl:bbox":"-81.10565,37.37595,-81.06565,37.41595",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293803193 name=Lilly Grove language=und privateuse=variant: \"Lilly Grove is a separate locality 3 km away with its own GeoNames id and Wikipedia page.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Gardner Junction"
-    ],
-    "name:und_x_variant":[
-        "Lilly Grove"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -61,7 +64,7 @@
         }
     ],
     "wof:id":1293803193,
-    "wof:lastmodified":1566620566,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gardner Junction",
     "wof:parent_id":102082639,
     "wof:placetype":"locality",

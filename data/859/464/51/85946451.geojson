@@ -14,6 +14,12 @@
     "lbl:longitude":-95.620886,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85946451 name=CFV language=eng privateuse=variant: \"Airport code for the holder's airport, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":37.036679,
     "mps:longitude":-95.620886,
     "mz:hierarchy_label":1,
@@ -60,9 +66,6 @@
     ],
     "name:eng_x_preferred":[
         "Coffeyville"
-    ],
-    "name:eng_x_variant":[
-        "CFV"
     ],
     "name:eus_x_preferred":[
         "Coffeyville"
@@ -351,7 +354,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116012,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Coffeyville",
     "wof:parent_id":404504615,

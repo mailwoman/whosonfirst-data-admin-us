@@ -18,6 +18,12 @@
     "lbl:longitude":-77.77888,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125798321 name=Moselys Junction language=und privateuse=variant: \"Holder's name plus Junction, the community's earlier railroad name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,7 @@
     "name:jpn_x_preferred":[
         "\u30e2\u30fc\u30ba\u30ea\u30fc"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Moselys Junction"
     ],
     "name:vol_x_preferred":[
@@ -98,7 +104,7 @@
         }
     ],
     "wof:id":1125798321,
-    "wof:lastmodified":1690892719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moseley",
     "wof:parent_id":102085955,
     "wof:placetype":"locality",

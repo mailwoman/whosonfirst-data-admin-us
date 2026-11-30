@@ -16,6 +16,12 @@
     "lbl:longitude":-75.321088,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101716805 name=Richland Twp language=eng privateuse=variant: \"names the separate civil township (localadmin 404484765), a distinct municipality from the borough\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.472572,
     "mps:longitude":-75.321088,
     "mz:hierarchy_label":1,
@@ -38,9 +44,6 @@
     ],
     "name:eng_x_preferred":[
         "Richlandtown"
-    ],
-    "name:eng_x_variant":[
-        "Richland Twp"
     ],
     "name:eus_x_preferred":[
         "Richlandtown"
@@ -176,7 +179,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Richlandtown",
     "wof:parent_id":404482767,
     "wof:placetype":"locality",

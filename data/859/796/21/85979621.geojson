@@ -30,6 +30,12 @@
     "lbl:longitude":-77.768065,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85979621 name=Groveland language=eng privateuse=variant: \"Groveland hamlet stands at the town centre on the hill, distinct from the valley rail community; the nearest record is the town's no-concordance record.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.664759,
     "mps:longitude":-77.768065,
     "mz:hierarchy_label":1,
@@ -37,9 +43,6 @@
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Groveland Station"
-    ],
-    "name:eng_x_variant":[
-        "Groveland"
     ],
     "qs:a0":"United States",
     "qs:a1":"*New York",
@@ -118,7 +121,7 @@
         }
     ],
     "wof:id":85979621,
-    "wof:lastmodified":1722116400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Groveland Station",
     "wof:parent_id":404521985,
     "wof:placetype":"locality",

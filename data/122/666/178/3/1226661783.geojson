@@ -28,6 +28,12 @@
     "lbl:bbox":"-85.90997,33.73899,-85.86997,33.77899",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226661783 name=West Alexandria language=und privateuse=variant: \"West Alexandria is a separate populated record (population 3917, Wikidata) 1.7 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -90,8 +96,7 @@
     ],
     "name:und_x_variant":[
         "Ripling Springs",
-        "Mount Zion",
-        "West Alexandria"
+        "Mount Zion"
     ],
     "name:vol_x_preferred":[
         "Melrose"
@@ -119,7 +124,7 @@
         }
     ],
     "wof:id":1226661783,
-    "wof:lastmodified":1566642253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Melrose",
     "wof:parent_id":102085603,
     "wof:placetype":"locality",

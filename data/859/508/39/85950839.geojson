@@ -18,6 +18,12 @@
     "lbl:longitude":-71.194192,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85950839 name=OWD language=eng privateuse=variant: \"IATA/FAA airport code, not a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.187609,
     "mps:longitude":-71.194192,
     "mz:hierarchy_label":1,
@@ -60,8 +66,7 @@
         "Norwood"
     ],
     "name:eng_x_variant":[
-        "Norwood, Town of",
-        "OWD"
+        "Norwood, Town of"
     ],
     "name:eus_x_preferred":[
         "Norwood"
@@ -218,7 +223,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116073,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norwood",
     "wof:parent_id":404476589,
     "wof:placetype":"locality",

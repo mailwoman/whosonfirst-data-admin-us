@@ -18,6 +18,12 @@
     "lbl:longitude":-114.70533,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85917311 name=Algodones Land Grant language=und privateuse=variant: \"A land grant, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":32.596493,
     "mps:longitude":-114.70533,
     "mz:hierarchy_label":1,
@@ -137,9 +143,6 @@
     "name:ukr_x_preferred":[
         "\u0421\u0430\u043c\u0435\u0440\u0442\u043e\u043d"
     ],
-    "name:und_x_variant":[
-        "Algodones Land Grant"
-    ],
     "name:uzb_x_preferred":[
         "Somerton"
     ],
@@ -215,7 +218,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Somerton",
     "wof:parent_id":102081527,
     "wof:placetype":"locality",

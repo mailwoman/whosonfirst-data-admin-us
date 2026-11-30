@@ -14,6 +14,12 @@
     "lbl:longitude":-79.535954,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101717501 name=Knox Twp language=eng privateuse=variant: \"Names civil township localadmin 404486659 in the same county, a separate municipality that does not adjoin or contain the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.234884,
     "mps:longitude":-79.535954,
     "mz:hierarchy_label":1,
@@ -39,9 +45,6 @@
     ],
     "name:eng_x_preferred":[
         "Knox"
-    ],
-    "name:eng_x_variant":[
-        "Knox Twp"
     ],
     "name:eus_x_preferred":[
         "Knox"
@@ -180,7 +183,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Knox",
     "wof:parent_id":404482957,
     "wof:placetype":"locality",

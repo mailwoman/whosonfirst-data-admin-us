@@ -18,6 +18,12 @@
     "lbl:longitude":-159.569113,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915697 name=SHX language=eng privateuse=variant: \"Three-letter airport location code carried as an English variant, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":62.667626,
     "mps:longitude":-159.569113,
     "mz:hierarchy_label":1,
@@ -55,9 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Shageluk"
-    ],
-    "name:eng_x_variant":[
-        "SHX"
     ],
     "name:eus_x_preferred":[
         "Shageluk"
@@ -212,7 +215,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115962,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shageluk",
     "wof:parent_id":102081905,
     "wof:placetype":"locality",

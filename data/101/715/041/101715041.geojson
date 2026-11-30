@@ -16,6 +16,12 @@
     "lbl:longitude":-96.925468,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101715041 name=Avoca language=und privateuse=variant: \"Avoca is its own locality (GeoNames, Wikidata) 2.9 km north.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":34.988506,
     "mps:longitude":-96.925468,
     "mz:hierarchy_label":1,
@@ -270,9 +276,6 @@
     "name:ukr_x_preferred":[
         "\u0415\u0448\u0435\u0440"
     ],
-    "name:und_x_variant":[
-        "Avoca"
-    ],
     "name:uzb_x_preferred":[
         "Asher"
     ],
@@ -360,7 +363,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asher",
     "wof:parent_id":102084005,
     "wof:placetype":"locality",

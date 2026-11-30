@@ -18,6 +18,12 @@
     "lbl:longitude":-91.195807,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85943195 name=MXO language=eng privateuse=variant: \"Airport code for the holder's airport, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.238746,
     "mps:longitude":-91.195807,
     "mz:hierarchy_label":1,
@@ -58,9 +64,6 @@
     ],
     "name:eng_x_preferred":[
         "Monticello"
-    ],
-    "name:eng_x_variant":[
-        "MXO"
     ],
     "name:eus_x_preferred":[
         "Monticello"
@@ -222,7 +225,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monticello",
     "wof:parent_id":102086639,
     "wof:placetype":"locality",

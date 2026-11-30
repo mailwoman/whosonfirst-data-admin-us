@@ -18,6 +18,12 @@
     "lbl:longitude":-86.067797,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85941673 name=GUS language=eng privateuse=variant: \"IATA airport code for the holder's airport, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.756361,
     "mps:longitude":-86.067797,
     "mz:hierarchy_label":1,
@@ -61,9 +67,6 @@
     ],
     "name:eng_x_preferred":[
         "Peru"
-    ],
-    "name:eng_x_variant":[
-        "GUS"
     ],
     "name:eus_x_preferred":[
         "Peru"
@@ -253,7 +256,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peru",
     "wof:parent_id":404501295,
     "wof:placetype":"locality",

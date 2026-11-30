@@ -14,6 +14,16 @@
     "lbl:longitude":-76.982548,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85950303 name=Spencerville Knls language=eng privateuse=variant: \"Abbreviation of Spencerville Knolls, the separate subdivision locality 1259703023 (looked up for the next row).\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85950303 name=Spencerville Knolls language=eng privateuse=variant: \"Spencerville Knolls is a separate subdivision locality 0.9 km away with its own GeoNames id.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":39.123233,
     "mps:longitude":-76.982548,
     "mz:hierarchy_label":1,
@@ -30,10 +40,6 @@
     ],
     "name:eng_x_preferred":[
         "Spencerville"
-    ],
-    "name:eng_x_variant":[
-        "Spencerville Knls",
-        "Spencerville Knolls"
     ],
     "name:fas_x_preferred":[
         "\u0627\u0633\u067e\u0646\u0633\u0631\u0648\u06cc\u0644\u060c \u0645\u0631\u06cc\u0644\u0646\u062f"
@@ -131,7 +137,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Spencerville",
     "wof:parent_id":102082719,
     "wof:placetype":"locality",

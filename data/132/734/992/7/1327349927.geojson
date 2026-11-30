@@ -28,14 +28,22 @@
     "lbl:bbox":"-88.67394,33.71234,-88.63394,33.75234",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1327349927 name=Aberdeen Junction language=und privateuse=variant: \"Listed on Muldon beside Loohattan as earlier names of the rail junction for the Aberdeen branch; the namesake 137.7 km away in Holmes County is unrelated.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Muldon"
     ],
+    "name:und_x_historical":[
+        "Aberdeen Junction"
+    ],
     "name:und_x_variant":[
-        "Aberdeen Junction",
         "Loohattan",
         "Louhatten",
         "Loohatten"
@@ -67,7 +75,7 @@
         }
     ],
     "wof:id":1327349927,
-    "wof:lastmodified":1566607906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muldon",
     "wof:parent_id":102083163,
     "wof:placetype":"locality",

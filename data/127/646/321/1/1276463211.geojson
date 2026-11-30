@@ -29,13 +29,19 @@
     "lbl:bbox":"-79.8695,39.79619,-79.8295,39.83619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276463211 name=Bowood Mine language=und privateuse=variant: \"Mine form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Bowood"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Bowood Mine"
     ],
     "src:geom":"geonames",
@@ -63,7 +69,7 @@
         }
     ],
     "wof:id":1276463211,
-    "wof:lastmodified":1613714987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bowood",
     "wof:parent_id":404487053,
     "wof:placetype":"locality",

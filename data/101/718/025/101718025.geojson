@@ -16,6 +16,16 @@
     "lbl:longitude":-75.374123,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101718025 name=Chester Township language=eng privateuse=variant: \"Chester Township is a separate municipality with its own GeoNames-concorded record under its own localadmin.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101718025 name=Chester Twp language=eng privateuse=variant: \"Abbreviation of Chester Township, a separate municipality with its own GeoNames-concorded record.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":39.840512,
     "mps:longitude":-75.374123,
     "mz:hierarchy_label":1,
@@ -56,10 +66,6 @@
     ],
     "name:eng_x_preferred":[
         "Chester"
-    ],
-    "name:eng_x_variant":[
-        "Chester Township",
-        "Chester Twp"
     ],
     "name:epo_x_preferred":[
         "Chester"
@@ -265,7 +271,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116388,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chester",
     "wof:parent_id":404486425,
     "wof:placetype":"locality",

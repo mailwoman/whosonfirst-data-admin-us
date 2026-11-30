@@ -29,14 +29,25 @@
     "lbl:bbox":"-83.91806,43.57778,-83.87806,43.61778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276158189 name=Banks language=und privateuse=variant: \"Banks was one of the three villages merged into West Bay City in 1877; the nearest record is an unrelated Banks Township 207 km away.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1276158189 name=Salzburgh language=und privateuse=variant: \"Salzburg was one of the three villages merged into West Bay City in 1877.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1276158189 name=Wenona language=und privateuse=variant: \"Wenona was one of the three villages merged into West Bay City in 1877; the nearest record is unrelated Wenona, Illinois.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:und_x_variant":[
-        "Banks",
-        "Wenona",
         "West Bank City",
-        "Salzburgh",
         "West Bay City"
     ],
     "src:geom":"geonames",
@@ -65,7 +76,7 @@
         }
     ],
     "wof:id":1276158189,
-    "wof:lastmodified":1613714788,
+    "wof:lastmodified":1796066469,
     "wof:name":"West Bay City",
     "wof:parent_id":404506795,
     "wof:placetype":"locality",

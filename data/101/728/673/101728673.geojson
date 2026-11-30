@@ -18,6 +18,12 @@
     "lbl:longitude":-76.968114,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101728673 name=Claremont Wharf language=und privateuse=variant: \"Wharf form of the holder's own name, the landing settlement that preceded the town.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":37.226336,
     "mps:longitude":-76.968114,
     "mz:hierarchy_label":1,
@@ -95,7 +101,7 @@
     "name:ukr_x_preferred":[
         "\u041a\u043b\u0435\u0440\u043c\u043e\u043d\u0442"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Claremont Wharf"
     ],
     "name:uzb_x_preferred":[
@@ -179,7 +185,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Claremont",
     "wof:parent_id":102084895,
     "wof:placetype":"locality",

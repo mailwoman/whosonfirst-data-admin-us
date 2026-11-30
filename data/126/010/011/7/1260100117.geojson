@@ -28,6 +28,12 @@
     "lbl:bbox":"-76.3205,37.31736,-76.2805,37.35736",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1260100117 name=Bayside language=und privateuse=variant: \"Bayside is its own locality record (gn:4745879) 1.5 km away in Mathews County.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,6 @@
         "Motorun"
     ],
     "name:und_x_variant":[
-        "Bayside",
         "Motorum"
     ],
     "src:geom":"geonames",
@@ -62,7 +67,7 @@
         }
     ],
     "wof:id":1260100117,
-    "wof:lastmodified":1566623781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Motorun",
     "wof:parent_id":102087289,
     "wof:placetype":"locality",

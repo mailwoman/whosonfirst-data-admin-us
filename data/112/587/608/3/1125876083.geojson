@@ -18,6 +18,12 @@
     "lbl:longitude":-79.88341,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125876083 name=Cordesville Station language=und privateuse=variant: \"Holder name plus Station.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -28,7 +34,7 @@
     "name:tur_x_preferred":[
         "Cordesville"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Cordesville Station"
     ],
     "qs_pg:aaroncc":"US",
@@ -81,7 +87,7 @@
         }
     ],
     "wof:id":1125876083,
-    "wof:lastmodified":1690891847,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cordesville",
     "wof:parent_id":102085397,
     "wof:placetype":"locality",

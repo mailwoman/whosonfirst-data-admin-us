@@ -18,6 +18,16 @@
     "lbl:longitude":-122.718931,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85922693 name=Franklin Town language=und privateuse=variant: \"Franklin Town was an 1850s settlement beside Santa Rosa that was abandoned for it; the nearest namesake is Franklin, Massachusetts.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85922693 name=STS language=eng privateuse=variant: \"Three-letter airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":38.463407,
     "mps:longitude":-122.718931,
     "mz:hierarchy_label":1,
@@ -84,7 +94,6 @@
         "Santa Rosa"
     ],
     "name:eng_x_variant":[
-        "STS",
         "Santarosa",
         "Sta Rosa",
         "Sta. Rosa"
@@ -266,9 +275,6 @@
     "name:ukr_x_preferred":[
         "\u0421\u0430\u043d\u0442\u0430-\u0420\u043e\u0441\u0430"
     ],
-    "name:und_x_variant":[
-        "Franklin Town"
-    ],
     "name:urd_x_preferred":[
         "\u0633\u06cc\u0646\u0679\u0627 \u0631\u0648\u0633\u0627"
     ],
@@ -447,7 +453,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115987,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Santa Rosa",
     "wof:parent_id":102081671,

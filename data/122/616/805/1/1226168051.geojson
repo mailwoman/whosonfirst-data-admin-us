@@ -29,14 +29,17 @@
     "lbl:bbox":"-76.9472,39.99426,-76.9072,40.03426",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1226168051 name=Roler language=und privateuse=variant: \"Roler 1276567993 is a separate GeoNames locality 0.5 km away in Dover Township, across the township line from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Detters Mill"
-    ],
-    "name:und_x_variant":[
-        "Roler"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +67,7 @@
         }
     ],
     "wof:id":1226168051,
-    "wof:lastmodified":1613743992,
+    "wof:lastmodified":1796066469,
     "wof:name":"Detters Mill",
     "wof:parent_id":404487949,
     "wof:placetype":"locality",

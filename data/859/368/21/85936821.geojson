@@ -18,6 +18,12 @@
     "lbl:longitude":-83.978242,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85936821 name=TVI language=eng privateuse=variant: \"IATA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":30.840007,
     "mps:longitude":-83.978242,
     "mz:hierarchy_label":1,
@@ -63,7 +69,6 @@
         "Thomasville"
     ],
     "name:eng_x_variant":[
-        "TVI",
         "Tville"
     ],
     "name:eus_x_preferred":[
@@ -246,7 +251,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thomasville",
     "wof:parent_id":102083601,
     "wof:placetype":"locality",

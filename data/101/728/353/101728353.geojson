@@ -16,6 +16,12 @@
     "lbl:longitude":-72.57541,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101728353 name=MPV language=eng privateuse=variant: \"IATA/FAA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":44.263716,
     "mps:longitude":-72.57541,
     "mz:hierarchy_label":1,
@@ -119,9 +125,6 @@
     ],
     "name:eng_x_preferred":[
         "Montpelier"
-    ],
-    "name:eng_x_variant":[
-        "MPV"
     ],
     "name:epo_x_preferred":[
         "Montpelier"
@@ -614,7 +617,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116351,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Montpelier",
     "wof:parent_id":404527079,

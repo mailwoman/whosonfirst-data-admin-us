@@ -29,6 +29,12 @@
     "lbl:bbox":"-93.58408,35.45758,-93.54408,35.49758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209930187 name=Union City language=und privateuse=variant: \"Union City has its own record (gn 4134328) in Johnson County 1.9 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,9 +43,6 @@
     ],
     "name:fas_x_preferred":[
         "\u0633\u0648\u0644\u0641\u0648\u0631 \u0627\u0633\u067e\u0631\u06cc\u0646\u06af\u0632"
-    ],
-    "name:und_x_variant":[
-        "Union City"
     ],
     "name:zho_x_preferred":[
         "\u85a9\u723e\u5f17\u65af\u666e\u6797\u65af"
@@ -68,7 +71,7 @@
         }
     ],
     "wof:id":1209930187,
-    "wof:lastmodified":1566622636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sulphur Springs",
     "wof:parent_id":102083251,
     "wof:placetype":"locality",

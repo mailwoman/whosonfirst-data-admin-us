@@ -18,6 +18,12 @@
     "lbl:longitude":-74.937884,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975613 name=Magnolia language=und privateuse=variant: \"Berlin (Long-a-Coming) was briefly renamed Magnolia in 1867 before becoming Berlin; Magnolia borough 11 km away is unrelated.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":39.790023,
     "mps:longitude":-74.937884,
     "mz:hierarchy_label":1,
@@ -125,7 +131,7 @@
     "name:ukr_x_preferred":[
         "\u0411\u0435\u0440\u043b\u0456\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Magnolia"
     ],
     "name:urd_x_preferred":[
@@ -213,7 +219,7 @@
         }
     ],
     "wof:id":85975613,
-    "wof:lastmodified":1722116090,
+    "wof:lastmodified":1796066469,
     "wof:name":"Berlin",
     "wof:parent_id":404477985,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-147.629116,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915635 name=FAI language=eng privateuse=variant: \"Three-letter airport location code carried as an English variant, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":64.82944,
     "mps:longitude":-147.629116,
     "mz:hierarchy_label":1,
@@ -100,9 +106,6 @@
     ],
     "name:eng_x_preferred":[
         "Fairbanks"
-    ],
-    "name:eng_x_variant":[
-        "FAI"
     ],
     "name:epo_x_preferred":[
         "Fairbanks"
@@ -496,7 +499,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115961,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Fairbanks",
     "wof:parent_id":102081397,

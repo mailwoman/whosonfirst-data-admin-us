@@ -18,6 +18,12 @@
     "lbl:longitude":-100.906564,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85945289 name=Scott language=und privateuse=variant: \"Nearest is the Scott Township centroid; Scott was the earlier short name of Scott City itself.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":38.479984,
     "mps:longitude":-100.906564,
     "mz:hierarchy_label":1,
@@ -125,7 +131,7 @@
     "name:ukr_x_preferred":[
         "\u0421\u043a\u043e\u0442\u0442-\u0421\u0456\u0442\u0456"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Scott"
     ],
     "name:uzb_x_preferred":[
@@ -226,7 +232,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116014,
+    "wof:lastmodified":1796066469,
     "wof:name":"Scott City",
     "wof:parent_id":404504881,
     "wof:placetype":"locality",

@@ -16,6 +16,12 @@
     "lbl:longitude":-76.299877,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101720243 name=Creasy Station language=und privateuse=variant: \"Creasy was the railroad station name at Mifflinville; the town itself has been Mifflinville since it was laid out.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.031109,
     "mps:longitude":-76.299877,
     "mz:hierarchy_label":1,
@@ -83,9 +89,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041c\u0456\u0444\u0444\u043b\u0456\u043d\u0432\u0456\u043b\u043b"
-    ],
-    "name:und_x_variant":[
-        "Creasy Station"
     ],
     "name:uzb_x_preferred":[
         "Mifflinville"
@@ -173,7 +176,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116373,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mifflinville",
     "wof:parent_id":404483109,
     "wof:placetype":"locality",

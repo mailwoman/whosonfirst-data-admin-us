@@ -28,6 +28,12 @@
     "lbl:bbox":"-104.30605,43.22247,-104.26605,43.26247",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1259517959 name=Red Bird Store language=und privateuse=variant: \"Redbird is the store and post office site itself, so this is a form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,8 +49,10 @@
     "name:ita_x_preferred":[
         "Redbird"
     ],
+    "name:und_x_historical":[
+        "Red Bird Store"
+    ],
     "name:und_x_variant":[
-        "Red Bird Store",
         "Redbird Stone"
     ],
     "src:geom":"geonames",
@@ -70,7 +78,7 @@
         }
     ],
     "wof:id":1259517959,
-    "wof:lastmodified":1566641653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Redbird",
     "wof:parent_id":102080743,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-95.352878,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85944461 name=DNS language=eng privateuse=variant: \"Airport code for the holder's airport, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.015823,
     "mps:longitude":-95.352878,
     "mz:hierarchy_label":1,
@@ -52,9 +58,6 @@
     ],
     "name:eng_x_preferred":[
         "Denison"
-    ],
-    "name:eng_x_variant":[
-        "DNS"
     ],
     "name:eus_x_preferred":[
         "Denison"
@@ -235,7 +238,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Denison",
     "wof:parent_id":102086561,
     "wof:placetype":"locality",

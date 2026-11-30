@@ -29,13 +29,19 @@
     "lbl:bbox":"-94.51412,37.60255,-94.47412,37.64255",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1344081403 name=Barton City language=und privateuse=variant: \"Nearest is the Barton City Township centroid record (no concordance); Barton City is Hannon's earlier name, though Hannon's parent is Leroy Township.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Hannon"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Barton City"
     ],
     "src:geom":"geonames",
@@ -63,7 +69,7 @@
         }
     ],
     "wof:id":1344081403,
-    "wof:lastmodified":1613706246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hannon",
     "wof:parent_id":404515373,
     "wof:placetype":"locality",

@@ -28,14 +28,17 @@
     "lbl:bbox":"-111.55817,32.41062,-111.51817,32.45062",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276480869 name=Silver Bell language=und privateuse=variant: \"Silver Bell (gn 5314405, wd Q16900223) is the later company town 6.3 km from the old Silverbell townsite.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Silverbell"
-    ],
-    "name:und_x_variant":[
-        "Silver Bell"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -60,7 +63,7 @@
         }
     ],
     "wof:id":1276480869,
-    "wof:lastmodified":1566621758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Silverbell",
     "wof:parent_id":102081135,
     "wof:placetype":"locality",

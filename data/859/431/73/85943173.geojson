@@ -18,6 +18,12 @@
     "lbl:longitude":-92.907733,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85943173 name=MIW language=eng privateuse=variant: \"Airport code for the holder's airport, never a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.033527,
     "mps:longitude":-92.907733,
     "mz:hierarchy_label":1,
@@ -61,9 +67,6 @@
     ],
     "name:eng_x_preferred":[
         "Marshalltown"
-    ],
-    "name:eng_x_variant":[
-        "MIW"
     ],
     "name:eus_x_preferred":[
         "Marshalltown"
@@ -242,7 +245,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116019,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marshalltown",
     "wof:parent_id":102086231,
     "wof:placetype":"locality",

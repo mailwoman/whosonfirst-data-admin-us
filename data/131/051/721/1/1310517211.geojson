@@ -28,13 +28,19 @@
     "lbl:bbox":"-81.56288,34.77125,-81.52288,34.81125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310517211 name=Adam Station language=und privateuse=variant: \"Station form of the holder name stem.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Adamsburg"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Adam Station"
     ],
     "src:geom":"geonames",
@@ -60,7 +66,7 @@
         }
     ],
     "wof:id":1310517211,
-    "wof:lastmodified":1566625013,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adamsburg",
     "wof:parent_id":102085415,
     "wof:placetype":"locality",

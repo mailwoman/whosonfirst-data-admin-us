@@ -18,6 +18,12 @@
     "lbl:longitude":-161.412415,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915923 name=KWT language=eng privateuse=variant: \"Three-letter airport code for the holder, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":60.797491,
     "mps:longitude":-161.412415,
     "mz:hierarchy_label":1,
@@ -55,9 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Kwethluk"
-    ],
-    "name:eng_x_variant":[
-        "KWT"
     ],
     "name:eus_x_preferred":[
         "Kwethluk"
@@ -215,7 +218,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kwethluk",
     "wof:parent_id":102085877,
     "wof:placetype":"locality",

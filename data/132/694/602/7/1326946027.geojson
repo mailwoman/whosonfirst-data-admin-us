@@ -28,6 +28,12 @@
     "lbl:bbox":"-109.131,48.56611,-109.091,48.60611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1326946027 name=North Fork Siding language=und privateuse=variant: \"Siding form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,7 @@
     "name:swe_x_preferred":[
         "North Fork"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "North Fork Siding"
     ],
     "name:vol_x_preferred":[
@@ -84,7 +90,7 @@
         }
     ],
     "wof:id":1326946027,
-    "wof:lastmodified":1566607551,
+    "wof:lastmodified":1796066469,
     "wof:name":"North Fork",
     "wof:parent_id":102085171,
     "wof:placetype":"locality",

@@ -28,14 +28,17 @@
     "lbl:bbox":"-83.74267,34.04705,-83.70267,34.08705",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276568139 name=Mulberry language=und privateuse=variant: \"Mulberry has its own GNIS locality record 2.6 km away in Barrow County.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Sells"
-    ],
-    "name:und_x_variant":[
-        "Mulberry"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -60,7 +63,7 @@
         }
     ],
     "wof:id":1276568139,
-    "wof:lastmodified":1566621063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sells",
     "wof:parent_id":102084689,
     "wof:placetype":"locality",

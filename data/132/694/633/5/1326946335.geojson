@@ -29,6 +29,12 @@
     "lbl:bbox":"-79.87727,40.49868,-79.83727,40.53868",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1326946335 name=Hulton Ferry language=und privateuse=variant: \"A ferry named differently from the holder.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,9 +43,6 @@
     ],
     "name:eng_x_preferred":[
         "Fairview Heights"
-    ],
-    "name:und_x_variant":[
-        "Hulton Ferry"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -66,7 +69,7 @@
         }
     ],
     "wof:id":1326946335,
-    "wof:lastmodified":1613702522,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fairview Heights",
     "wof:parent_id":404484155,
     "wof:placetype":"locality",

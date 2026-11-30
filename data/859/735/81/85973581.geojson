@@ -18,6 +18,12 @@
     "lbl:longitude":-100.550921,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85973581 name=VTN language=eng privateuse=variant: \"IATA airport code, not a name of the settlement.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.874536,
     "mps:longitude":-100.550921,
     "mz:hierarchy_label":1,
@@ -58,9 +64,6 @@
     ],
     "name:eng_x_preferred":[
         "Valentine"
-    ],
-    "name:eng_x_variant":[
-        "VTN"
     ],
     "name:eus_x_preferred":[
         "Valentine"
@@ -236,7 +239,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116097,
+    "wof:lastmodified":1796066469,
     "wof:name":"Valentine",
     "wof:parent_id":404519703,
     "wof:placetype":"locality",

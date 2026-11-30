@@ -29,6 +29,12 @@
     "lbl:bbox":"-83.87855,40.32672,-83.83855,40.36672",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293020459 name=Gretna Station language=und privateuse=variant: \"Station form of the holder's own name Gretna.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -77,7 +83,7 @@
     "name:ukr_x_preferred":[
         "\u0413\u0440\u0435\u0442\u043d\u0430"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Gretna Station"
     ],
     "name:vol_x_preferred":[
@@ -108,7 +114,7 @@
         }
     ],
     "wof:id":1293020459,
-    "wof:lastmodified":1613711306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gretna",
     "wof:parent_id":404525175,
     "wof:placetype":"locality",

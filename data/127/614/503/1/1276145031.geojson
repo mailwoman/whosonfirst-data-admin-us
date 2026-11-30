@@ -29,18 +29,26 @@
     "lbl:bbox":"-80.80314,40.34618,-80.76314,40.38618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276145031 name=Skelleys Station language=und privateuse=variant: \"Holder also carries Skelley, Skelly and Skelleys; this is the same community's station-era name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Broadacre"
     ],
+    "name:und_x_historical":[
+        "Skelleys Station"
+    ],
     "name:und_x_variant":[
         "Skelley",
         "Skelly",
         "Creswell",
         "Skelleys",
-        "Skelleys Station",
         "Broad Acre"
     ],
     "src:geom":"geonames",
@@ -68,7 +76,7 @@
         }
     ],
     "wof:id":1276145031,
-    "wof:lastmodified":1613714029,
+    "wof:lastmodified":1796066469,
     "wof:name":"Broadacre",
     "wof:parent_id":404523905,
     "wof:placetype":"locality",

@@ -16,6 +16,12 @@
     "lbl:longitude":-79.984929,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101719853 name=Shannopin language=und privateuse=variant: \"Shannopin was the coal mine at Bobtown (Shannopin Coal Company), not the settlement's name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":39.760117,
     "mps:longitude":-79.984929,
     "mz:hierarchy_label":1,
@@ -71,9 +77,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0411\u043e\u0431\u0442\u0430\u0443\u043d"
-    ],
-    "name:und_x_variant":[
-        "Shannopin"
     ],
     "qs:a0":"United States",
     "qs:a1":"*Pennsylvania",
@@ -155,7 +158,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116334,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bobtown",
     "wof:parent_id":404485645,
     "wof:placetype":"locality",

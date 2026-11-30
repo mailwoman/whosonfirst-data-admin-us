@@ -28,15 +28,21 @@
     "lbl:bbox":"-116.05096,45.45601,-116.01096,45.49601",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1225860553 name=Seaburg Lookout language=und privateuse=variant: \"A fire lookout, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1225860553 name=Seaburg Point language=und privateuse=variant: \"A summit name, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Seaburg"
-    ],
-    "name:und_x_variant":[
-        "Seaburg Point",
-        "Seaburg Lookout"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -61,7 +67,7 @@
         }
     ],
     "wof:id":1225860553,
-    "wof:lastmodified":1566642290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seaburg",
     "wof:parent_id":102085053,
     "wof:placetype":"locality",

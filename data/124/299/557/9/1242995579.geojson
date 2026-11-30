@@ -28,6 +28,12 @@
     "lbl:bbox":"-112.15661,40.69717,-112.11661,40.73717",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1242995579 name=Arthur Concentration Mill language=und privateuse=variant: \"The mill facility the town of Arthur served.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -82,9 +88,6 @@
     "name:srp_x_preferred":[
         "\u0410\u0440\u0442\u0443\u0440"
     ],
-    "name:und_x_variant":[
-        "Arthur Concentration Mill"
-    ],
     "name:urd_x_preferred":[
         "\u0622\u0631\u062a\u06be\u0631"
     ],
@@ -114,7 +117,7 @@
         }
     ],
     "wof:id":1242995579,
-    "wof:lastmodified":1566640687,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arthur",
     "wof:parent_id":102082877,
     "wof:placetype":"locality",

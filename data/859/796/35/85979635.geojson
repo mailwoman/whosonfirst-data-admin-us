@@ -18,6 +18,52 @@
     "lbl:longitude":-74.349362,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85979635 name=Schoharie language=cym privateuse=preferred: \"Nearest is the Village of Schoharie (geoid 3665585), a separate village 5.4 km away.\"",
+            "property":"name:cym_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979635 name=Schoharie language=deu privateuse=preferred: \"Nearest is the Village of Schoharie (geoid 3665585), a separate village 5.4 km away.\"",
+            "property":"name:deu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979635 name=Schoharie language=eng privateuse=variant: \"Nearest is the Village of Schoharie (geoid 3665585), a separate village 5.4 km away.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979635 name=Schoharie language=epo privateuse=preferred: \"Nearest is the Village of Schoharie (geoid 3665585), a separate village 5.4 km away.\"",
+            "property":"name:epo_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979635 name=Schoharie language=eus privateuse=preferred: \"Nearest is the Village of Schoharie (geoid 3665585), a separate village 5.4 km away.\"",
+            "property":"name:eus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979635 name=Schoharie language=fra privateuse=preferred: \"Nearest is the Village of Schoharie (geoid 3665585), a separate village 5.4 km away.\"",
+            "property":"name:fra_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979635 name=Schoharie language=hat privateuse=preferred: \"Nearest is the Village of Schoharie (geoid 3665585), a separate village 5.4 km away.\"",
+            "property":"name:hat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979635 name=Schoharie language=hun privateuse=preferred: \"Nearest is the Village of Schoharie (geoid 3665585), a separate village 5.4 km away.\"",
+            "property":"name:hun_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979635 name=Schoharie language=pol privateuse=preferred: \"Nearest is the Village of Schoharie (geoid 3665585), a separate village 5.4 km away.\"",
+            "property":"name:pol_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979635 name=Schoharie language=spa privateuse=preferred: \"Nearest is the Village of Schoharie (geoid 3665585), a separate village 5.4 km away.\"",
+            "property":"name:spa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979635 name=Schoharie language=uzb privateuse=preferred: \"Nearest is the Village of Schoharie (geoid 3665585), a separate village 5.4 km away.\"",
+            "property":"name:uzb_x_preferred"
+        }
+    ],
     "mps:latitude":42.706384,
     "mps:longitude":-74.349362,
     "mz:hierarchy_label":1,
@@ -26,39 +72,11 @@
     "name:che_x_preferred":[
         "\u0421\u043a\u043e\u0433\u0435\u0439\u0440\u0438"
     ],
-    "name:cym_x_preferred":[
-        "Schoharie"
-    ],
-    "name:deu_x_preferred":[
-        "Schoharie"
-    ],
     "name:eng_x_preferred":[
         "Central Bridge"
     ],
     "name:eng_x_variant":[
-        "Central Brg",
-        "Schoharie"
-    ],
-    "name:epo_x_preferred":[
-        "Schoharie"
-    ],
-    "name:eus_x_preferred":[
-        "Schoharie"
-    ],
-    "name:fra_x_preferred":[
-        "Schoharie"
-    ],
-    "name:hat_x_preferred":[
-        "Schoharie"
-    ],
-    "name:hun_x_preferred":[
-        "Schoharie"
-    ],
-    "name:pol_x_preferred":[
-        "Schoharie"
-    ],
-    "name:spa_x_preferred":[
-        "Schoharie"
+        "Central Brg"
     ],
     "name:srp_x_preferred":[
         "\u0421\u043a\u043e\u0445\u0435\u0440\u0438"
@@ -68,9 +86,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0421\u043a\u043e\u0433\u0435\u0439\u0440\u0456"
-    ],
-    "name:uzb_x_preferred":[
-        "Schoharie"
     ],
     "qs:a0":"United States",
     "qs:a1":"*New York",
@@ -151,7 +166,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115949,
+    "wof:lastmodified":1796066469,
     "wof:name":"Central Bridge",
     "wof:parent_id":404522539,
     "wof:placetype":"locality",

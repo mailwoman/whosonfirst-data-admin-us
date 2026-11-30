@@ -14,6 +14,12 @@
     "lbl:longitude":-76.035115,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101717025 name=Alderson language=und privateuse=variant: \"Alderson was a village at the north end of Harveys Lake absorbed into the borough; the nearest namesake 101731359 is the unrelated Alderson, West Virginia, 565 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.367206,
     "mps:longitude":-76.035115,
     "mz:hierarchy_label":1,
@@ -78,9 +84,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0413\u0430\u0440\u0432\u0456\u0441-\u041b\u0435\u0439\u043a"
-    ],
-    "name:und_x_variant":[
-        "Alderson"
     ],
     "name:uzb_x_preferred":[
         "Harveys Lake"
@@ -173,7 +176,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116345,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harveys Lake",
     "wof:parent_id":404486237,
     "wof:placetype":"locality",

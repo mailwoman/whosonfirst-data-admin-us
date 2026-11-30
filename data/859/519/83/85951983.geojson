@@ -14,6 +14,12 @@
     "lbl:longitude":-83.149006,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85951983 name=Troy Corners language=und privateuse=variant: \"Troy Corners was the original hamlet from which Troy grew, now inside the city; no separate record exists.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":42.585426,
     "mps:longitude":-83.149006,
     "mz:hierarchy_label":1,
@@ -148,7 +154,7 @@
     "name:ukr_x_preferred":[
         "\u0422\u0440\u043e\u0439"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Troy Corners"
     ],
     "name:urd_x_preferred":[
@@ -251,7 +257,7 @@
         }
     ],
     "wof:id":85951983,
-    "wof:lastmodified":1722116045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Troy",
     "wof:parent_id":404508383,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-116.59628,47.18324,-116.55628,47.22324",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1277113659 name=Rover Station language=und privateuse=variant: \"Station form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -85,7 +91,7 @@
     "name:ukr_x_preferred":[
         "Rover"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Rover Station"
     ],
     "src:geom":"geonames",
@@ -111,7 +117,7 @@
         }
     ],
     "wof:id":1277113659,
-    "wof:lastmodified":1566621886,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rover",
     "wof:parent_id":102086089,
     "wof:placetype":"locality",

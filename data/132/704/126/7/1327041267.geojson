@@ -29,15 +29,23 @@
     "lbl:bbox":"-97.61199,38.09779,-97.57199,38.13779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1327041267 name=Alta language=und privateuse=variant: \"Nearest is the Alta Township centroid record, which contains the holder; Alta is the short earlier form of Alta Mills.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Alta Mills"
     ],
-    "name:und_x_variant":[
-        "Valentine",
+    "name:und_x_historical":[
         "Alta"
+    ],
+    "name:und_x_variant":[
+        "Valentine"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -64,7 +72,7 @@
         }
     ],
     "wof:id":1327041267,
-    "wof:lastmodified":1613703924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alta Mills",
     "wof:parent_id":404503987,
     "wof:placetype":"locality",

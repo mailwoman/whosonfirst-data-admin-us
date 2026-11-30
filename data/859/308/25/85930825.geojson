@@ -18,6 +18,12 @@
     "lbl:longitude":-72.940699,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85930825 name=Mixville Brook language=und privateuse=variant: \"A stream name, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.681538,
     "mps:longitude":-72.940699,
     "mz:hierarchy_label":1,
@@ -287,9 +293,6 @@
     "name:ukr_x_preferred":[
         "\u0411\u0440\u0438\u0441\u0442\u043e\u043b\u044c"
     ],
-    "name:und_x_variant":[
-        "Mixville Brook"
-    ],
     "name:urd_x_preferred":[
         "\u0628\u0631\u0633\u0679\u0644\u060c \u06a9\u0646\u06cc\u06a9\u0679\u06cc \u06a9\u0679"
     ],
@@ -406,7 +409,7 @@
         }
     ],
     "wof:id":85930825,
-    "wof:lastmodified":1722115945,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bristol",
     "wof:parent_id":404495823,
     "wof:placetype":"locality",

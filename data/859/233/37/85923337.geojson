@@ -18,6 +18,12 @@
     "lbl:longitude":-117.124007,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85923337 name=Temecula Station language=und privateuse=variant: \"Station form of the holder's own name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":33.50315,
     "mps:longitude":-117.124007,
     "mz:hierarchy_label":1,
@@ -206,7 +212,7 @@
     "name:ukr_x_preferred":[
         "\u0422\u0435\u043c\u0435\u043a\u0443\u043b\u0430"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Temecula Station"
     ],
     "name:urd_x_preferred":[
@@ -296,7 +302,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Temecula",
     "wof:parent_id":102086221,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-121.44858,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125954701 name=Big Bar language=und privateuse=variant: \"Pulga was Big Bar until the railroad-era rename; the Big Bar record 0.9 km away is the old site across the river.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -31,7 +37,7 @@
     "name:spa_x_preferred":[
         "Pulga"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Big Bar"
     ],
     "qs_pg:aaroncc":"US",
@@ -85,7 +91,7 @@
         }
     ],
     "wof:id":1125954701,
-    "wof:lastmodified":1566634539,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulga",
     "wof:parent_id":102086941,
     "wof:placetype":"locality",

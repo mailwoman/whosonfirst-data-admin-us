@@ -28,6 +28,12 @@
     "lbl:bbox":"-80.36621,32.73573,-80.32621,32.77573",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1243565701 name=Adams Run Station language=und privateuse=variant: \"Adams Run village (1126025731) is 3.9 km south; the railroad stop serving it stood at Osborn, so this is the earlier name of the holder site.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -67,7 +73,7 @@
     "name:ukr_x_preferred":[
         "\u041e\u0441\u0431\u043e\u0440\u043d"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Adams Run Station"
     ],
     "name:vol_x_preferred":[
@@ -96,7 +102,7 @@
         }
     ],
     "wof:id":1243565701,
-    "wof:lastmodified":1566640468,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osborn",
     "wof:parent_id":102085591,
     "wof:placetype":"locality",

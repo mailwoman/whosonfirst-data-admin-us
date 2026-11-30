@@ -18,6 +18,12 @@
     "lbl:longitude":-118.347161,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85923463 name=Rolling Hills General Store language=eng privateuse=variant: \"A store, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":33.760512,
     "mps:longitude":-118.347161,
     "mz:hierarchy_label":1,
@@ -63,7 +69,6 @@
         "Rolling Hills"
     ],
     "name:eng_x_variant":[
-        "Rolling Hills General Store",
         "Rolling Hls"
     ],
     "name:epo_x_preferred":[
@@ -278,7 +283,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rolling Hills",
     "wof:parent_id":102086957,
     "wof:placetype":"locality",

@@ -20,6 +20,13 @@
     "lbl:longitude":-72.700498,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 4835512: \"Guilford\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/4835512"
+        }
+    ],
     "mps:latitude":41.311031,
     "mps:longitude":-72.700498,
     "mz:hierarchy_label":1,
@@ -60,6 +67,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":4835512,
         "uscensus:geoid":"0900934950"
     },
     "wof:concordances_official":"uscensus:geoid",
@@ -78,7 +86,7 @@
         }
     ],
     "wof:id":404495773,
-    "wof:lastmodified":1695878152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guilford",
     "wof:parent_id":102086923,
     "wof:placetype":"localadmin",

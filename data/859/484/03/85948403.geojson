@@ -14,6 +14,12 @@
     "lbl:longitude":-90.690407,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85948403 name=HUM language=eng privateuse=variant: \"IATA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":29.584505,
     "mps:longitude":-90.690407,
     "mz:hierarchy_label":1,
@@ -48,9 +54,6 @@
     ],
     "name:eng_x_preferred":[
         "Houma"
-    ],
-    "name:eng_x_variant":[
-        "HUM"
     ],
     "name:eus_x_preferred":[
         "Houma"
@@ -315,7 +318,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115985,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Houma",
     "wof:parent_id":102081923,

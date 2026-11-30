@@ -28,6 +28,12 @@
     "lbl:bbox":"-93.3885,32.56709,-93.3485,32.60709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1310521027 name=Doyline Station language=und privateuse=variant: \"station named for the nearby town of Doyline, not for McIntyre\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,9 +42,6 @@
     ],
     "name:rus_x_preferred":[
         "\u041c\u0430\u043a\u0438\u043d\u0442\u0430\u0439\u0440"
-    ],
-    "name:und_x_variant":[
-        "Doyline Station"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +66,7 @@
         }
     ],
     "wof:id":1310521027,
-    "wof:lastmodified":1566624506,
+    "wof:lastmodified":1796066469,
     "wof:name":"McIntyre",
     "wof:parent_id":102085925,
     "wof:placetype":"locality",

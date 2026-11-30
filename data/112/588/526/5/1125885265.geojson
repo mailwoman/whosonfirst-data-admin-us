@@ -18,15 +18,18 @@
     "lbl:longitude":-80.69259,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125885265 name=Mount Joseph language=und privateuse=variant: \"Name of the Motte plantation house that was fortified as Fort Motte, not a settlement name.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "Fort Motte"
-    ],
-    "name:und_x_variant":[
-        "Mount Joseph"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -79,7 +82,7 @@
         }
     ],
     "wof:id":1125885265,
-    "wof:lastmodified":1566635577,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fort Motte",
     "wof:parent_id":102085709,
     "wof:placetype":"locality",

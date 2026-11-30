@@ -16,6 +16,24 @@
     "lbl:longitude":-84.55167,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101712245 name=Clovernook language=und privateuse=variant: \"Clovernook was one of the subdivisions combined to form North College Hill; no record in gazetteer.\"",
+            "property":"name:und_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101712245 name=Colg Hill Sta language=eng privateuse=variant: \"Postal abbreviation of College Hill Station, a post office station named for College Hill, not the holder.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101712245 name=College Hill Sta language=eng privateuse=variant: \"Postal abbreviation of College Hill Station, a post office station named for College Hill, not the holder.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101712245 name=College Hill Station language=eng privateuse=variant: \"Post office station named for the neighbouring College Hill, not the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":39.21767,
     "mps:longitude":-84.55167,
     "mz:hierarchy_label":1,
@@ -52,9 +70,6 @@
         "North College Hill"
     ],
     "name:eng_x_variant":[
-        "Colg Hill Sta",
-        "College Hill Sta",
-        "College Hill Station",
         "N College Hill",
         "N College Hl",
         "North College Hl"
@@ -118,9 +133,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u041d\u043e\u0440\u0442-\u041a\u043e\u043b\u043b\u0435\u0434\u0436-\u0413\u0456\u043b\u043b"
-    ],
-    "name:und_x_variant":[
-        "Clovernook"
     ],
     "name:uzb_x_preferred":[
         "North College Hill"
@@ -217,7 +229,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116284,
+    "wof:lastmodified":1796066469,
     "wof:name":"North College Hill",
     "wof:parent_id":404525377,
     "wof:placetype":"locality",

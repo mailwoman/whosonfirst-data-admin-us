@@ -18,6 +18,12 @@
     "lbl:longitude":-72.336716,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975069 name=CNH language=eng privateuse=variant: \"FAA/IATA airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":43.379201,
     "mps:longitude":-72.336716,
     "mz:hierarchy_label":1,
@@ -49,9 +55,6 @@
     ],
     "name:eng_x_preferred":[
         "Claremont"
-    ],
-    "name:eng_x_variant":[
-        "CNH"
     ],
     "name:eus_x_preferred":[
         "Claremont"
@@ -233,7 +236,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Claremont",
     "wof:parent_id":404477067,
     "wof:placetype":"locality",

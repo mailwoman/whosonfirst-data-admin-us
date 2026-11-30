@@ -28,6 +28,12 @@
     "lbl:bbox":"-81.46927,34.21181,-81.42927,34.25181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1326952979 name=Kiblers Station language=und privateuse=variant: \"Station/siding form of the holder's own name, the community's earlier name.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,8 +52,10 @@
     "name:rus_x_preferred":[
         "\u041a\u0438\u0431\u043b\u0435\u0440"
     ],
+    "name:und_x_historical":[
+        "Kiblers Station"
+    ],
     "name:und_x_variant":[
-        "Kiblers Station",
         "Kiblers"
     ],
     "src:geom":"geonames",
@@ -73,7 +81,7 @@
         }
     ],
     "wof:id":1326952979,
-    "wof:lastmodified":1566607646,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kibler",
     "wof:parent_id":102085715,
     "wof:placetype":"locality",

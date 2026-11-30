@@ -16,6 +16,12 @@
     "lbl:longitude":-97.036434,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101721667 name=Summit Station language=und privateuse=variant: \"Station form of the holder's own name; the namesake record is in Ohio, 1306 km away and unrelated.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":45.304933,
     "mps:longitude":-97.036434,
     "mz:hierarchy_label":1,
@@ -99,7 +105,7 @@
     "name:ukr_x_preferred":[
         "\u0421\u0430\u043c\u043c\u0456\u0442"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Summit Station"
     ],
     "name:vol_x_preferred":[
@@ -188,7 +194,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116339,
+    "wof:lastmodified":1796066469,
     "wof:name":"Summit",
     "wof:parent_id":404490853,
     "wof:placetype":"locality",

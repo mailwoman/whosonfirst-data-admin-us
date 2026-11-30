@@ -28,6 +28,12 @@
     "lbl:bbox":"-110.96931,36.30249,-110.92931,36.34249",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276372239 name=Red Lake Trading Post language=und privateuse=variant: \"Holder's own name plus Trading Post; the community grew at and was named for the post.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -79,7 +85,7 @@
     "name:tur_x_preferred":[
         "Red Lake"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Red Lake Trading Post"
     ],
     "name:urd_x_preferred":[
@@ -111,7 +117,7 @@
         }
     ],
     "wof:id":1276372239,
-    "wof:lastmodified":1636498441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Red Lake",
     "wof:parent_id":102086831,
     "wof:placetype":"locality",

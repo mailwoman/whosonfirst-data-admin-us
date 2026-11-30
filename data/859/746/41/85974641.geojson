@@ -18,6 +18,12 @@
     "lbl:longitude":-99.641891,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85974641 name=BBW language=eng privateuse=variant: \"FAA/IATA airport code, never the settlement's name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":41.40439,
     "mps:longitude":-99.641891,
     "mz:hierarchy_label":1,
@@ -55,9 +61,6 @@
     ],
     "name:eng_x_preferred":[
         "Broken Bow"
-    ],
-    "name:eng_x_variant":[
-        "BBW"
     ],
     "name:eus_x_preferred":[
         "Broken Bow"
@@ -236,7 +239,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Broken Bow",
     "wof:parent_id":404519655,
     "wof:placetype":"locality",

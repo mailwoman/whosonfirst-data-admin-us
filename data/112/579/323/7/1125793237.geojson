@@ -18,6 +18,12 @@
     "lbl:longitude":-75.18657,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125793237 name=Trinity Church language=und privateuse=variant: \"Holder name plus Church recorded as a variant of the crossroads itself; the settlement took its name from the church.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -79,7 +85,7 @@
     "name:ukr_x_preferred":[
         "\u0422\u0440\u0438\u043d\u0456\u0442\u0456"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Trinity Church"
     ],
     "name:vie_x_preferred":[
@@ -140,7 +146,7 @@
         }
     ],
     "wof:id":1125793237,
-    "wof:lastmodified":1690892733,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trinity",
     "wof:parent_id":102083887,
     "wof:placetype":"locality",

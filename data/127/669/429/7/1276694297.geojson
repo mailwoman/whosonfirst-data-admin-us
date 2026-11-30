@@ -28,14 +28,17 @@
     "lbl:bbox":"-111.3219,45.24743,-111.2819,45.28743",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1276694297 name=Big Sky language=und privateuse=variant: \"Big Sky is the separate CDP record 1.2 km away with its own census geoid; Meadow Village is one part of it.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Big Sky Meadow Village"
-    ],
-    "name:und_x_variant":[
-        "Big Sky"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -60,7 +63,7 @@
         }
     ],
     "wof:id":1276694297,
-    "wof:lastmodified":1566621011,
+    "wof:lastmodified":1796066469,
     "wof:name":"Big Sky Meadow Village",
     "wof:parent_id":102085133,
     "wof:placetype":"locality",

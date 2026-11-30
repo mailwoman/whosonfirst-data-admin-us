@@ -18,6 +18,12 @@
     "lbl:longitude":-96.82287,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85982177 name=FAR language=eng privateuse=variant: \"IATA airport code, not a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":46.867513,
     "mps:longitude":-96.82287,
     "mz:hierarchy_label":1,
@@ -105,9 +111,6 @@
     ],
     "name:eng_x_preferred":[
         "Fargo"
-    ],
-    "name:eng_x_variant":[
-        "FAR"
     ],
     "name:epo_x_preferred":[
         "Fargo"
@@ -532,7 +535,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115991,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"Fargo",
     "wof:parent_id":404478877,

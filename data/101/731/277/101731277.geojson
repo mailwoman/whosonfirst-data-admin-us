@@ -14,6 +14,12 @@
     "lbl:longitude":-78.590925,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101731277 name=Trout Run language=und privateuse=variant: \"Wardensville was first known as Trout Run; the nearest namesake is an unrelated Pennsylvania locality 288 km away.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mps:latitude":39.077751,
     "mps:longitude":-78.590925,
     "mz:hierarchy_label":1,
@@ -85,7 +91,7 @@
     "name:ukr_x_preferred":[
         "\u0412\u043e\u0440\u0434\u0435\u043d\u0441\u0432\u0456\u043b\u043b"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Trout Run"
     ],
     "name:vol_x_preferred":[
@@ -154,7 +160,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wardensville",
     "wof:parent_id":102082645,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-89.638271,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85940617 name=FEP language=eng privateuse=variant: \"IATA code of Albertus Airport at Freeport.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":42.287289,
     "mps:longitude":-89.638271,
     "mz:hierarchy_label":1,
@@ -64,9 +70,6 @@
     ],
     "name:eng_x_preferred":[
         "Freeport"
-    ],
-    "name:eng_x_variant":[
-        "FEP"
     ],
     "name:eus_x_preferred":[
         "Freeport"
@@ -270,7 +273,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116002,
+    "wof:lastmodified":1796066469,
     "wof:name":"Freeport",
     "wof:parent_id":404498821,
     "wof:placetype":"locality",

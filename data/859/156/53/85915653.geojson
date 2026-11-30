@@ -18,6 +18,12 @@
     "lbl:longitude":-162.763047,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85915653 name=DRG language=eng privateuse=variant: \"Three-letter airport location code carried as an English variant, never a settlement name.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":66.076675,
     "mps:longitude":-162.763047,
     "mz:hierarchy_label":1,
@@ -46,9 +52,6 @@
     ],
     "name:eng_x_preferred":[
         "Deering"
-    ],
-    "name:eng_x_variant":[
-        "DRG"
     ],
     "name:eus_x_preferred":[
         "Deering"
@@ -206,7 +209,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722115962,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deering",
     "wof:parent_id":102081009,
     "wof:placetype":"locality",

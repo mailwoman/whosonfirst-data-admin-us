@@ -18,6 +18,12 @@
     "lbl:longitude":-74.700168,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85975599 name=Ludlam's Beach language=und privateuse=variant: \"Ludlam's Beach is the barrier island the city stands on.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":39.150322,
     "mps:longitude":-74.700168,
     "mz:hierarchy_label":1,
@@ -103,9 +109,6 @@
     ],
     "name:ukr_x_preferred":[
         "\u0421\u0456-\u0410\u0439\u043b-\u0421\u0456\u0442\u0456"
-    ],
-    "name:und_x_variant":[
-        "Ludlam's Beach"
     ],
     "name:uzb_x_preferred":[
         "Sea Isle City"
@@ -197,7 +200,7 @@
         }
     ],
     "wof:id":85975599,
-    "wof:lastmodified":1722115927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sea Isle City",
     "wof:parent_id":404478065,
     "wof:placetype":"locality",

@@ -16,6 +16,12 @@
     "lbl:longitude":-84.008283,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101712677 name=Osborn language=und privateuse=variant: \"Osborn was a separate village that merged with Fairfield in 1950 to form Fairborn; the nearest namesake is an unrelated Kentucky locality.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":39.800856,
     "mps:longitude":-84.008283,
     "mz:hierarchy_label":1,
@@ -126,9 +132,6 @@
     "name:ukr_x_preferred":[
         "\u0424\u0435\u0439\u0440\u0431\u043e\u0440\u043d"
     ],
-    "name:und_x_variant":[
-        "Osborn"
-    ],
     "name:urd_x_preferred":[
         "\u0641\u06cc\u0626\u0631\u0628\u0648\u0631\u0646\u060c \u0627\u0648\u06c1\u0627\u0626\u06cc\u0648"
     ],
@@ -233,7 +236,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116288,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fairborn",
     "wof:parent_id":404525273,
     "wof:placetype":"locality",

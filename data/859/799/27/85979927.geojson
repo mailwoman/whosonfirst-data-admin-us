@@ -18,6 +18,28 @@
     "lbl:longitude":-73.110442,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85979927 name=Setauket language=deu privateuse=variant: \"Nearest is a GeoNames-sourced Setauket hamlet 0.9 km away, one of the two communities the hyphenated census place joins.\"",
+            "property":"name:deu_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979927 name=Setauket language=eng privateuse=variant: \"Nearest is a GeoNames-sourced Setauket hamlet 0.9 km away, one of the two communities the hyphenated census place joins.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979927 name=Setauket language=gle privateuse=preferred: \"Nearest is a GeoNames-sourced Setauket hamlet 0.9 km away, one of the two communities the hyphenated census place joins.\"",
+            "property":"name:gle_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979927 name=Setauket language=lld privateuse=preferred: \"Nearest is a GeoNames-sourced Setauket hamlet 0.9 km away, one of the two communities the hyphenated census place joins.\"",
+            "property":"name:lld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85979927 name=Setauket language=spa privateuse=variant: \"Nearest is a GeoNames-sourced Setauket hamlet 0.9 km away, one of the two communities the hyphenated census place joins.\"",
+            "property":"name:spa_x_variant"
+        }
+    ],
     "mps:latitude":40.940223,
     "mps:longitude":-73.110442,
     "mz:hierarchy_label":1,
@@ -38,14 +60,8 @@
     "name:deu_x_preferred":[
         "Setauket-East Setauket"
     ],
-    "name:deu_x_variant":[
-        "Setauket"
-    ],
     "name:eng_x_preferred":[
         "Setauket-East Setauket"
-    ],
-    "name:eng_x_variant":[
-        "Setauket"
     ],
     "name:eus_x_preferred":[
         "Setauket-East Setauket"
@@ -56,17 +72,11 @@
     "name:fra_x_preferred":[
         "Setauket-East Setauket"
     ],
-    "name:gle_x_preferred":[
-        "Setauket"
-    ],
     "name:hbs_x_preferred":[
         "Setauket-East Setauket"
     ],
     "name:ita_x_preferred":[
         "Setauket-East Setauket"
-    ],
-    "name:lld_x_preferred":[
-        "Setauket"
     ],
     "name:mlg_x_preferred":[
         "Setauket-East Setauket"
@@ -76,9 +86,6 @@
     ],
     "name:spa_x_preferred":[
         "Setauket-East Setauket"
-    ],
-    "name:spa_x_variant":[
-        "Setauket"
     ],
     "name:srp_x_preferred":[
         "Setauket-East Setauket"
@@ -183,7 +190,7 @@
         }
     ],
     "wof:id":85979927,
-    "wof:lastmodified":1722115926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Setauket-East Setauket",
     "wof:parent_id":404521441,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-82.09764,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125796549 name=Newton language=und privateuse=variant: \"Namesake is the concordance-less Newton Township record containing White Cottage, not a second settlement.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -25,7 +31,7 @@
     "name:eng_x_preferred":[
         "White Cottage"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Newton"
     ],
     "qs_pg:aaroncc":"US",
@@ -81,7 +87,7 @@
         }
     ],
     "wof:id":1125796549,
-    "wof:lastmodified":1613735990,
+    "wof:lastmodified":1796066469,
     "wof:name":"White Cottage",
     "wof:parent_id":404525697,
     "wof:placetype":"locality",

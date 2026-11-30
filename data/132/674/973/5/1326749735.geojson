@@ -29,14 +29,17 @@
     "lbl:bbox":"-79.57421,40.07841,-79.53421,40.11841",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1326749735 name=Mcclure language=und privateuse=variant: \"McClure 1344082147 is a separate GeoNames locality 0.6 km away with its own variants (Mountain Mills, McClure Station).\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "name:eng_x_preferred":[
         "Prittstown"
-    ],
-    "name:und_x_variant":[
-        "Mcclure"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -63,7 +66,7 @@
         }
     ],
     "wof:id":1326749735,
-    "wof:lastmodified":1613702422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prittstown",
     "wof:parent_id":404483227,
     "wof:placetype":"locality",

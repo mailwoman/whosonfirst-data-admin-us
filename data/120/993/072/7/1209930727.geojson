@@ -28,6 +28,12 @@
     "lbl:bbox":"-82.64595,29.73913,-82.60595,29.77913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1209930727 name=Wade language=und privateuse=variant: \"Wade is a separate GeoNames locality (gn 4177294) 2.1 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -163,9 +169,6 @@
     "name:ukr_x_preferred":[
         "\u0411\u0443\u0434\u0430"
     ],
-    "name:und_x_variant":[
-        "Wade"
-    ],
     "name:vie_x_preferred":[
         "Buda"
     ],
@@ -192,7 +195,7 @@
         }
     ],
     "wof:id":1209930727,
-    "wof:lastmodified":1566622638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buda",
     "wof:parent_id":102085829,
     "wof:placetype":"locality",

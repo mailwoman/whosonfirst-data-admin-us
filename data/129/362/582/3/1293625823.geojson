@@ -28,6 +28,16 @@
     "lbl:bbox":"-149.14222,63.31139,-149.10222,63.35139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293625823 name=Summit Broad Pass Station language=und privateuse=variant: \"Holder-name station form for the Alaska Railroad stop at Broad Pass.\"",
+            "property":"name:und_x_historical"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1293625823 name=Summit Lake language=und privateuse=variant: \"Names the lake beside the railroad stop; only namesake is 3980 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -178,8 +188,7 @@
     "name:ukr_x_preferred":[
         "\u0412\u0435\u0440\u0448\u0438\u043d\u0430 \u043c\u0456\u0441\u0446\u0435\u0432\u043e\u0441\u0442\u0456"
     ],
-    "name:und_x_variant":[
-        "Summit Lake",
+    "name:und_x_historical":[
         "Summit Broad Pass Station"
     ],
     "name:urd_x_preferred":[
@@ -217,7 +226,7 @@
         }
     ],
     "wof:id":1293625823,
-    "wof:lastmodified":1566619466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Summit",
     "wof:parent_id":102081903,
     "wof:placetype":"locality",

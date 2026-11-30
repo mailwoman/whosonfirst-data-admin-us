@@ -18,6 +18,12 @@
     "lbl:longitude":-111.33634,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125946153 name=Macks Inn language=und privateuse=variant: \"Macks Inn has its own locality record 0.8 km away under Fremont County with gp and qs_pg concordances.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,9 +72,6 @@
     ],
     "name:swe_x_preferred":[
         "Flat Rock"
-    ],
-    "name:und_x_variant":[
-        "Macks Inn"
     ],
     "name:vol_x_preferred":[
         "Flat Rock"
@@ -124,7 +127,7 @@
         }
     ],
     "wof:id":1125946153,
-    "wof:lastmodified":1566634192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Flat Rock",
     "wof:parent_id":102085125,
     "wof:placetype":"locality",

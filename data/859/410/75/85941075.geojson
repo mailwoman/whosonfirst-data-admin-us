@@ -18,6 +18,12 @@
     "lbl:longitude":-88.43101,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85941075 name=Bristol language=und privateuse=variant: \"Nearest is the Bristol Township record, which does not contain the holder; Bristol was a real separate village north of the Fox River, merged into Yorkville in 1957.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":41.615641,
     "mps:longitude":-88.43101,
     "mz:hierarchy_label":1,
@@ -125,9 +131,6 @@
     "name:ukr_x_preferred":[
         "\u0419\u043e\u0440\u043a\u0432\u0456\u043b\u043b"
     ],
-    "name:und_x_variant":[
-        "Bristol"
-    ],
     "name:urd_x_preferred":[
         "\u06cc\u0627\u0631\u06a9 \u0648\u06cc\u0644\u060c \u0627\u0644\u06cc\u0646\u0648\u0627\u0626\u06d2"
     ],
@@ -231,7 +234,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116119,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yorkville",
     "wof:parent_id":404496559,
     "wof:placetype":"locality",

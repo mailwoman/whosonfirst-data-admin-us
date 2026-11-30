@@ -16,6 +16,12 @@
     "lbl:longitude":-76.023218,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101716883 name=Spring Township language=eng privateuse=variant: \"names the separate civil township (localadmin 404484563), a distinct municipality from the borough\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":40.32427,
     "mps:longitude":-76.023218,
     "mz:hierarchy_label":1,
@@ -37,8 +43,7 @@
         "Sinking Spring"
     ],
     "name:eng_x_variant":[
-        "Sinking Spg",
-        "Spring Township"
+        "Sinking Spg"
     ],
     "name:eus_x_preferred":[
         "Sinking Spring"
@@ -180,7 +185,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116363,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sinking Spring",
     "wof:parent_id":404484557,
     "wof:placetype":"locality",

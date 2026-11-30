@@ -18,6 +18,12 @@
     "lbl:longitude":-117.49938,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125828355 name=Marshall Junction language=und privateuse=variant: \"Junction form of the holder's own name; the namesake 1185 km away is unrelated.\"",
+            "property":"name:und_x_historical"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,7 @@
     "name:spa_x_preferred":[
         "Marshall"
     ],
-    "name:und_x_variant":[
+    "name:und_x_historical":[
         "Marshall Junction"
     ],
     "qs_pg:aaroncc":"US",
@@ -101,7 +107,7 @@
         }
     ],
     "wof:id":1125828355,
-    "wof:lastmodified":1690892401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marshall",
     "wof:parent_id":102087555,
     "wof:placetype":"locality",

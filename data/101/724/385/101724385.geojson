@@ -16,6 +16,12 @@
     "lbl:longitude":-96.784359,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101724385 name=DFW language=eng privateuse=variant: \"Three-letter airport code for the airport serving the holder.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":32.70992,
     "mps:longitude":-96.751354,
     "mz:hierarchy_label":1,
@@ -135,9 +141,6 @@
     ],
     "name:eng_x_preferred":[
         "Dallas"
-    ],
-    "name:eng_x_variant":[
-        "DFW"
     ],
     "name:epo_x_preferred":[
         "Dallas"
@@ -705,7 +708,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722116294,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Dallas",
     "wof:parent_id":102080647,

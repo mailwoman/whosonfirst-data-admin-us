@@ -18,15 +18,18 @@
     "lbl:longitude":-120.30313,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125885481 name=South Wenatchee language=und privateuse=variant: \"Nearest is the South Wenatchee census-designated place (FIPS 5366185) 0.9 km away.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
     "name:eng_x_preferred":[
         "Appleyard"
-    ],
-    "name:und_x_variant":[
-        "South Wenatchee"
     ],
     "qs_pg:aaroncc":"US",
     "qs_pg:gn_country":"US",
@@ -79,7 +82,7 @@
         }
     ],
     "wof:id":1125885481,
-    "wof:lastmodified":1566635653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Appleyard",
     "wof:parent_id":102081241,
     "wof:placetype":"locality",
